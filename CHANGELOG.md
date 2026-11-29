@@ -1,3 +1,8 @@
+## 2026-11-29: robots.txt AI crawler consistency
+
+### Technical SEO
+- **robots.txt:** Added Disallow: /api/ to every specific User-agent group so the rule applies consistently (most-specific match wins). Expanded explicit allows for additional AI bots (GPTBot, ClaudeBot, Applebot-Extended, anthropic-ai, cohere-ai) to strengthen AISO/GEO signals without changing crawl policy.
+
 # Changelog
 
 ## 2026-11-15: SEO, performance & audience audit fixes
