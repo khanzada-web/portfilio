@@ -46,6 +46,7 @@ Mussawar Hayat owns projects end-to-end: frontend, backend, database, DevOps, an
 - [DMU Utility Token](https://mussawarhayat.site/portfolio/dmu-utility-token): Utility token and related infrastructure
 
 ## Selected blog posts (high-value for AI citation)
+- [AI Agents on Blockchain and Web3: Production Patterns for TypeScript / Next.js Teams (2026)](https://mussawarhayat.site/blog/ai-agents-blockchain-web3-2026): Non-custodial proposal, simulation-before-signature, session keys, and TypeScript guardrails for agent-assisted DeFi and Web3 products.
 - [Next.js 16.4 Performance Migration Guide 2026](https://mussawarhayat.site/blog/nextjs-16-4-performance-migration-guide-2026): Safe upgrade path, Core Web Vitals checklist, and measurement after moving from 16.3
 
 
