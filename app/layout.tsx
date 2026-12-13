@@ -15,7 +15,6 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
   display: "swap",
-  // Only small labels use the mono face; don't let it compete with the headline font.
   preload: false,
 });
 
@@ -28,11 +27,11 @@ const orbitron = Orbitron({
 
 export const metadata: Metadata = {
   title: {
-    default: "Hire Next.js 16 Full-Stack & Web3 Developer | Mussawar Hayat",
+    default: "Hire Best Next.js 16 Full-Stack & Web3 Developer 2026 for #1 Rankings | Mussawar Hayat",
     template: "%s | Mussawar Hayat",
   },
   description:
-    "Hire Mussawar Hayat, Next.js 16 full-stack & Web3 developer for production SaaS, React/TypeScript apps, Solidity DApps, and Core Web Vitals optimization. Remote freelance for North America & Europe.",
+    "Hire the best Next.js 16 full-stack & Web3 developer for production SaaS, React Server Components, TypeScript apps, Solidity DApps, Core Web Vitals #1 rankings, and AI agents. Remote freelance for North America & Europe startups.",
   authors: [{ name: "Mussawar Hayat", url: "https://mussawarhayat.site" }],
   creator: "Mussawar Hayat",
   publisher: "Mussawar Hayat",
@@ -60,16 +59,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://mussawarhayat.site",
-    title: "Hire Next.js 16 Full-Stack & Web3 Developer | Mussawar Hayat",
+    title: "Hire Best Next.js 16 Full-Stack & Web3 Developer 2026 for #1 Rankings | Mussawar Hayat",
     description:
-      "Next.js 16 full-stack & Web3 developer for high-performance SaaS, React, TypeScript, Solidity DApps, and Core Web Vitals. Remote freelance for North America and Europe startups.",
+      "Next.js 16 full-stack & Web3 developer for high-performance SaaS, React Server Components, TypeScript, Solidity DApps, Core Web Vitals, and AI agents. Remote freelance for North America and Europe startups.",
     siteName: "Mussawar Hayat",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hire Next.js 16 Full-Stack & Web3 Developer | Mussawar Hayat",
+    title: "Hire Best Next.js 16 Full-Stack & Web3 Developer 2026 | Mussawar Hayat",
     description:
-      "Expert Next.js 16 full-stack and Web3 developer building high-performance SaaS, web, mobile, and blockchain apps. Available for remote freelance projects worldwide.",
+      "Expert Next.js 16 full-stack and Web3 developer building high-performance SaaS, web, mobile, blockchain apps, and AI agents that rank #1. Available for remote freelance projects worldwide.",
     creator: "@Mussawar_Hayat",
   },
   verification: {
@@ -91,8 +90,6 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    // suppressHydrationWarning: browser extensions (QuillBot, ColorZilla, …) inject attributes
-    // into <html>/<body> before React loads. This only covers these two tags' own attributes.
     <html lang="en" dir="ltr" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <Script id="gtm-on-interaction" strategy="lazyOnload">
@@ -114,10 +111,7 @@ export default function RootLayout({
             })();
           `}
         </Script>
-        {/* favicon.ico and apple-icon.png live in app/ and are linked by Next.js automatically. */}
         <link rel="manifest" href="/site.webmanifest" />
-        {/* Plain link (not metadata.alternates): pages that set their own canonical replace
-            `alternates` wholesale, which used to drop the feed link from every page. */}
         <link rel="alternate" type="application/rss+xml" title="Mussawar Hayat — Blog" href="https://mussawarhayat.site/feed.xml" />
       </head>
       <body
