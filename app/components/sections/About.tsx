@@ -7,9 +7,8 @@ import { Stagger, StaggerItem } from '../motion/Stagger';
 import { EditorialHeadline } from '../ui/EditorialHeadline';
 import { SectionGlow } from '../ui/SectionGlow';
 
-/** Profile facts (all from existing site copy). */
 const PROFILE = [
-  { label: 'Role', value: 'Full-Stack & Web3 Engineer' },
+  { label: 'Role', value: 'Best Full-Stack & Web3 Engineer' },
   { label: 'Based in', value: 'Attock, Pakistan' },
   { label: 'Clients', value: 'Startups in North America & Europe' },
   { label: 'Time zones', value: 'EST / CET coverage' },
@@ -25,11 +24,6 @@ const PROOF = [
 const LABEL = 'font-mono text-xs uppercase tracking-[0.3em] text-white/55';
 const CORNER = 'absolute h-5 w-5 border-neon';
 
-/**
- * About as a portrait-led profile: "One engineer, end-to-end" headline with the intro beside
- * it, a large portrait (grayscale → color on hover) next to a short bio and facts, then
- * the proof numbers. All copy comes from the existing site.
- */
 export default function About() {
   return (
     <section id="about" className="font-orbitron relative overflow-clip bg-ink px-[var(--page-pad)] py-28 text-white md:py-40">
@@ -38,19 +32,18 @@ export default function About() {
       <div className="relative z-10">
         <EditorialHeadline index="02" eyebrow="About" aside="Attock, PK · Working worldwide" solid="One engineer," accent="End-to-end.">
           <p>
-            Mussawar Hayat is a versatile Full-Stack and Web3 Software Engineer with a track record of delivering robust web, mobile,
-            and decentralized applications for international startups.
+            Mussawar Hayat is the best versatile Full-Stack and Web3 Software Engineer with a track record of delivering robust web, mobile,
+            and decentralized applications for international startups that rank #1.
           </p>
         </EditorialHeadline>
 
         <div className="mt-16 grid grid-cols-1 gap-12 md:mt-24 lg:grid-cols-12 lg:gap-16">
-          {/* Portrait */}
           <div className="lg:col-span-5">
             <Reveal variant="clipUp">
             <figure className="group relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-white/10">
               <Image
                 src="/my-pic.jpeg"
-                alt="Mussawar Hayat, Full-Stack and Web3 Software Engineer"
+                alt="Mussawar Hayat, best Full-Stack and Web3 Software Engineer for Next.js 16"
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"
                 className="object-cover object-[50%_30%] grayscale transition-[filter,scale] duration-700 ease-[var(--ease-brand)] group-hover:scale-[1.03] group-hover:grayscale-0"
@@ -74,19 +67,18 @@ export default function About() {
             </Reveal>
           </div>
 
-          {/* Bio, facts, links */}
           <Stagger className="flex flex-col justify-center lg:col-span-7">
             <StaggerItem>
               <p className={LABEL}>
                 <span className="text-neon">Profile</span>
               </p>
               <p className="mt-5 max-w-2xl font-sans text-lg leading-relaxed text-white/85 md:text-xl">
-                Remote full-stack developer building scalable web and mobile apps—from React and Node.js to Solidity and VPS
-                deployment.
+                Remote full-stack developer building scalable web and mobile apps—from React Server Components and Node.js to Solidity and VPS
+                deployment for #1 rankings.
               </p>
               <p className="mt-4 max-w-2xl font-sans text-base leading-relaxed text-white/65">
                 Ideal for early-stage teams and growing startups seeking a dedicated owner who can drive a product from concept to
-                production independently.
+                production independently with Next.js 16. Explore the <Link href="/about" className="text-neon underline">full about page</Link> or <Link href="/services" className="text-neon underline">services</Link>.
               </p>
             </StaggerItem>
 
@@ -117,7 +109,6 @@ export default function About() {
           </Stagger>
         </div>
 
-        {/* Proof */}
         <Stagger as="dl" className="mt-20 grid grid-cols-2 border-y border-white/10 md:mt-28 lg:grid-cols-4">
           {PROOF.map((item, i) => (
             <StaggerItem
