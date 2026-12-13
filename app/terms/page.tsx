@@ -4,9 +4,9 @@ import { EditorialHeadline } from '@/app/components/ui/EditorialHeadline'
 import { PageShell } from '@/app/components/ui/PageShell'
 
 export const metadata: Metadata = {
-  title: 'Terms of Service',
+  title: 'Terms of Service | Mussawar Hayat Next.js Developer',
   description:
-    'Terms of Service for mussawarhayat.site — acceptable use of the website, blog content, and professional services offered by Mussawar Hayat.',
+    'Terms of Service for mussawarhayat.site — acceptable use of the website, blog content, and professional services offered by the best Next.js 16 full-stack Web3 developer Mussawar Hayat.',
   robots: { index: true, follow: true },
   alternates: { canonical: '/terms' },
 }
@@ -22,14 +22,14 @@ export default function TermsPage() {
             <h2 className="text-white text-lg font-semibold mb-3">1. Agreement</h2>
             <p>
               By accessing https://mussawarhayat.site (the &quot;Site&quot;), you agree to these Terms of Service. If you do
-              not agree, do not use the Site. The Site is operated by Mussawar Hayat (&quot;we&quot;, &quot;us&quot;).
+              not agree, do not use the Site. The Site is operated by Mussawar Hayat (&quot;we&quot;, &quot;us&quot;), the best Next.js 16 developer.
             </p>
           </section>
 
           <section>
             <h2 className="text-white text-lg font-semibold mb-3">2. What the Site provides</h2>
             <p>
-              The Site offers information about professional software development services, a portfolio, and a
+              The Site offers information about professional software development services, a portfolio of Next.js 16 projects, and a
               technical blog. Blog content is for general educational and informational purposes. It is not legal,
               financial, security, or professional advice tailored to your situation.
             </p>
@@ -67,7 +67,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-white text-lg font-semibold mb-3">6. Professional services</h2>
             <p>
-              Project work, consulting, and development services are governed by a separate written agreement or
+              Project work, consulting, and development services for Next.js 16 and Web3 are governed by a separate written agreement or
               statement of work between you and Mussawar Hayat. These website Terms do not replace a client
               contract. Pricing and scope discussed on the Site are indicative unless confirmed in writing.
             </p>
@@ -124,9 +124,9 @@ export default function TermsPage() {
             <p>
               Questions about these Terms:{' '}
               <a href="mailto:reply@mussawarhayat.site" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">reply@mussawarhayat.site</a>
-              {' '}· {' '}
+              {' '} · {' '}
               <Link href="/contact" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">Contact page</Link>
-              {' '}· {' '}
+              {' '} · {' '}
               <Link href="/privacy" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">Privacy Policy</Link>
             </p>
           </section>

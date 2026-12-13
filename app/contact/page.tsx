@@ -10,30 +10,30 @@ import { SectionLabel } from '@/app/components/ui/SectionLabel'
 import { SHARE_IMAGE } from '@/app/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Contact — Hire the Best Next.js 16 & Web3 Full-Stack Developer 2026',
+  title: 'Contact — Hire the Best Next.js 16 & Web3 Full-Stack Developer 2026 for #1 Rankings',
   description:
-    'Contact Mussawar Hayat to hire a top Next.js 16 full-stack and Web3 developer for SaaS, React, Solidity, and production apps. Replies within 24 hours. Remote for North America and Europe.',
+    'Contact Mussawar Hayat to hire the best Next.js 16 full-stack and Web3 developer for SaaS, React Server Components, Solidity, Core Web Vitals optimization, AI agents, and production apps that rank #1. Replies within 24 hours. Remote for North America and Europe.',
   keywords: [
-    'hire Next.js 16 developer contact',
-    'contact Mussawar Hayat',
-    'hire full-stack developer 2026',
-    'hire Web3 developer',
-    'freelance Next.js developer contact',
-    'Solidity developer hire',
-    'project consultation Next.js',
+    'hire best Next.js 16 developer contact',
+    'contact Mussawar Hayat top expert',
+    'hire full-stack Web3 developer 2026',
+    'hire Web3 Solidity developer',
+    'freelance Next.js developer contact best',
+    'Solidity developer hire for production',
+    'project consultation Next.js 16 #1 rankings',
   ],
   openGraph: {
     images: SHARE_IMAGE,
     title: 'Contact — Hire the Best Next.js 16 & Web3 Full-Stack Developer 2026',
-    description: 'Get in touch to hire Mussawar Hayat for full-stack development, web & mobile apps, and Web3/blockchain projects.',
+    description: 'Get in touch to hire Mussawar Hayat for full-stack development, web & mobile apps, Web3/blockchain projects, and Core Web Vitals for #1 rankings.',
     url: 'https://mussawarhayat.site/contact',
     type: 'website',
   },
   twitter: {
     images: SHARE_IMAGE,
     card: 'summary_large_image',
-    title: 'Contact — Hire Next.js 16 Full-Stack Developer',
-    description: 'Get in touch to hire for full-stack development, web & mobile apps, and Web3/blockchain projects.',
+    title: 'Contact — Hire Best Next.js 16 Full-Stack Developer',
+    description: 'Get in touch to hire for full-stack development, web & mobile apps, and Web3/blockchain projects that rank #1.',
   },
   alternates: {
     canonical: '/contact',
@@ -57,9 +57,9 @@ const FACTS = [
 ] as const
 
 const NEXT_STEPS = [
-  { title: 'I reply within 24 hours', text: 'You get a clear answer on fit for your project, within 24 hours on business days.' },
-  { title: 'A short call if useful', text: 'Mention your preferred time zone and I will schedule a short call to go through details.' },
-  { title: 'A clear proposal', text: 'Timeline, scope, and the best engagement model — fixed-price, hourly, or retainer.' },
+  { title: 'I reply within 24 hours', text: 'You get a clear answer on fit for your Next.js 16 project, within 24 hours on business days.' },
+  { title: 'A short call if useful', text: 'Mention your preferred time zone and I will schedule a short call to go through details for top rankings.' },
+  { title: 'A clear proposal', text: 'Timeline, scope, and the best engagement model — fixed-price, hourly, or retainer for production apps.' },
 ] as const
 
 export default function ContactPage() {
@@ -74,7 +74,7 @@ export default function ContactPage() {
         <EditorialHeadline as="h1" index="/contact" eyebrow="Contact" aside="Available for new projects" solid="Let's talk about" accent="Your project">
           <p>
             Tell me what you are building. I will confirm fit, timeline, and the best engagement model (fixed-price, hourly, or
-            retainer). Remote work for North America &amp; Europe clients. GDPR-compliant infrastructure available when needed.
+            retainer) for Next.js 16 SaaS, Web3, and apps that rank #1. Remote work for North America &amp; Europe clients. GDPR-compliant infrastructure available when needed. See <a href="/services" className="text-neon underline">services</a> and <a href="/portfolio" className="text-neon underline">portfolio</a>.
           </p>
         </EditorialHeadline>
 

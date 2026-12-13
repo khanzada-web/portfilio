@@ -4,9 +4,9 @@ import { EditorialHeadline } from '@/app/components/ui/EditorialHeadline'
 import { PageShell } from '@/app/components/ui/PageShell'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy',
+  title: 'Privacy Policy | Mussawar Hayat Next.js Developer',
   description:
-    'Privacy Policy for mussawarhayat.site — how we collect, use, and protect personal data, cookies, analytics, and Google AdSense advertising.',
+    'Privacy Policy for mussawarhayat.site — how the best Next.js 16 full-stack Web3 developer collects, uses, and protects personal data, cookies, analytics, and Google AdSense advertising.',
   robots: { index: true, follow: true },
   alternates: { canonical: '/privacy' },
 }
@@ -21,8 +21,8 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-white text-lg font-semibold mb-3">1. Who we are</h2>
             <p>
-              This website is operated by Mussawar Hayat (&quot;we&quot;, &quot;us&quot;), a full-stack and Web3 developer based in
-              Pakistan, serving clients worldwide. Site: {' '}
+              This website is operated by Mussawar Hayat (&quot;we&quot;, &quot;us&quot;), the best full-stack and Web3 developer based in
+              Pakistan, serving clients worldwide with Next.js 16 expertise. Site: {' '}
               <Link href="/" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">https://mussawarhayat.site</Link>.
               Contact: {' '}
               <a href="mailto:reply@mussawarhayat.site" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">reply@mussawarhayat.site</a>.
@@ -34,7 +34,7 @@ export default function PrivacyPage() {
             <p>
               This policy explains what information we collect when you visit the site, use the contact form,
               subscribe to updates, or view pages that display advertising. It also explains cookies, analytics,
-              and Google AdSense.
+              and Google AdSense for the Next.js portfolio site.
             </p>
           </section>
 
@@ -66,7 +66,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-white text-lg font-semibold mb-3">4. How we use information</h2>
             <ul className="list-disc pl-5 space-y-2">
-              <li>Respond to enquiries and project requests</li>
+              <li>Respond to enquiries and project requests for Next.js development</li>
               <li>Operate, secure, and improve the website</li>
               <li>Send optional updates if you subscribed</li>
               <li>Measure traffic and content performance</li>
@@ -186,7 +186,7 @@ export default function PrivacyPage() {
             <p>
               Privacy questions: {' '}
               <a href="mailto:reply@mussawarhayat.site" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">reply@mussawarhayat.site</a>
-              {' '}· {' '}
+              {' '} · {' '}
               <Link href="/contact" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">Contact page</Link>
             </p>
           </section>
