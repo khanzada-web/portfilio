@@ -13,10 +13,10 @@ const SERVICES: ServiceItem[] = [
   {
     id: '01',
     icon: <FiMonitor />,
-    title: 'Web Architecture',
+    title: 'Next.js 16 Web Architecture',
     description:
-      'High-performance Next.js and React applications optimized for speed, SEO, and global scalability. SSR, ISR, and edge-network ready.',
-    tags: ['Next.js', 'React', 'TypeScript', 'Tailwind'],
+      'High-performance Next.js 16 and React applications with Server Components optimized for speed, SEO, and global scalability. SSR, ISR, and edge-network ready for #1 rankings.',
+    tags: ['Next.js 16', 'React', 'TypeScript', 'Tailwind'],
     category: 'Frontend',
   },
   {
@@ -24,7 +24,7 @@ const SERVICES: ServiceItem[] = [
     icon: <FiSmartphone />,
     title: 'Mobile Solutions',
     description:
-      'Cross-platform mobile applications for iOS and Android with seamless native performance using React Native and Flutter.',
+      'Cross-platform mobile applications for iOS and Android with seamless native performance using React Native and Flutter, integrated with Next.js backends.',
     tags: ['React Native', 'Flutter', 'iOS', 'Android'],
     category: 'Apps',
   },
@@ -33,7 +33,7 @@ const SERVICES: ServiceItem[] = [
     icon: <FiLayers />,
     title: 'Full-Stack Systems',
     description:
-      'End-to-end product engineering — robust backend infrastructure, real-time data pipelines, and tightly integrated frontend layers.',
+      'End-to-end product engineering — robust backend infrastructure, real-time data pipelines, and tightly integrated frontend layers with Next.js 16 for production SaaS.',
     tags: ['Node.js', 'TypeScript', 'GraphQL', 'PostgreSQL'],
     category: 'Architecture',
   },
@@ -42,7 +42,7 @@ const SERVICES: ServiceItem[] = [
     icon: <FiActivity />,
     title: 'UI/UX Engineering',
     description:
-      'Immersive digital interfaces built with precision — focused on user psychology, conversion flow, and animation-driven experiences.',
+      'Immersive digital interfaces built with precision — focused on user psychology, conversion flow, and animation-driven experiences that support Core Web Vitals for top rankings.',
     tags: ['Figma', 'Framer Motion', 'UI/UX', 'Design Systems'],
     category: 'Design',
   },
@@ -51,16 +51,16 @@ const SERVICES: ServiceItem[] = [
     icon: <FiShield />,
     title: 'Web3 & Blockchain',
     description:
-      'Smart contract development, DApp architecture, and Web3 wallet integration — from ERC-20 tokens to multi-chain DeFi protocols.',
+      'Smart contract development, DApp architecture, and Web3 wallet integration — from ERC-20 tokens to multi-chain DeFi protocols with Next.js frontends.',
     tags: ['Solidity', 'Ethers.js', 'Hardhat', 'IPFS'],
     category: 'Web3',
   },
   {
     id: '06',
     icon: <FiZap />,
-    title: 'Performance Ops',
+    title: 'Performance Ops for #1 Rankings',
     description:
-      'Deep optimisation of existing products — Core Web Vitals, bundle splitting, caching strategies, and Lighthouse 100 audits.',
+      'Deep optimisation of existing products — Core Web Vitals (LCP, INP, CLS), bundle splitting, caching strategies, and Lighthouse 100 audits for top Google rankings.',
     tags: ['Lighthouse', 'Web Vitals', 'CDN', 'Caching'],
     category: 'Optimisation',
   },
@@ -69,7 +69,7 @@ const SERVICES: ServiceItem[] = [
     icon: <FiServer />,
     title: 'Backend & API Dev',
     description:
-      'Scalable REST and GraphQL APIs with Node.js, Express, and PostgreSQL — including JWT auth, session handling, and protected route architecture.',
+      'Scalable REST and GraphQL APIs with Node.js, Express, and PostgreSQL — including JWT auth, session handling, and protected route architecture for Next.js apps.',
     tags: ['Node.js', 'Express', 'MongoDB', 'JWT'],
     category: 'Backend',
   },
@@ -78,7 +78,7 @@ const SERVICES: ServiceItem[] = [
     icon: <FiTerminal />,
     title: 'DevOps & Infrastructure',
     description:
-      'Multi-site VPS management, CI/CD pipelines via GitHub Actions, SSL via Certbot, and full email infrastructure with SPF, DKIM, and DMARC.',
+      'Multi-site VPS management, CI/CD pipelines via GitHub Actions, SSL via Certbot, and full email infrastructure with SPF, DKIM, and DMARC for production deployments.',
     tags: ['Nginx', 'PM2', 'GitHub Actions', 'Docker'],
     category: 'DevOps',
   },
@@ -87,16 +87,12 @@ const SERVICES: ServiceItem[] = [
     icon: <FiShoppingCart />,
     title: 'E-Commerce & SaaS',
     description:
-      'Production-grade e-commerce platforms and SaaS dashboards — product catalogues, payment gateways, subscription logic, and admin panels.',
+      'Production-grade e-commerce platforms and SaaS dashboards — product catalogues, payment gateways, subscription logic, and admin panels with Next.js 16 and Stripe.',
     tags: ['Next.js', 'Stripe', 'Tailwind', 'SaaS'],
     category: 'Commerce',
   },
 ];
 
-/**
- * Services in the editorial system: shared headline with the intro, a hairline 3×3 grid
- * (titles decode on hover, corner brackets lock on), then the closing CTA.
- */
 export function Services() {
   return (
     <section id="services" className="font-orbitron relative overflow-clip bg-ink px-[var(--page-pad)] py-28 text-white md:py-40">
@@ -111,8 +107,8 @@ export function Services() {
           accent="Engineering Services"
         >
           <p>
-            From initial product architecture to cloud deployments and smart contracts, I deliver scalable, production-grade
-            applications engineered for performance, security, and growth.
+            From initial product architecture with Next.js 16 App Router to cloud deployments and smart contracts, I deliver scalable, production-grade
+            applications engineered for performance, security, Core Web Vitals, and #1 Google rankings.
           </p>
         </EditorialHeadline>
 
@@ -122,7 +118,7 @@ export function Services() {
 
         <Reveal className="mt-20 flex flex-col items-start justify-between gap-8 border-t border-white/10 pt-10 md:flex-row md:items-center">
           <p className="max-w-md font-sans text-base leading-relaxed text-white/70">
-            Need something outside this list? Most projects mix several of these.
+            Need something outside this list? Most projects mix several of these for top-ranking Next.js sites.
           </p>
           <Magnetic>
             <Link href="/services" className="btn-neon group/cta h-14 gap-3 rounded-full pl-7 pr-2 text-sm normal-case tracking-wide">
