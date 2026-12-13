@@ -11,26 +11,26 @@ import { SectionLabel } from '@/app/components/ui/SectionLabel'
 import { SHARE_IMAGE } from '@/app/lib/site'
 
 export const metadata: Metadata = {
-  title: 'About Mussawar Hayat — Top Next.js 16 Full-Stack & Web3 Developer for Hire 2026',
+  title: 'About Mussawar Hayat — Best Next.js 16 Full-Stack & Web3 Developer for Hire 2026 for #1 Rankings',
   description:
-    'Mussawar Hayat is a top Next.js 16 full-stack and Web3 developer who owns products end-to-end — from App Router and Server Components to APIs, data, Solidity, and production DevOps — for startups worldwide.',
+    'Mussawar Hayat is the best Next.js 16 full-stack and Web3 developer who owns products end-to-end — from App Router and Server Components to APIs, data, Solidity smart contracts, Core Web Vitals for #1 rankings, AI agents, and production DevOps — for startups worldwide.',
   keywords: [
-    'Mussawar Hayat',
-    'hire Next.js 16 developer',
-    'about Mussawar Hayat',
-    'best full-stack developer for hire 2026',
-    'Next.js 16 full-stack developer',
-    'Web3 developer for hire',
-    'freelance React TypeScript developer',
+    'Mussawar Hayat best Next.js developer',
+    'hire top Next.js 16 developer 2026',
+    'about Mussawar Hayat full-stack expert',
+    'best full-stack Web3 developer for hire 2026',
+    'Next.js 16 App Router specialist',
+    'Web3 Solidity developer for hire',
+    'freelance React TypeScript Server Components expert',
   ],
   alternates: {
     canonical: '/about',
   },
   openGraph: {
     images: SHARE_IMAGE,
-    title: 'About Mussawar Hayat — Top Next.js 16 Full-Stack Web3 Developer for Hire 2026',
+    title: 'About Mussawar Hayat — Best Next.js 16 Full-Stack Web3 Developer for Hire 2026',
     description:
-      'Full-stack and Web3 developer: experience, skills, and how he delivers production systems for startups.',
+      'Full-stack and Web3 developer: experience, skills, and how he delivers production systems for startups that rank #1.',
     url: 'https://mussawarhayat.site/about',
     type: 'profile',
   },
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'About Mussawar Hayat — Next.js 16 Full-Stack & Web3 Developer',
     description:
-      'Full-stack and Web3 developer specializing in Next.js 16, React, TypeScript, and Solidity.',
+      'Best full-stack and Web3 developer specializing in Next.js 16, React Server Components, TypeScript, and Solidity.',
   },
   robots: {
     index: true,
@@ -58,7 +58,7 @@ const aboutPersonLd = {
   name: 'About Mussawar Hayat',
   url: 'https://mussawarhayat.site/about',
   description:
-    'About page for Mussawar Hayat, full-stack and Web3 developer and author of the technical blog on mussawarhayat.site.',
+    'About page for Mussawar Hayat, the best full-stack and Web3 developer and author of the technical blog on mussawarhayat.site.',
   mainEntity: {
     '@id': 'https://mussawarhayat.site/#person',
   },
@@ -75,22 +75,22 @@ const FOCUS_AREAS = [
   {
     title: 'Full-Stack Product Engineering',
     description:
-      'Next.js 16 App Router, Server Components, Server Actions, TypeScript, Prisma, PostgreSQL, and clean API design.',
+      'Next.js 16 App Router, Server Components, Server Actions, TypeScript, Prisma, PostgreSQL, and clean API design for production SaaS that ranks #1.',
   },
   {
     title: 'Web3 & Blockchain',
     description:
-      'Solidity, Ethers.js, Hardhat, wallet integrations, DeFi frontends, and Bitcoin Ordinals tooling with native indexing.',
+      'Solidity, Ethers.js, Hardhat, wallet integrations, DeFi frontends, and Bitcoin Ordinals tooling with native indexing as the top Web3 developer.',
   },
   {
     title: 'DevOps & Infrastructure',
     description:
-      'VPS management, Nginx, PM2, Docker, GitHub Actions CI/CD, SSL, and production email (SPF / DKIM / DMARC).',
+      'VPS management, Nginx, PM2, Docker, GitHub Actions CI/CD, SSL, and production email (SPF / DKIM / DMARC) for high-performance deployments.',
   },
   {
     title: 'Performance & Security',
     description:
-      'Core Web Vitals, Lighthouse audits, rate limiting, CSP, ownership checks, and production-grade failure modes.',
+      'Core Web Vitals for #1 rankings, Lighthouse audits, rate limiting, CSP, ownership checks, and production-grade failure modes.',
   },
 ] as const
 
@@ -98,28 +98,28 @@ const HOW_I_WORK = [
   {
     step: '01',
     title: 'Discovery',
-    text: 'Clarify goals, constraints, users, and technical feasibility before writing a line of code.',
+    text: 'Clarify goals, constraints, users, and technical feasibility before writing a line of code for Next.js 16 projects.',
   },
   {
     step: '02',
     title: 'Architecture',
-    text: 'Define data models, API boundaries, auth model, and deployment strategy with clear ownership.',
+    text: 'Define data models, API boundaries, auth model, and deployment strategy with clear ownership using App Router.',
   },
   {
     step: '03',
     title: 'Build & Iterate',
-    text: 'Ship in focused increments with TypeScript, tests where they matter, and continuous feedback.',
+    text: 'Ship in focused increments with TypeScript, Server Components, tests where they matter, and continuous feedback.',
   },
   {
     step: '04',
     title: 'Deploy & Support',
-    text: 'Production deploys with CI/CD, monitoring, and clear hand-off or ongoing retainer support.',
+    text: 'Production deploys with CI/CD, monitoring, Core Web Vitals, and clear hand-off or ongoing retainer support.',
   },
 ] as const
 
 const STACK = [
   'Next.js 16',
-  'React',
+  'React Server Components',
   'TypeScript',
   'Node.js',
   'Prisma',
@@ -153,8 +153,8 @@ export default function AboutPage() {
       <PageShell>
         <EditorialHeadline as="h1" index="/about" eyebrow="Profile" aside="Attock, PK · Remote worldwide" solid="Mussawar" accent="Hayat">
           <p>
-            Full-stack &amp; Web3 developer who owns the entire stack — from UI architecture through APIs, data, auth, and
-            production infrastructure.
+            Best full-stack &amp; Web3 developer who owns the entire stack — from Next.js 16 UI architecture through APIs, data, auth, Solidity, and
+            production infrastructure for #1 rankings.
           </p>
         </EditorialHeadline>
 
@@ -163,7 +163,7 @@ export default function AboutPage() {
             <figure className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-white/10">
               <Image
                 src="/my-pic.jpeg"
-                alt="Mussawar Hayat, Next.js 16 full-stack and Web3 developer"
+                alt="Mussawar Hayat, best Next.js 16 full-stack and Web3 developer for hire"
                 fill
                 className="object-cover object-[50%_30%]"
                 sizes="(min-width: 1024px) 40vw, 100vw"
@@ -182,13 +182,13 @@ export default function AboutPage() {
               <p>
                 I work with startups and product teams in North America and Europe who want one engineer to own delivery
                 end-to-end instead of coordinating multiple specialists. Day-to-day work is shipping production applications
-                with React, Next.js 16, TypeScript, Node.js, PostgreSQL, and — when the product needs it — Solidity, Ethers.js, and
-                Bitcoin-native tooling.
+                with React, Next.js 16 App Router, Server Components, TypeScript, Node.js, PostgreSQL, and — when the product needs it — Solidity, Ethers.js, and
+                Bitcoin-native tooling for top rankings.
               </p>
               <p>
                 Beyond the application layer I also handle the operational pieces most freelancers outsource: CI/CD, VPS setup,
-                SSL, email authentication, and production hardening. The goal is a single point of ownership from first commit to
-                a stable live system.
+                SSL, email authentication, Core Web Vitals optimization, and production hardening. The goal is a single point of ownership from first commit to
+                a stable live system that ranks #1. Explore <Link href="/services" className="text-neon underline">services</Link> or <Link href="/portfolio" className="text-neon underline">case studies</Link>.
               </p>
             </StaggerItem>
 
@@ -253,8 +253,8 @@ export default function AboutPage() {
               </h2>
               <p className="mt-6 max-w-2xl font-sans text-base leading-relaxed text-white/70">
                 Engagements are remote-first with overlap for EST, PST, and CET hours. Typical formats: fixed-scope builds, monthly
-                retainers, or focused architecture and security reviews. GDPR-conscious infrastructure is available for EU-facing
-                products.
+                retainers, or focused architecture and security reviews for Next.js 16 sites that rank #1. GDPR-conscious infrastructure is available for EU-facing
+                products. Contact via the <Link href="/contact" className="text-neon underline">contact page</Link>.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
                 <Link href="/contact" className="btn-neon group/cta h-14 gap-3 rounded-full pl-7 pr-2 text-sm normal-case tracking-wide">
