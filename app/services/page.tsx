@@ -11,33 +11,33 @@ import { SectionLabel } from '@/app/components/ui/SectionLabel'
 import { SHARE_IMAGE } from '@/app/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Hire Next.js 16 Full-Stack & Web3 Development Services 2026 | Mussawar Hayat',
+  title: 'Hire Best Next.js 16 Full-Stack & Web3 Development Services 2026 for #1 Rankings | Mussawar Hayat',
   description:
-    'Premium Next.js 16 full-stack development services, React Server Components, Node.js APIs, Solidity smart contracts, Core Web Vitals optimization, and DevOps. Fixed-price, hourly, or retainer. Hire the best Next.js expert.',
+    'Premium Next.js 16 full-stack development services with React Server Components, Node.js APIs, Solidity smart contracts, Core Web Vitals optimization for #1 Google rankings, AI agents, and DevOps. Fixed-price, hourly, or retainer. Hire the best Next.js expert.',
   keywords: [
-    'hire Next.js 16 developer 2026',
-    'best Next.js full-stack developer for hire',
-    'Web3 development services 2026',
-    'Solidity smart contract developer hire',
-    'Next.js SaaS development services',
-    'freelance Next.js developer expert',
-    'hire Web3 developer',
-    'Next.js Core Web Vitals services',
+    'best Next.js 16 developer services 2026',
+    'top Next.js full-stack development services',
+    'Web3 development services for #1 rankings',
+    'Solidity smart contract developer hire 2026',
+    'Next.js SaaS development services expert',
+    'freelance Next.js developer best services',
+    'hire Web3 developer for production apps',
+    'Next.js Core Web Vitals optimization services',
   ],
   openGraph: {
     images: SHARE_IMAGE,
-    title: 'Hire Next.js 16 Full-Stack & Web3 Development Services 2026 | Mussawar Hayat',
+    title: 'Hire Best Next.js 16 Full-Stack & Web3 Development Services 2026 | Mussawar Hayat',
     description:
-      'Next.js 16, React Server Components, TypeScript, SaaS, Solidity DApps, and production DevOps. Hire Mussawar Hayat remotely.',
+      'Next.js 16, React Server Components, TypeScript, SaaS, Solidity DApps, Core Web Vitals for #1 rankings, and production DevOps. Hire Mussawar Hayat remotely.',
     url: 'https://mussawarhayat.site/services',
     type: 'website',
   },
   twitter: {
     images: SHARE_IMAGE,
     card: 'summary_large_image',
-    title: 'Hire Next.js 16 Full-Stack & Web3 Development Services 2026',
+    title: 'Hire Best Next.js 16 Full-Stack & Web3 Development Services 2026',
     description:
-      'Premium Next.js 16 and Web3 development services — SaaS, DApps, APIs, Core Web Vitals, and DevOps.',
+      'Premium Next.js 16 and Web3 development services — SaaS, DApps, APIs, Core Web Vitals for top rankings, and DevOps.',
   },
   alternates: {
     canonical: '/services',
@@ -51,104 +51,104 @@ const breadcrumbs = [
 
 const faqs = [
   {
-    question: 'What technologies does Mussawar Hayat work with?',
+    question: 'What technologies does the best Next.js 16 developer Mussawar Hayat work with?',
     answer:
-      'Mussawar Hayat specializes in React, Next.js 16, Node.js, and TypeScript. For mobile he uses React Native and Flutter. For Web3 he works with Solidity, Ethers.js, Hardhat, and Bitcoin Ordinals. He also delivers DevOps with Nginx, PM2, and GitHub Actions.',
+      'Mussawar Hayat specializes in Next.js 16 App Router, React Server Components, Node.js, and TypeScript. For mobile he uses React Native and Flutter. For Web3 he works with Solidity, Ethers.js, Hardhat, and Bitcoin Ordinals. He also delivers DevOps with Nginx, PM2, and GitHub Actions for production sites that rank #1.',
   },
   {
-    question: 'Does Mussawar Hayat work with international clients?',
+    question: 'Does Mussawar Hayat work with international clients as a top full-stack expert?',
     answer:
-      'Yes. He works remotely with clients worldwide, including North America and Europe, with async communication across EST, PST, and CET.',
+      'Yes. He works remotely with clients worldwide, including North America and Europe, with async communication across EST, PST, and CET for high-ranking Next.js applications.',
   },
   {
-    question: "What is Mussawar Hayat's development process?",
+    question: "What is Mussawar Hayat's development process for Next.js SaaS?",
     answer:
-      'Projects start with requirements and architecture, then iterative TypeScript implementation, security review, and production deployment with CI/CD and monitoring — one engineer end-to-end.',
+      'Projects start with requirements and architecture using Next.js 16, then iterative TypeScript implementation, security review, and production deployment with CI/CD and monitoring — one engineer end-to-end for top rankings.',
   },
   {
-    question: 'Do you build both the frontend and backend?',
+    question: 'Do you build both the frontend and backend for production apps?',
     answer:
-      'Yes. Full-stack development end-to-end — React/Next.js frontends, Node.js backends, databases, and DevOps.',
+      'Yes. Full-stack development end-to-end — React/Next.js 16 frontends with Server Components, Node.js backends, databases, and DevOps for #1 ranking sites.',
   },
   {
-    question: 'Can you add blockchain or Web3 features to an existing app?',
+    question: 'Can you add blockchain or Web3 features to an existing Next.js app?',
     answer:
-      'Yes. Wallet connections, smart contracts, DeFi/NFT features, and Bitcoin Ordinals using Solidity and Ethers.js.',
+      'Yes. Wallet connections, smart contracts, DeFi/NFT features, and Bitcoin Ordinals using Solidity and Ethers.js as the top Web3 developer.',
   },
   {
-    question: 'How do engagement and pricing work?',
+    question: 'How do engagement and pricing work for hiring the best Next.js developer?',
     answer:
       'Typical options are fixed-price for scoped projects, hourly for ongoing or evolving work, and monthly retainers for continuous product development. Exact ranges depend on scope — share your project and you will get a clear proposal.',
   },
   {
-    question: 'Can you optimize Core Web Vitals on an existing Next.js site?',
+    question: 'Can you optimize Core Web Vitals on an existing Next.js site for #1 rankings?',
     answer:
-      'Yes. Specialist work covers LCP, INP, CLS, Server Component boundaries, image strategy, and real-user monitoring so the site passes Google ranking signals.',
+      'Yes. Specialist work covers LCP under 2.5s, excellent INP, zero CLS, Server Component boundaries, image strategy, and real-user monitoring so the site passes Google ranking signals and achieves top positions.',
   },
 ]
 
 const services = [
   {
     id: 'web-architecture',
-    title: 'Next.js 16 Web Architecture',
+    title: 'Next.js 16 Web Architecture for #1 Rankings',
     description:
-      'High-performance Next.js 16 and React applications optimized for speed, SEO, and global scalability. App Router, Server Components, SSR, ISR, and edge-network ready.',
-    features: ['Next.js 16 App Router', 'React + TypeScript', 'Server Components', 'SEO Optimized'],
+      'High-performance Next.js 16 and React applications optimized for speed, SEO, and global scalability. App Router, Server Components, SSR, ISR, and edge-network ready for top Google rankings.',
+    features: ['Next.js 16 App Router', 'React Server Components', 'TypeScript', 'SEO Optimized for #1'],
   },
   {
     id: 'mobile-solutions',
     title: 'React Native Mobile Apps',
     description:
-      'Cross-platform mobile applications for iOS and Android with seamless native performance using React Native and Flutter.',
+      'Cross-platform mobile applications for iOS and Android with seamless native performance using React Native and Flutter, integrated with Next.js backends.',
     features: ['React Native', 'Flutter', 'iOS & Android', 'App Store Deployment'],
   },
   {
     id: 'full-stack-systems',
     title: 'Full-Stack TypeScript Systems',
     description:
-      'End-to-end product engineering — robust backend infrastructure, real-time data pipelines, and tightly integrated frontend layers.',
+      'End-to-end product engineering — robust backend infrastructure, real-time data pipelines, and tightly integrated frontend layers with Next.js 16 for production SaaS.',
     features: ['Node.js + Express', 'GraphQL & REST APIs', 'PostgreSQL & MongoDB', 'Real-time Data'],
   },
   {
     id: 'ui-ux-engineering',
     title: 'UI/UX Engineering',
     description:
-      'Immersive digital interfaces built with precision — focused on user psychology, conversion flow, and animation-driven experiences.',
+      'Immersive digital interfaces built with precision — focused on user psychology, conversion flow, and animation-driven experiences that support Core Web Vitals.',
     features: ['Figma Prototyping', 'Framer Motion', 'Design Systems', 'Conversion Optimization'],
   },
   {
     id: 'blockchain-bridge',
     title: 'Web3 and Solidity Development',
     description:
-      'Smart contract development, DApp architecture, and Web3 wallet integration — from ERC-20 tokens to multi-chain DeFi protocols.',
+      'Smart contract development, DApp architecture, and Web3 wallet integration — from ERC-20 tokens to multi-chain DeFi protocols, integrated with Next.js frontends.',
     features: ['Solidity Smart Contracts', 'Ethers.js Integration', 'Hardhat Testing', 'Multi-chain DeFi'],
   },
   {
     id: 'performance-ops',
-    title: 'Core Web Vitals Performance',
+    title: 'Core Web Vitals Performance for #1 Rankings',
     description:
-      'Deep optimisation of existing products — Core Web Vitals, bundle splitting, caching strategies, and Lighthouse audits for top rankings.',
-    features: ['Core Web Vitals', 'Lighthouse Audits', 'Bundle Splitting', 'CDN & Caching'],
+      'Deep optimisation of existing products — Core Web Vitals (LCP, INP, CLS), bundle splitting, caching strategies, and Lighthouse audits for top Google rankings in 2026.',
+    features: ['Core Web Vitals #1', 'Lighthouse Audits', 'Bundle Splitting', 'CDN & Caching'],
   },
   {
     id: 'backend-api',
     title: 'Node.js API Development',
     description:
-      'Scalable REST and GraphQL APIs with Node.js, Express, and PostgreSQL — including JWT auth, session handling, and protected route architecture.',
+      'Scalable REST and GraphQL APIs with Node.js, Express, and PostgreSQL — including JWT auth, session handling, and protected route architecture for Next.js apps.',
     features: ['REST & GraphQL APIs', 'JWT Authentication', 'PostgreSQL & MongoDB', 'Protected Routes'],
   },
   {
     id: 'devops',
     title: 'DevOps and VPS Infrastructure',
     description:
-      'Multi-site VPS management, CI/CD pipelines via GitHub Actions, SSL via Certbot, and full email infrastructure with SPF, DKIM, and DMARC.',
+      'Multi-site VPS management, CI/CD pipelines via GitHub Actions, SSL via Certbot, and full email infrastructure with SPF, DKIM, and DMARC for production Next.js deployments.',
     features: ['Nginx & PM2', 'GitHub Actions CI/CD', 'SSL & Security Hardening', 'Email Infrastructure'],
   },
   {
     id: 'ecommerce-saas',
     title: 'SaaS and E-Commerce Platforms',
     description:
-      'Production-grade e-commerce platforms and SaaS dashboards — product catalogues, payment gateways, subscription logic, and admin panels.',
+      'Production-grade e-commerce platforms and SaaS dashboards — product catalogues, payment gateways, subscription logic, and admin panels with Next.js 16 and Stripe.',
     features: ['Stripe Integration', 'SaaS Dashboards', 'Subscription Logic', 'Admin Panels'],
   },
 ]
@@ -156,15 +156,15 @@ const services = [
 const ENGAGEMENTS = [
   {
     title: 'Fixed-Price Projects',
-    text: 'Best for well-defined scope: a marketing site, a specific feature, or a bounded MVP. You get a fixed quote and timeline up front.',
+    text: 'Best for well-defined scope: a marketing site, a specific feature, or a bounded MVP. You get a fixed quote and timeline up front for Next.js 16 projects.',
   },
   {
     title: 'Hourly / Time & Materials',
-    text: 'Ideal when requirements may evolve. Transparent logging and regular check-ins. Suitable for ongoing product work and consulting.',
+    text: 'Ideal when requirements may evolve. Transparent logging and regular check-ins. Suitable for ongoing product work and consulting with the best Next.js developer.',
   },
   {
     title: 'Monthly Retainer',
-    text: 'Reserved capacity each month for continuous development, maintenance, and iteration. Predictable cost for product teams that need steady progress.',
+    text: 'Reserved capacity each month for continuous development, maintenance, and iteration. Predictable cost for product teams that need steady progress on high-ranking apps.',
   },
 ] as const
 
@@ -173,8 +173,8 @@ const WHY = [
     title: 'One Developer, End-to-End',
     points: [
       'No handoffs between frontend, backend, and ops teams',
-      '3+ years building production web and mobile apps',
-      'From first commit to VPS deployment — owned end-to-end',
+      '3+ years building production web and mobile apps that rank',
+      'From first commit to VPS deployment — owned end-to-end for #1 rankings',
     ],
   },
   {
@@ -199,23 +199,23 @@ export default function ServicesPage() {
           index="/services"
           eyebrow="Services"
           aside="Remote · North America & Europe"
-          solid="Hire Next.js 16 Full-Stack"
+          solid="Hire Best Next.js 16 Full-Stack"
           accent="& Web3 Services"
         >
           <p>
-            Hire Mussawar Hayat as a Next.js 16 full-stack developer and Web3 specialist for React, TypeScript, SaaS products, Solidity
-            smart contracts, Core Web Vitals optimization, and production DevOps. Remote freelance delivery for North America and Europe — one engineer from UI to
+            Hire Mussawar Hayat as the best Next.js 16 full-stack developer and Web3 specialist for React Server Components, TypeScript, SaaS products, Solidity
+            smart contracts, Core Web Vitals optimization for #1 rankings, AI agents, and production DevOps. Remote freelance delivery for North America and Europe — one engineer from UI to
             VPS.
           </p>
         </EditorialHeadline>
 
         <Reveal className="mt-16 border-l-2 border-neon pl-6 md:mt-20 lg:max-w-4xl">
-          <h2 className="font-mono text-xs uppercase tracking-[0.3em] text-neon">What services are available?</h2>
+          <h2 className="font-mono text-xs uppercase tracking-[0.3em] text-neon">What services are available from the top Next.js developer?</h2>
           <p className="mt-3 font-sans text-sm leading-relaxed text-white/75 md:text-base">
-            Mussawar Hayat provides end-to-end full-stack and Web3 development: Next.js 16 and React applications, Node.js APIs, mobile
-            apps (React Native / Flutter), Solidity smart contracts and DApps, Core Web Vitals optimization, and production DevOps
+            Mussawar Hayat provides end-to-end full-stack and Web3 development: Next.js 16 and React applications with Server Components, Node.js APIs, mobile
+            apps (React Native / Flutter), Solidity smart contracts and DApps, Core Web Vitals optimization for #1 Google rankings, AI agents, and production DevOps
             (Nginx, PM2, GitHub Actions, VPS). Engagements are available as fixed-price projects, hourly, or monthly retainers for
-            startups and product teams in North America and Europe.
+            startups and product teams in North America and Europe. See <Link href="/portfolio" className="text-neon underline">portfolio case studies</Link> for examples.
           </p>
         </Reveal>
 
@@ -252,7 +252,7 @@ export default function ServicesPage() {
             </h2>
             <p className="mt-5 max-w-2xl font-sans text-sm leading-relaxed text-white/65 md:text-base">
               Clear options so you know how we work together. Exact numbers depend on scope — share your project for a concrete
-              proposal.
+              proposal from the best Next.js 16 developer.
             </p>
           </Reveal>
           <Stagger as="ol" className="mt-10 grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-8">
@@ -270,7 +270,7 @@ export default function ServicesPage() {
           <SectionLabel index="03">Why hire</SectionLabel>
           <Reveal>
             <h2 className="max-w-3xl text-[clamp(1.6rem,3vw,2.5rem)] font-black uppercase leading-[1] tracking-[-0.02em] text-white">
-              Why Hire Mussawar Hayat as <span className="text-neon">Your Next.js 16 Developer</span>
+              Why Hire Mussawar Hayat as <span className="text-neon">Your Best Next.js 16 Developer</span>
             </h2>
           </Reveal>
           <Stagger className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-2">
@@ -320,11 +320,11 @@ export default function ServicesPage() {
           <Reveal className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
             <div>
               <h2 className="text-[clamp(1.75rem,3.2vw,2.75rem)] font-black uppercase leading-[1] tracking-[-0.02em] text-white">
-                Hire a Full-Stack <span className="text-neon">Developer Today</span>
+                Hire the Best Full-Stack <span className="text-neon">Developer Today</span>
               </h2>
               <p className="mt-5 max-w-2xl font-sans text-base leading-relaxed text-white/70">
                 Describe what you are building. You will get a clear reply on fit, timeline, and engagement model — usually within 24
-                hours.
+                hours. Explore <Link href="/blog" className="text-neon underline">the technical blog</Link> for Next.js 16 guides.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
