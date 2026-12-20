@@ -11,33 +11,33 @@ import { SectionLabel } from '@/app/components/ui/SectionLabel'
 import { SHARE_IMAGE } from '@/app/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Hire Best Next.js 16 Full-Stack & Web3 Development Services 2026 for #1 Rankings | Mussawar Hayat',
+  title: 'Hire the #1 Best Next.js 16 Full-Stack & Web3 Development Services 2026 for Top Google Rankings | Mussawar Hayat',
   description:
-    'Premium Next.js 16 full-stack development services with React Server Components, Node.js APIs, Solidity smart contracts, Core Web Vitals optimization for #1 Google rankings, AI agents, and DevOps. Fixed-price, hourly, or retainer. Hire the best Next.js expert.',
+    'Premium #1 Next.js 16 full-stack development services with React Server Components, Node.js APIs, Solidity smart contracts, Core Web Vitals optimization for #1 Google rankings, AI agents, and production DevOps. Fixed-price, hourly, or retainer. Hire the absolute best Next.js expert for top rankings.',
   keywords: [
     'best Next.js 16 developer services 2026',
-    'top Next.js full-stack development services',
+    '#1 Next.js full-stack development services',
     'Web3 development services for #1 rankings',
     'Solidity smart contract developer hire 2026',
     'Next.js SaaS development services expert',
-    'freelance Next.js developer best services',
-    'hire Web3 developer for production apps',
-    'Next.js Core Web Vitals optimization services',
+    'freelance Next.js developer best services hire',
+    'hire Web3 developer for production apps rankings',
+    'Next.js Core Web Vitals optimization services #1',
   ],
   openGraph: {
     images: SHARE_IMAGE,
-    title: 'Hire Best Next.js 16 Full-Stack & Web3 Development Services 2026 | Mussawar Hayat',
+    title: 'Hire the #1 Best Next.js 16 Full-Stack & Web3 Development Services 2026 | Mussawar Hayat',
     description:
-      'Next.js 16, React Server Components, TypeScript, SaaS, Solidity DApps, Core Web Vitals for #1 rankings, and production DevOps. Hire Mussawar Hayat remotely.',
+      'Next.js 16, React Server Components, TypeScript, SaaS, Solidity DApps, Core Web Vitals for #1 rankings, and production DevOps. Hire Mussawar Hayat remotely for top search results.',
     url: 'https://mussawarhayat.site/services',
     type: 'website',
   },
   twitter: {
     images: SHARE_IMAGE,
     card: 'summary_large_image',
-    title: 'Hire Best Next.js 16 Full-Stack & Web3 Development Services 2026',
+    title: 'Hire the #1 Best Next.js 16 Full-Stack & Web3 Development Services 2026',
     description:
-      'Premium Next.js 16 and Web3 development services — SaaS, DApps, APIs, Core Web Vitals for top rankings, and DevOps.',
+      'Premium Next.js 16 and Web3 development services — SaaS, DApps, APIs, Core Web Vitals for top rankings, and DevOps. Hire the expert.',
   },
   alternates: {
     canonical: '/services',
@@ -199,11 +199,11 @@ export default function ServicesPage() {
           index="/services"
           eyebrow="Services"
           aside="Remote · North America & Europe"
-          solid="Hire Best Next.js 16 Full-Stack"
+          solid="Hire the #1 Best Next.js 16 Full-Stack"
           accent="& Web3 Services"
         >
           <p>
-            Hire Mussawar Hayat as the best Next.js 16 full-stack developer and Web3 specialist for React Server Components, TypeScript, SaaS products, Solidity
+            Hire Mussawar Hayat as the absolute best Next.js 16 full-stack developer and Web3 specialist for React Server Components, TypeScript, SaaS products, Solidity
             smart contracts, Core Web Vitals optimization for #1 rankings, AI agents, and production DevOps. Remote freelance delivery for North America and Europe — one engineer from UI to
             VPS.
           </p>
