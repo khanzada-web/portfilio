@@ -13,34 +13,34 @@ import { Testimonials } from "./components/sections/Testimonials";
 import { FAQSchema } from "./components/seo/FAQSchema";
 
 export const metadata: Metadata = {
-  title: "Hire Best Next.js 16 App Router Full-Stack Web3 Developer 2026 for #1 Rankings | Mussawar Hayat",
+  title: "Hire the #1 Best Next.js 16 App Router Full-Stack Web3 Developer 2026 for Top Google Rankings | Mussawar Hayat",
   description:
-    "Hire the #1 Next.js 16 App Router full-stack Web3 developer 2026. Expert in React Server Components, TypeScript, Solidity smart contracts, Core Web Vitals optimization for top Google rankings, AI agents, SaaS, and production DevOps. Remote expert for startups worldwide.",
+    "Hire the absolute #1 best Next.js 16 App Router full-stack Web3 developer 2026. Expert in React Server Components, TypeScript, Solidity smart contracts, Core Web Vitals optimization for #1 Google rankings, AI agents, SaaS platforms, and production DevOps. Remote expert for startups and product teams worldwide seeking top search rankings.",
   keywords: [
     "best Next.js 16 developer for hire 2026",
-    "top Next.js 16 App Router expert",
-    "hire #1 full-stack Web3 developer 2026",
-    "Next.js Server Components specialist hire",
+    "#1 Next.js 16 App Router expert hire",
+    "top full-stack Web3 developer 2026 for rankings",
+    "Next.js Server Components specialist #1",
     "best Solidity smart contract developer 2026",
     "Next.js Core Web Vitals #1 ranking expert",
-    "freelance Next.js SaaS developer expert",
+    "freelance Next.js SaaS developer expert hire",
     "AI agents TypeScript Next.js production hire",
-    "hire top Web3 developer remote 2026",
-    "Mussawar Hayat best Next.js 16 developer",
+    "hire top Web3 developer remote 2026 rankings",
+    "Mussawar Hayat best Next.js 16 developer #1",
   ],
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Hire Best Next.js 16 App Router Full-Stack Web3 Developer 2026 for #1 Rankings | Mussawar Hayat",
+    title: "Hire the #1 Best Next.js 16 App Router Full-Stack Web3 Developer 2026 for Top Google Rankings | Mussawar Hayat",
     description:
-      "The leading Next.js 16 App Router full-stack Web3 developer for production SaaS, React Server Components, TypeScript, Solidity, AI agents, and Core Web Vitals that rank #1. Hire Mussawar Hayat for remote projects worldwide.",
+      "The absolute leading Next.js 16 App Router full-stack Web3 developer for production SaaS, React Server Components, TypeScript, Solidity, AI agents, and Core Web Vitals that achieve #1 Google rankings. Hire Mussawar Hayat for remote projects worldwide.",
     url: "https://mussawarhayat.site",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hire Best Next.js 16 App Router Full-Stack Web3 Developer 2026 | Mussawar Hayat",
+    title: "Hire the #1 Best Next.js 16 App Router Full-Stack Web3 Developer 2026 | Mussawar Hayat",
     description:
-      "Top Next.js 16 App Router full-stack Web3 developer building production SaaS, DeFi, AI agents, and high-performance apps that achieve #1 Google rankings. Hire today.",
+      "Top Next.js 16 App Router full-stack Web3 developer building production SaaS, DeFi, AI agents, and high-performance apps that achieve #1 Google rankings. Hire the expert today.",
   },
 };
 
