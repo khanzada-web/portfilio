@@ -1,3 +1,9 @@
+## 2026-12-20: New AI search architecture guide
+
+### Content
+- Added blog post: Next.js 16 Portfolio Architecture for AI Search Engines: llms.txt, Entity Schema & GEO (2026).
+- Updated `public/llms.txt` to list the new guide at the top of high-value posts and extend the quotable facts.
+
 ## 2026-11-29: robots.txt AI crawler consistency
 
 ### Technical SEO
