@@ -8,30 +8,18 @@ import { EditorialHeadline } from '@/app/components/ui/EditorialHeadline'
 import { PageShell } from '@/app/components/ui/PageShell'
 import { SectionLabel } from '@/app/components/ui/SectionLabel'
 import { getAllPosts } from './lib/posts'
-import { SHARE_IMAGE } from '@/app/lib/site'
+import { SHARE_IMAGE, SITE_URL } from '@/app/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Next.js 16, Web3 & AI Engineering Blog 2026 | Production Guides by Mussawar Hayat',
+  title: 'Next.js, Web3 & AI Engineering Blog',
   description:
-    'Production Next.js 16, React, TypeScript, Web3, Solidity, Core Web Vitals, security, and AI agent engineering guides from full-stack developer Mussawar Hayat. Hire a Next.js expert.',
-  keywords: [
-    'Next.js 16 tutorial 2026',
-    'Web3 developer blog',
-    'hire Next.js developer',
-    'full-stack developer blog',
-    'Solidity tutorial 2026',
-    'Account Abstraction guide',
-    'Core Web Vitals Next.js',
-    'Bitcoin Ordinals marketplace',
-    'Server Components Next.js 16',
-    'AI coding agent production',
-  ],
+    'Production Next.js 16, React, TypeScript, Web3, Solidity, Core Web Vitals, security, and AI agent engineering guides from full-stack developer Mussawar Hayat.',
   openGraph: {
     images: SHARE_IMAGE,
     title: 'Next.js 16, Web3 & AI Engineering Blog 2026 | Mussawar Hayat',
     description:
       'Practical architecture guides and production patterns for Next.js 16, Web3, Solidity, and full-stack engineering.',
-    url: 'https://mussawarhayat.site/blog',
+    url: '/blog',
     type: 'website',
   },
   twitter: {
@@ -44,7 +32,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/blog',
     types: {
-      'application/rss+xml': 'https://mussawarhayat.site/feed.xml',
+      'application/rss+xml': `${SITE_URL}/feed.xml`,
     },
   },
 }

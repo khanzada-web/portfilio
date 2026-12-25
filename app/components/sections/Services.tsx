@@ -15,7 +15,7 @@ const SERVICES: ServiceItem[] = [
     icon: <FiMonitor />,
     title: 'Next.js 16 Web Architecture',
     description:
-      'High-performance Next.js 16 and React applications with Server Components optimized for speed, SEO, and global scalability. SSR, ISR, and edge-network ready for #1 rankings.',
+      'High-performance Next.js 16 and React applications with Server Components optimized for speed, SEO, and global scalability. SSR, ISR, and edge-network ready.',
     tags: ['Next.js 16', 'React', 'TypeScript', 'Tailwind'],
     category: 'Frontend',
   },
@@ -42,7 +42,7 @@ const SERVICES: ServiceItem[] = [
     icon: <FiActivity />,
     title: 'UI/UX Engineering',
     description:
-      'Immersive digital interfaces built with precision — focused on user psychology, conversion flow, and animation-driven experiences that support Core Web Vitals for top rankings.',
+      'Immersive digital interfaces built with precision — focused on user psychology, conversion flow, and animation-driven experiences that support Core Web Vitals.',
     tags: ['Figma', 'Framer Motion', 'UI/UX', 'Design Systems'],
     category: 'Design',
   },
@@ -58,9 +58,9 @@ const SERVICES: ServiceItem[] = [
   {
     id: '06',
     icon: <FiZap />,
-    title: 'Performance Ops for #1 Rankings',
+    title: 'Performance Ops',
     description:
-      'Deep optimisation of existing products — Core Web Vitals (LCP, INP, CLS), bundle splitting, caching strategies, and Lighthouse 100 audits for top Google rankings.',
+      'Deep optimisation of existing products — Core Web Vitals (LCP, INP, CLS), bundle splitting, caching strategies, and Lighthouse 100 audits.',
     tags: ['Lighthouse', 'Web Vitals', 'CDN', 'Caching'],
     category: 'Optimisation',
   },
@@ -108,7 +108,7 @@ export function Services() {
         >
           <p>
             From initial product architecture with Next.js 16 App Router to cloud deployments and smart contracts, I deliver scalable, production-grade
-            applications engineered for performance, security, Core Web Vitals, and #1 Google rankings.
+            applications engineered for performance, security, and Core Web Vitals.
           </p>
         </EditorialHeadline>
 
@@ -118,7 +118,7 @@ export function Services() {
 
         <Reveal className="mt-20 flex flex-col items-start justify-between gap-8 border-t border-white/10 pt-10 md:flex-row md:items-center">
           <p className="max-w-md font-sans text-base leading-relaxed text-white/70">
-            Need something outside this list? Most projects mix several of these for top-ranking Next.js sites.
+            Need something outside this list? Most projects mix several of these.
           </p>
           <Magnetic>
             <Link href="/services" className="btn-neon group/cta h-14 gap-3 rounded-full pl-7 pr-2 text-sm normal-case tracking-wide">

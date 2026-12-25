@@ -43,7 +43,7 @@ export function renderShareCard() {
             MH
           </div>
           <div style={{ display: 'flex', fontSize: 26, color: 'rgba(255,255,255,0.7)', letterSpacing: 2 }}>
-            MUSSAWARHAYAT.SITE
+            MUSSAWARHAYAT.FUN
           </div>
         </div>
 

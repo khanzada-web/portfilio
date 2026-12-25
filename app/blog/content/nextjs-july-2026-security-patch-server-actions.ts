@@ -4,7 +4,7 @@ export const content = `<div class=\"intro-section\"><h2>July 2026 Next.js Secur
 const nextConfig = {
   experimental: {
     serverActions: {
-      allowedOrigins: ['mussawarhayat.site', 'www.mussawarhayat.site'],
+      allowedOrigins: ['mussawarhayat.fun', 'www.mussawarhayat.fun'],
     },
   },
 }

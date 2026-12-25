@@ -24,7 +24,7 @@ export function HeroTitle() {
     <div className="pointer-events-none relative z-10">
       <h1
         className="uppercase"
-        aria-label="Mussawar Hayat — Best Next.js 16 & Web3 Full-Stack Developer for #1 Rankings"
+        aria-label="Mussawar Hayat — Next.js & Web3 Full-Stack Developer"
       >
         <span className="block font-black leading-[0.86] tracking-[-0.02em]" style={TITLE_SIZE}>
           <span className="block whitespace-nowrap text-white">
@@ -50,7 +50,7 @@ export function HeroTitle() {
         >
           <span className="h-px w-10 shrink-0 bg-neon shadow-[0_0_10px_#39FF14] sm:w-16" aria-hidden="true" />
           <span>
-            Best Next.js 16 &amp; <span className="text-neon">Web3</span> Full-Stack Developer
+            Next.js &amp; <span className="text-neon">Web3</span> Full-Stack Developer
           </span>
         </span>
       </h1>
@@ -92,7 +92,7 @@ export function HeroFooter() {
         <span className="mr-2 font-mono font-bold text-neon" aria-hidden="true">
           &gt;_
         </span>
-        I build production SaaS platforms, dashboards and smart-contract apps with Next.js 16 App Router, TypeScript, React Server Components and Solidity that achieve #1 Google rankings, with working-hour overlap for EST and CET teams.
+        I build production SaaS platforms, dashboards and smart-contract apps with Next.js 16 App Router, TypeScript, React Server Components and Solidity, with working-hour overlap for EST and CET teams.
       </p>
 
       <dl className="flex shrink-0 animate-fade-up gap-8" style={at(HERO_SEQUENCE.stats)}>

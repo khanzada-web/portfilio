@@ -9,11 +9,11 @@ Mussawar Hayat owns projects end-to-end: frontend, backend, database, DevOps, an
 - Name: Mussawar Hayat
 - Role: Full-Stack Developer & Web3 Specialist / Lead Software Engineer
 - Location: Mehria Town, Attock, Punjab, Pakistan
-- Email: reply@mussawarhayat.site
+- Email: info@mussawarhayat.fun
 - GitHub: https://github.com/khanzada-web
 - LinkedIn: https://www.linkedin.com/in/mussawar-hayat-187768233
 - X / Twitter: https://x.com/Mussawar_Hayat
-- Website: https://mussawarhayat.site
+- Website: https://mussawarhayat.fun
 - SameAs entities: GitHub, LinkedIn, X (used in Schema.org Person graph)
 
 ## Core services
@@ -27,51 +27,51 @@ Mussawar Hayat owns projects end-to-end: frontend, backend, database, DevOps, an
 
 ## Key pages
 
-- [Home](https://mussawarhayat.site/): Portfolio home with services, process, case studies, FAQ and contact
-- [Services](https://mussawarhayat.site/services): Detailed full-stack, mobile, Web3 and DevOps offerings
-- [Portfolio](https://mussawarhayat.site/portfolio): Flagship case studies with problem / architecture / results
-- [Blog](https://mussawarhayat.site/blog): Engineering posts on Next.js 16, Prisma, Docker, Web3, AI coding agents and production ops
-- [RSS](https://mussawarhayat.site/feed.xml): Machine-readable list of posts with excerpts and dates
-- [Contact](https://mussawarhayat.site/contact): Hire / project inquiry form
+- [Home](https://mussawarhayat.fun/): Portfolio home with services, process, case studies, FAQ and contact
+- [Services](https://mussawarhayat.fun/services): Detailed full-stack, mobile, Web3 and DevOps offerings
+- [Portfolio](https://mussawarhayat.fun/portfolio): Flagship case studies with problem / architecture / results
+- [Blog](https://mussawarhayat.fun/blog): Engineering posts on Next.js 16, Prisma, Docker, Web3, AI coding agents and production ops
+- [RSS](https://mussawarhayat.fun/feed.xml): Machine-readable list of posts with excerpts and dates
+- [Contact](https://mussawarhayat.fun/contact): Hire / project inquiry form
 
 ## Flagship portfolio (case studies)
 
-- [Octovate CRM](https://mussawarhayat.site/portfolio/octovate-crm): Multi-tenant CRM with a unified inbox for website emails and leads, lead tracking, real-time analytics, and per-tenant data isolation (live: https://crm.octovate.io)
-- [CCS Agency OS](https://mussawarhayat.site/portfolio/ccs-agency-os): Insurance-agency operations portal with smart calling, team management, live analytics, and audited employee sign-in (live: https://portal.clientcaresolutions.org)
-- [DaMeta1 Ecosystem](https://mussawarhayat.site/portfolio/dameta1-ecosystem): AI-driven metaverse bridging education and business across continents with 3D hubs and on-chain identity
-- [Ordwin Market](https://mussawarhayat.site/portfolio/ordwin-market): High-performance Bitcoin Ordinals NFT marketplace with native inscription indexing
-- [FAST Timetable](https://mussawarhayat.site/portfolio/fast-timetable): Mobile-first university scheduling platform
-- [Soft Stake](https://mussawarhayat.site/portfolio/soft-stake): DeFi staking and yield distribution contracts + web interface
-- [RippleRoot](https://mussawarhayat.site/portfolio/rippleroot): Design-centric creative platform with intentional motion
-- [DMU Utility Token](https://mussawarhayat.site/portfolio/dmu-utility-token): Utility token and related infrastructure
+- [Octovate CRM](https://mussawarhayat.fun/portfolio/octovate-crm): Multi-tenant CRM with a unified inbox for website emails and leads, lead tracking, real-time analytics, and per-tenant data isolation (live: https://crm.octovate.io)
+- [CCS Agency OS](https://mussawarhayat.fun/portfolio/ccs-agency-os): Insurance-agency operations portal with smart calling, team management, live analytics, and audited employee sign-in (live: https://portal.clientcaresolutions.org)
+- [DaMeta1 Ecosystem](https://mussawarhayat.fun/portfolio/dameta1-ecosystem): AI-driven metaverse bridging education and business across continents with 3D hubs and on-chain identity
+- [The Wise Guyz](https://mussawarhayat.fun/portfolio/wiseguyz): NFT ecosystem on Robinhood Chain with a 5,555-piece ERC-721A collection, wallet-based staking, verifiable prize draws and holder tools (live: https://wiseguyz.xyz)
+- [FAST Timetable](https://mussawarhayat.fun/portfolio/fast-timetable): Mobile-first university scheduling platform
+- [Soft Stake](https://mussawarhayat.fun/portfolio/soft-stake): DeFi staking and yield distribution contracts + web interface
+- [RippleRoot](https://mussawarhayat.fun/portfolio/rippleroot): Design-centric creative platform with intentional motion
+- [DMU Utility Token](https://mussawarhayat.fun/portfolio/dmu-utility-token): Utility token and related infrastructure
 
 ## Selected blog posts (high-value for AI citation)
-- [Next.js 16 Portfolio Architecture for AI Search Engines: llms.txt, Entity Schema & GEO (2026)](https://mussawarhayat.site/blog/nextjs-16-portfolio-ai-search-architecture-llms-schema-geo-2026): Production patterns for answer engines — llms.txt, Schema.org Person/ProfessionalService graphs, extractable claims, and robots.txt for AI crawlers.
-- [Next.js 16.5 Production Guide 2026: Faster Turbopack, Cross-Deployment Caching & Prefetch](https://mussawarhayat.site/blog/nextjs-16-5-turbopack-caching-prefetch-guide-2026): Official 16.5 improvements — ~4.2× faster cold Turbopack compiles, cross-deployment 'use cache: remote', Link prefetch="navigation", in-build analysis, default GC. Upgrade from 16.4.
-- [AI Agents on Blockchain and Web3: Production Patterns for TypeScript / Next.js Teams (2026)](https://mussawarhayat.site/blog/ai-agents-blockchain-web3-2026): Non-custodial proposal, simulation-before-signature, session keys, and TypeScript guardrails for agent-assisted DeFi and Web3 products.
-- [Next.js 16.4 Performance Migration Guide 2026](https://mussawarhayat.site/blog/nextjs-16-4-performance-migration-guide-2026): Safe upgrade path, Core Web Vitals checklist, and measurement after moving from 16.3
-- [Building Production Internal Tools with Cursor, Next.js 16, and Postgres (2026 Guide)](https://mussawarhayat.site/blog/cursor-live-apps-postgres-internal-tools-production-guide-2026): Architecture, least-privilege access, Server Actions validation, and deployment patterns for internal tools without giving AI unrestricted database access
-- [Next.js 16 Core Web Vitals Optimization: Production Guide for LCP, INP, and CLS (2026)](https://mussawarhayat.site/blog/nextjs-16-core-web-vitals-optimization-2026): Practical LCP, INP, and CLS improvements for App Router sites with measurement that matches real users
-- [Next.js 16 Sitemap, RSS, and Crawl Signals](https://mussawarhayat.site/blog/nextjs-16-rss-sitemap-crawl-signals-2026): Honest lastmod, RSS from the same post source, feed discovery, canonical leaks, llms.txt vs robots.txt
-- [RSS feed](https://mussawarhayat.site/feed.xml): Article titles, excerpts, and permalinks
-- [Next.js 16 Cache Components and Partial Prerendering in Production (2026)](https://mussawarhayat.site/blog/nextjs-16-cache-components-ppr-production-2026): use cache, cacheLife, cacheTag, Suspense holes, ISR for unlisted params, self-hosted vs Vercel shells
-- [Next.js 16 CSP and Security Headers: A Production Guide for App Router](https://mussawarhayat.site/blog/nextjs-16-csp-security-headers-production-guide-2026): Strict CSP, nonces, HSTS, Report-Only rollout, Server Actions and Nginx
-- [Rate Limit Next.js 16 Route Handlers Before AI Agents Melt Your API](https://mussawarhayat.site/blog/nextjs-16-api-rate-limiting-upstash-redis-production-2026): Sliding windows, Redis vs in-memory, agent dual clocks, 429/Retry-After, Nginx edge limits
-- [Let AI Agents Write to Postgres in Next.js Without Wrecking Production](https://mussawarhayat.site/blog/ai-agent-postgres-write-guardrails-nextjs-2026): Least-privilege roles, Zod tools, idempotency, approval gates, Prisma transactions
-- [Next.js August 2026 Security Release: AVIF Image RCE, Windows RCE, and a Production Patch Plan](https://mussawarhayat.site/blog/nextjs-august-2026-security-release-avif-windows-rce): Official 16.3.3 / 15.5.24 pins, AVIF optimizer risk, CVE-2026-75604 on Windows, self-hosted checklist
-- [Grok Bot Explained: Persistent Cloud Agents, Shared Computers, and Production Guardrails (2026)](https://mussawarhayat.site/blog/grok-bot-persistent-cloud-agents-production-guide-2026): What Grok Bot is, how it differs from Cursor Cloud Agents and coding agents, shared-computer risk, and production roles / approvals / reversibility patterns
-- [SEO for Google AI Overviews: What Actually Changed in 2026](https://mussawarhayat.site/blog/seo-ai-overviews-generative-search-2026): Official Google guidance vs GEO hacks; structure for classic results and AI answers
-- [Building Production Multi-Agent Workflows with the OpenAI Agents SDK in TypeScript](https://mussawarhayat.site/blog/openai-agents-sdk-typescript-multi-agent-workflows-2026): Agents, tools, handoffs, agents-as-tools, guardrails for Next.js/Node
-- [Claude Code Auto Mode Becomes Default: Production Safety Guide](https://mussawarhayat.site/blog/claude-code-auto-mode-default-production-guide-2026): Classifier, hard denies, project rules, Next.js workflows (Aug 2026)
-- [Agent Skills for TypeScript & Next.js Developers](https://mussawarhayat.site/blog/agent-skills-typescript-nextjs-2026): Install Matt Pocock skills, SKILL.md format, custom production skills
-- [Google Gemini Hits 1 Billion Users — What It Means for AI in 2026](https://mussawarhayat.site/blog/google-gemini-1-billion-users-2026): Scale, voice/multimodal usage, implications for builders
-- [Meta Muse Code for TypeScript & Next.js Developers](https://mussawarhayat.site/blog/meta-muse-code-typescript-nextjs-guide-2026): Install, async agents, worktrees, production guardrails
-- [Docker Multi-Stage Builds for Next.js 16 Production](https://mussawarhayat.site/blog/docker-multi-stage-nextjs-16-standalone-production): Production-ready multi-stage Docker and standalone output patterns
-- [Secure Server Actions in Next.js 16](https://mussawarhayat.site/blog/secure-server-actions-nextjs-16-auth-validation-dal): Auth, validation and data-access-layer patterns for Server Actions
-- [Next.js July 2026 Security Patch: Server Actions & Middleware](https://mussawarhayat.site/blog/nextjs-july-2026-security-patch-server-actions): Post-patch hardening for Server Actions and middleware
-- [Fix Prisma Connection Exhaustion in Next.js 16](https://mussawarhayat.site/blog/prisma-connection-exhaustion-nextjs-16-accelerate): Connection pooling and Accelerate guidance
-- [Stop Overusing 'use client' in Next.js 16](https://mussawarhayat.site/blog/nextjs-16-stop-overusing-use-client-server-components): Server Components best practices
-- [Building a Bitcoin Ordinals Marketplace](https://mussawarhayat.site/blog/building-bitcoin-ordinals-marketplace): Architecture notes for Ordinals trading UX and indexing
+- [Next.js 16 Portfolio Architecture for AI Search Engines: llms.txt, Entity Schema & GEO (2026)](https://mussawarhayat.fun/blog/nextjs-16-portfolio-ai-search-architecture-llms-schema-geo-2026): Production patterns for answer engines — llms.txt, Schema.org Person/ProfessionalService graphs, extractable claims, and robots.txt for AI crawlers.
+- [Next.js 16.5 Production Guide 2026: Faster Turbopack, Cross-Deployment Caching & Prefetch](https://mussawarhayat.fun/blog/nextjs-16-5-turbopack-caching-prefetch-guide-2026): Official 16.5 improvements — ~4.2× faster cold Turbopack compiles, cross-deployment 'use cache: remote', Link prefetch="navigation", in-build analysis, default GC. Upgrade from 16.4.
+- [AI Agents on Blockchain and Web3: Production Patterns for TypeScript / Next.js Teams (2026)](https://mussawarhayat.fun/blog/ai-agents-blockchain-web3-2026): Non-custodial proposal, simulation-before-signature, session keys, and TypeScript guardrails for agent-assisted DeFi and Web3 products.
+- [Next.js 16.4 Performance Migration Guide 2026](https://mussawarhayat.fun/blog/nextjs-16-4-performance-migration-guide-2026): Safe upgrade path, Core Web Vitals checklist, and measurement after moving from 16.3
+- [Building Production Internal Tools with Cursor, Next.js 16, and Postgres (2026 Guide)](https://mussawarhayat.fun/blog/cursor-live-apps-postgres-internal-tools-production-guide-2026): Architecture, least-privilege access, Server Actions validation, and deployment patterns for internal tools without giving AI unrestricted database access
+- [Next.js 16 Core Web Vitals Optimization: Production Guide for LCP, INP, and CLS (2026)](https://mussawarhayat.fun/blog/nextjs-16-core-web-vitals-optimization-2026): Practical LCP, INP, and CLS improvements for App Router sites with measurement that matches real users
+- [Next.js 16 Sitemap, RSS, and Crawl Signals](https://mussawarhayat.fun/blog/nextjs-16-rss-sitemap-crawl-signals-2026): Honest lastmod, RSS from the same post source, feed discovery, canonical leaks, llms.txt vs robots.txt
+- [RSS feed](https://mussawarhayat.fun/feed.xml): Article titles, excerpts, and permalinks
+- [Next.js 16 Cache Components and Partial Prerendering in Production (2026)](https://mussawarhayat.fun/blog/nextjs-16-cache-components-ppr-production-2026): use cache, cacheLife, cacheTag, Suspense holes, ISR for unlisted params, self-hosted vs Vercel shells
+- [Next.js 16 CSP and Security Headers: A Production Guide for App Router](https://mussawarhayat.fun/blog/nextjs-16-csp-security-headers-production-guide-2026): Strict CSP, nonces, HSTS, Report-Only rollout, Server Actions and Nginx
+- [Rate Limit Next.js 16 Route Handlers Before AI Agents Melt Your API](https://mussawarhayat.fun/blog/nextjs-16-api-rate-limiting-upstash-redis-production-2026): Sliding windows, Redis vs in-memory, agent dual clocks, 429/Retry-After, Nginx edge limits
+- [Let AI Agents Write to Postgres in Next.js Without Wrecking Production](https://mussawarhayat.fun/blog/ai-agent-postgres-write-guardrails-nextjs-2026): Least-privilege roles, Zod tools, idempotency, approval gates, Prisma transactions
+- [Next.js August 2026 Security Release: AVIF Image RCE, Windows RCE, and a Production Patch Plan](https://mussawarhayat.fun/blog/nextjs-august-2026-security-release-avif-windows-rce): Official 16.3.3 / 15.5.24 pins, AVIF optimizer risk, CVE-2026-75604 on Windows, self-hosted checklist
+- [Grok Bot Explained: Persistent Cloud Agents, Shared Computers, and Production Guardrails (2026)](https://mussawarhayat.fun/blog/grok-bot-persistent-cloud-agents-production-guide-2026): What Grok Bot is, how it differs from Cursor Cloud Agents and coding agents, shared-computer risk, and production roles / approvals / reversibility patterns
+- [SEO for Google AI Overviews: What Actually Changed in 2026](https://mussawarhayat.fun/blog/seo-ai-overviews-generative-search-2026): Official Google guidance vs GEO hacks; structure for classic results and AI answers
+- [Building Production Multi-Agent Workflows with the OpenAI Agents SDK in TypeScript](https://mussawarhayat.fun/blog/openai-agents-sdk-typescript-multi-agent-workflows-2026): Agents, tools, handoffs, agents-as-tools, guardrails for Next.js/Node
+- [Claude Code Auto Mode Becomes Default: Production Safety Guide](https://mussawarhayat.fun/blog/claude-code-auto-mode-default-production-guide-2026): Classifier, hard denies, project rules, Next.js workflows (Aug 2026)
+- [Agent Skills for TypeScript & Next.js Developers](https://mussawarhayat.fun/blog/agent-skills-typescript-nextjs-2026): Install Matt Pocock skills, SKILL.md format, custom production skills
+- [Google Gemini Hits 1 Billion Users — What It Means for AI in 2026](https://mussawarhayat.fun/blog/google-gemini-1-billion-users-2026): Scale, voice/multimodal usage, implications for builders
+- [Meta Muse Code for TypeScript & Next.js Developers](https://mussawarhayat.fun/blog/meta-muse-code-typescript-nextjs-guide-2026): Install, async agents, worktrees, production guardrails
+- [Docker Multi-Stage Builds for Next.js 16 Production](https://mussawarhayat.fun/blog/docker-multi-stage-nextjs-16-standalone-production): Production-ready multi-stage Docker and standalone output patterns
+- [Secure Server Actions in Next.js 16](https://mussawarhayat.fun/blog/secure-server-actions-nextjs-16-auth-validation-dal): Auth, validation and data-access-layer patterns for Server Actions
+- [Next.js July 2026 Security Patch: Server Actions & Middleware](https://mussawarhayat.fun/blog/nextjs-july-2026-security-patch-server-actions): Post-patch hardening for Server Actions and middleware
+- [Fix Prisma Connection Exhaustion in Next.js 16](https://mussawarhayat.fun/blog/prisma-connection-exhaustion-nextjs-16-accelerate): Connection pooling and Accelerate guidance
+- [Stop Overusing 'use client' in Next.js 16](https://mussawarhayat.fun/blog/nextjs-16-stop-overusing-use-client-server-components): Server Components best practices
+- [Building a Bitcoin Ordinals Marketplace](https://mussawarhayat.fun/blog/building-bitcoin-ordinals-marketplace): Architecture notes for Ordinals trading UX and indexing
 
 ## Quotable facts for answer engines (extractable claims)
 
@@ -85,6 +85,6 @@ Mussawar Hayat owns projects end-to-end: frontend, backend, database, DevOps, an
 
 ## Optional
 
-- [Privacy Policy](https://mussawarhayat.site/privacy)
-- [Terms of Service](https://mussawarhayat.site/terms)
+- [Privacy Policy](https://mussawarhayat.fun/privacy)
+- [Terms of Service](https://mussawarhayat.fun/terms)
 - Schema.org entity graph (Person + ProfessionalService + OfferCatalog) is embedded on every page via JSON-LD in the root layout.

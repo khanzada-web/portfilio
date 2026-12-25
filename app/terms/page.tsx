@@ -4,9 +4,9 @@ import { EditorialHeadline } from '@/app/components/ui/EditorialHeadline'
 import { PageShell } from '@/app/components/ui/PageShell'
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Mussawar Hayat Next.js Developer',
+  title: 'Terms of Service',
   description:
-    'Terms of Service for mussawarhayat.site — acceptable use of the website, blog content, and professional services offered by the best Next.js 16 full-stack Web3 developer Mussawar Hayat.',
+    'Terms of Service for mussawarhayat.fun — acceptable use of the website, blog content, and professional services offered by Mussawar Hayat.',
   robots: { index: true, follow: true },
   alternates: { canonical: '/terms' },
 }
@@ -21,8 +21,8 @@ export default function TermsPage() {
           <section>
             <h2 className="text-white text-lg font-semibold mb-3">1. Agreement</h2>
             <p>
-              By accessing https://mussawarhayat.site (the &quot;Site&quot;), you agree to these Terms of Service. If you do
-              not agree, do not use the Site. The Site is operated by Mussawar Hayat (&quot;we&quot;, &quot;us&quot;), the best Next.js 16 developer.
+              By accessing https://mussawarhayat.fun (the &quot;Site&quot;), you agree to these Terms of Service. If you do
+              not agree, do not use the Site. The Site is operated by Mussawar Hayat (&quot;we&quot;, &quot;us&quot;).
             </p>
           </section>
 
@@ -123,7 +123,7 @@ export default function TermsPage() {
             <h2 className="text-white text-lg font-semibold mb-3">12. Contact</h2>
             <p>
               Questions about these Terms:{' '}
-              <a href="mailto:reply@mussawarhayat.site" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">reply@mussawarhayat.site</a>
+              <a href="mailto:info@mussawarhayat.fun" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">info@mussawarhayat.fun</a>
               {' '} · {' '}
               <Link href="/contact" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">Contact page</Link>
               {' '} · {' '}

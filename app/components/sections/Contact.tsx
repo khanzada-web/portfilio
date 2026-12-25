@@ -7,7 +7,7 @@ import { EditorialHeadline } from '../ui/EditorialHeadline';
 import { ContactForm } from './ContactForm';
 
 const CONTACT_INFO = [
-  { icon: FiMail, label: 'Email', value: 'reply@mussawarhayat.site', href: 'mailto:reply@mussawarhayat.site' },
+  { icon: FiMail, label: 'Email', value: 'info@mussawarhayat.fun', href: 'mailto:info@mussawarhayat.fun' },
   { icon: FiMapPin, label: 'Location', value: 'Attock, Pakistan (Remote worldwide)', href: null },
 ] as const;
 

@@ -1,3 +1,5 @@
+import { SITE_URL } from '../../lib/site'
+
 interface BreadcrumbItem {
   name: string
   url: string
@@ -15,7 +17,7 @@ export function BreadcrumbSchema({ items }: BreadcrumbSchemaProps) {
       "@type": "ListItem",
       "position": index + 1,
       "name": item.name,
-      "item": `https://mussawarhayat.site${item.url}`
+      "item": `${SITE_URL}${item.url}`
     }))
   }
 

@@ -4,6 +4,9 @@ import "./globals.css";
 import Script from "next/script";
 import { MotionProvider } from "./components/motion/MotionProvider";
 import { SiteSchema } from "./components/seo/SiteSchema";
+import { SITE_URL } from "./lib/site";
+
+const GTM_ID = "GTM-NDPD5PTZ";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,15 +30,15 @@ const orbitron = Orbitron({
 
 export const metadata: Metadata = {
   title: {
-    default: "Hire Best Next.js 16 Full-Stack & Web3 Developer 2026 for #1 Rankings | Mussawar Hayat",
+    default: "Mussawar Hayat | Next.js & Web3 Full-Stack Developer",
     template: "%s | Mussawar Hayat",
   },
   description:
-    "Hire the best Next.js 16 full-stack & Web3 developer for production SaaS, React Server Components, TypeScript apps, Solidity DApps, Core Web Vitals #1 rankings, and AI agents. Remote freelance for North America & Europe startups.",
-  authors: [{ name: "Mussawar Hayat", url: "https://mussawarhayat.site" }],
+    "Mussawar Hayat is a Next.js full-stack and Web3 developer building production SaaS, React and TypeScript apps, and Solidity DApps for remote clients.",
+  authors: [{ name: "Mussawar Hayat", url: SITE_URL }],
   creator: "Mussawar Hayat",
   publisher: "Mussawar Hayat",
-  metadataBase: new URL("https://mussawarhayat.site"),
+  metadataBase: new URL(SITE_URL),
   alternates: {
     canonical: "/",
   },
@@ -58,17 +61,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://mussawarhayat.site",
-    title: "Hire Best Next.js 16 Full-Stack & Web3 Developer 2026 for #1 Rankings | Mussawar Hayat",
+    title: "Mussawar Hayat | Next.js & Web3 Full-Stack Developer",
     description:
       "Next.js 16 full-stack & Web3 developer for high-performance SaaS, React Server Components, TypeScript, Solidity DApps, Core Web Vitals, and AI agents. Remote freelance for North America and Europe startups.",
     siteName: "Mussawar Hayat",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hire Best Next.js 16 Full-Stack & Web3 Developer 2026 | Mussawar Hayat",
+    title: "Mussawar Hayat | Next.js & Web3 Full-Stack Developer",
     description:
-      "Expert Next.js 16 full-stack and Web3 developer building high-performance SaaS, web, mobile, blockchain apps, and AI agents that rank #1. Available for remote freelance projects worldwide.",
+      "Next.js full-stack and Web3 developer building SaaS, web, mobile and blockchain apps. Available for remote freelance projects worldwide.",
     creator: "@Mussawar_Hayat",
   },
   verification: {
@@ -92,27 +94,17 @@ export default function RootLayout({
   return (
     <html lang="en" dir="ltr" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
-        <Script id="gtm-on-interaction" strategy="lazyOnload">
+        <Script id="gtm" strategy="afterInteractive">
           {`
-            (function() {
-              var loaded = false;
-              function loadGTM() {
-                if (loaded) return;
-                loaded = true;
-                (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-                j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-                'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-                })(window,document,'script','dataLayer','GTM-P3GKJN4G');
-              }
-              ['click','scroll','keydown','touchstart'].forEach(function(ev) {
-                document.addEventListener(ev, loadGTM, { capture: true, passive: true, once: true });
-              });
-            })();
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
           `}
         </Script>
+        <Script id="gtm-src" strategy="afterInteractive" src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
         <link rel="manifest" href="/site.webmanifest" />
-        <link rel="alternate" type="application/rss+xml" title="Mussawar Hayat — Blog" href="https://mussawarhayat.site/feed.xml" />
+        <link rel="alternate" type="application/rss+xml" title="Mussawar Hayat — Blog" href={`${SITE_URL}/feed.xml`} />
       </head>
       <body
         suppressHydrationWarning
@@ -120,7 +112,7 @@ export default function RootLayout({
       >
         <noscript>
           <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-P3GKJN4G"
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
             height="0"
             width="0"
             style={{ display: "none", visibility: "hidden" }}

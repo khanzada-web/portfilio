@@ -1,6 +1,6 @@
 # Mussawar Hayat — Portfolio & Technical Blog
 
-Production Next.js 16 App Router site for [mussawarhayat.site](https://mussawarhayat.site): full-stack & Web3 developer portfolio, case studies, and engineering blog.
+Production Next.js 16 App Router site for [mussawarhayat.fun](https://mussawarhayat.fun): full-stack & Web3 developer portfolio, case studies, and engineering blog.
 
 ## Stack
 

@@ -10,32 +10,23 @@ import { PROJECTS } from '@/app/lib/projects';
 import { SHARE_IMAGE } from '@/app/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Next.js 16 & Web3 Portfolio Case Studies 2026 for #1 Rankings | Hire Best Developer Mussawar Hayat',
+  title: 'Next.js & Web3 Portfolio — Case Studies',
   description:
-    'Production Next.js 16 and Web3 portfolio case studies by the best full-stack developer Mussawar Hayat: SaaS, DeFi staking, Bitcoin Ordinals marketplace, and metaverse products — problem, architecture, measured results, and Core Web Vitals. Hire for top rankings.',
-  keywords: [
-    'best Next.js 16 portfolio 2026',
-    'Web3 developer portfolio case studies',
-    'hire Next.js full-stack developer portfolio #1',
-    'Bitcoin Ordinals marketplace case study',
-    'DeFi developer case study expert',
-    'full-stack project portfolio Next.js',
-    'Mussawar Hayat portfolio for hire',
-  ],
+    'Case studies by Mussawar Hayat: SaaS, DeFi staking, an NFT ecosystem, and metaverse products, each with problem, architecture, and results.',
   alternates: { canonical: '/portfolio' },
   openGraph: {
     images: SHARE_IMAGE,
     title: 'Next.js 16 & Web3 Portfolio Case Studies 2026 | Mussawar Hayat',
     description:
-      'Featured projects and case studies: Next.js 16, React Server Components, Solidity, Bitcoin Ordinals, and DevOps by the top developer Mussawar Hayat.',
-    url: 'https://mussawarhayat.site/portfolio',
+      'Featured projects and case studies: Next.js 16, React Server Components, Solidity, NFT platforms, and DevOps by Mussawar Hayat.',
+    url: '/portfolio',
     type: 'website',
   },
   twitter: {
     images: SHARE_IMAGE,
     card: 'summary_large_image',
     title: 'Next.js 16 & Web3 Portfolio | Mussawar Hayat',
-    description: 'Full-stack and Web3 project case studies by the best Next.js developer Mussawar Hayat.',
+    description: 'Full-stack and Web3 project case studies by Mussawar Hayat.',
   },
 };
 
@@ -63,9 +54,9 @@ export default function PortfolioPage() {
           accent="Portfolio"
         >
           <p>
-            Hire-ready case studies from Mussawar Hayat, the best Next.js 16 full-stack and Web3 developer. Flagship work covers SaaS, DeFi
-            staking, Bitcoin Ordinals marketplaces, and metaverse products — each with problem breakdown, architecture, measured
-            outcomes, and Core Web Vitals for #1 rankings. See <Link href="/services" className="text-neon underline">services</Link> for engagement options.
+            Hire-ready case studies from Mussawar Hayat, a Next.js full-stack and Web3 developer. Flagship work covers SaaS, DeFi
+            staking, NFT ecosystems, and metaverse products — each with problem breakdown, architecture, and
+            measured outcomes. See <Link href="/services" className="text-neon underline">services</Link> for engagement options.
           </p>
         </EditorialHeadline>
 

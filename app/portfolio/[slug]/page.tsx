@@ -7,10 +7,11 @@ import { clampDescription } from '@/app/lib/seo';
 import { EditorialHeadline } from '@/app/components/ui/EditorialHeadline';
 import { PageShell } from '@/app/components/ui/PageShell';
 import { SectionLabel } from '@/app/components/ui/SectionLabel';
-import { SHARE_IMAGE } from '@/app/lib/site';
+import { PERSON, SHARE_IMAGE, SITE_URL } from '@/app/lib/site';
 import {
   getAllProjectSlugs,
   getProjectBySlug,
+  hasCaseStudy,
 } from '@/app/lib/projects';
 
 interface PageProps {
@@ -37,12 +38,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const project = getProjectBySlug(slug);
   if (!project) return { title: 'Project Not Found' };
-  const pageUrl = `https://mussawarhayat.site/portfolio/${slug}`;
+  const pageUrl = `${SITE_URL}/portfolio/${slug}`;
   const description = clampDescription(project.description);
   return {
     title: `${project.title} — Case Study`,
     description,
     alternates: { canonical: pageUrl },
+    ...(!hasCaseStudy(project) && { robots: { index: false, follow: true } }),
     openGraph: {
       images: SHARE_IMAGE,
       title: `${project.title} | Mussawar Hayat Portfolio`,
@@ -85,9 +87,9 @@ export default async function PortfolioProjectPage({ params }: PageProps) {
     '@type': 'CreativeWork',
     name: project.title,
     description: project.description,
-    url: `https://mussawarhayat.site/portfolio/${slug}`,
-    author: { '@id': 'https://mussawarhayat.site/#person' },
-    creator: { '@id': 'https://mussawarhayat.site/#person' },
+    url: `${SITE_URL}/portfolio/${slug}`,
+    author: { '@id': PERSON.id },
+    creator: { '@id': PERSON.id },
     keywords: project.tech.join(', '),
   };
 

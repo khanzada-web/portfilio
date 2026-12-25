@@ -30,6 +30,13 @@ const nextConfig: NextConfig = {
   // which standalone output requires (vercel/next.js#96646).
   output: process.env.VERCEL ? undefined : "standalone",
 
+  async redirects() {
+    return [
+      // Case study removed from the portfolio; keep old links and search results working.
+      { source: "/portfolio/ordwin-market", destination: "/portfolio", permanent: true },
+    ];
+  },
+
   async headers() {
     return [
       {
@@ -51,7 +58,7 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/webp"],
     remotePatterns: [
-      { protocol: "https", hostname: "mussawarhayat.site", port: "", pathname: "/**" },
+      { protocol: "https", hostname: "mussawarhayat.fun", port: "", pathname: "/**" },
       { protocol: "https", hostname: "images.unsplash.com", port: "", pathname: "/**" },
     ],
   },

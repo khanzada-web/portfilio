@@ -8,7 +8,7 @@ import { EditorialHeadline } from '../ui/EditorialHeadline';
 import { SectionGlow } from '../ui/SectionGlow';
 
 const PROFILE = [
-  { label: 'Role', value: 'Best Full-Stack & Web3 Engineer' },
+  { label: 'Role', value: 'Full-Stack & Web3 Engineer' },
   { label: 'Based in', value: 'Attock, Pakistan' },
   { label: 'Clients', value: 'Startups in North America & Europe' },
   { label: 'Time zones', value: 'EST / CET coverage' },
@@ -32,8 +32,8 @@ export default function About() {
       <div className="relative z-10">
         <EditorialHeadline index="02" eyebrow="About" aside="Attock, PK · Working worldwide" solid="One engineer," accent="End-to-end.">
           <p>
-            Mussawar Hayat is the best versatile Full-Stack and Web3 Software Engineer with a track record of delivering robust web, mobile,
-            and decentralized applications for international startups that rank #1.
+            Mussawar Hayat is a versatile Full-Stack and Web3 Software Engineer with a track record of delivering robust web, mobile,
+            and decentralized applications for international startups.
           </p>
         </EditorialHeadline>
 
@@ -43,7 +43,7 @@ export default function About() {
             <figure className="group relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-white/10">
               <Image
                 src="/my-pic.jpeg"
-                alt="Mussawar Hayat, best Full-Stack and Web3 Software Engineer for Next.js 16"
+                alt="Mussawar Hayat, Full-Stack and Web3 Software Engineer"
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"
                 className="object-cover object-[50%_30%] grayscale transition-[filter,scale] duration-700 ease-[var(--ease-brand)] group-hover:scale-[1.03] group-hover:grayscale-0"
@@ -74,7 +74,7 @@ export default function About() {
               </p>
               <p className="mt-5 max-w-2xl font-sans text-lg leading-relaxed text-white/85 md:text-xl">
                 Remote full-stack developer building scalable web and mobile apps—from React Server Components and Node.js to Solidity and VPS
-                deployment for #1 rankings.
+                deployment.
               </p>
               <p className="mt-4 max-w-2xl font-sans text-base leading-relaxed text-white/65">
                 Ideal for early-stage teams and growing startups seeking a dedicated owner who can drive a product from concept to

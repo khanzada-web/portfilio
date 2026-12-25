@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import Link from 'next/link'
 import { FiArrowUpRight } from 'react-icons/fi'
 import { Reveal } from '@/app/components/motion/Reveal'
 import { Stagger, StaggerItem } from '@/app/components/motion/Stagger'
@@ -10,30 +11,21 @@ import { SectionLabel } from '@/app/components/ui/SectionLabel'
 import { SHARE_IMAGE } from '@/app/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Contact — Hire the Best Next.js 16 & Web3 Full-Stack Developer 2026 for #1 Rankings',
+  title: 'Contact — Hire a Next.js & Web3 Developer',
   description:
-    'Contact Mussawar Hayat to hire the best Next.js 16 full-stack and Web3 developer for SaaS, React Server Components, Solidity, Core Web Vitals optimization, AI agents, and production apps that rank #1. Replies within 24 hours. Remote for North America and Europe.',
-  keywords: [
-    'hire best Next.js 16 developer contact',
-    'contact Mussawar Hayat top expert',
-    'hire full-stack Web3 developer 2026',
-    'hire Web3 Solidity developer',
-    'freelance Next.js developer contact best',
-    'Solidity developer hire for production',
-    'project consultation Next.js 16 #1 rankings',
-  ],
+    'Contact Mussawar Hayat about your SaaS, React app, or Web3 project. Replies within 24 hours on business days. Remote for North America and Europe.',
   openGraph: {
     images: SHARE_IMAGE,
-    title: 'Contact — Hire the Best Next.js 16 & Web3 Full-Stack Developer 2026',
-    description: 'Get in touch to hire Mussawar Hayat for full-stack development, web & mobile apps, Web3/blockchain projects, and Core Web Vitals for #1 rankings.',
-    url: 'https://mussawarhayat.site/contact',
+    title: 'Contact Mussawar Hayat — Next.js & Web3 Developer',
+    description: 'Get in touch to hire Mussawar Hayat for full-stack development, web & mobile apps, and Web3/blockchain projects.',
+    url: '/contact',
     type: 'website',
   },
   twitter: {
     images: SHARE_IMAGE,
     card: 'summary_large_image',
-    title: 'Contact — Hire Best Next.js 16 Full-Stack Developer',
-    description: 'Get in touch to hire for full-stack development, web & mobile apps, and Web3/blockchain projects that rank #1.',
+    title: 'Contact Mussawar Hayat — Next.js & Web3 Developer',
+    description: 'Get in touch to hire for full-stack development, web & mobile apps, and Web3/blockchain projects.',
   },
   alternates: {
     canonical: '/contact',
@@ -43,7 +35,7 @@ export const metadata: Metadata = {
 const LABEL = 'font-mono text-xs uppercase tracking-[0.3em] text-white/55'
 
 const CHANNELS = [
-  { label: 'Email', value: 'reply@mussawarhayat.site', href: 'mailto:reply@mussawarhayat.site', external: false },
+  { label: 'Email', value: 'info@mussawarhayat.fun', href: 'mailto:info@mussawarhayat.fun', external: false },
   { label: 'LinkedIn', value: 'mussawar-hayat', href: 'https://www.linkedin.com/in/mussawar-hayat-187768233', external: true },
   { label: 'GitHub', value: 'khanzada-web', href: 'https://github.com/khanzada-web', external: true },
   { label: 'X / Twitter', value: '@Mussawar_Hayat', href: 'https://x.com/Mussawar_Hayat', external: true },
@@ -58,7 +50,7 @@ const FACTS = [
 
 const NEXT_STEPS = [
   { title: 'I reply within 24 hours', text: 'You get a clear answer on fit for your Next.js 16 project, within 24 hours on business days.' },
-  { title: 'A short call if useful', text: 'Mention your preferred time zone and I will schedule a short call to go through details for top rankings.' },
+  { title: 'A short call if useful', text: 'Mention your preferred time zone and I will schedule a short call to go through details.' },
   { title: 'A clear proposal', text: 'Timeline, scope, and the best engagement model — fixed-price, hourly, or retainer for production apps.' },
 ] as const
 
@@ -74,7 +66,7 @@ export default function ContactPage() {
         <EditorialHeadline as="h1" index="/contact" eyebrow="Contact" aside="Available for new projects" solid="Let's talk about" accent="Your project">
           <p>
             Tell me what you are building. I will confirm fit, timeline, and the best engagement model (fixed-price, hourly, or
-            retainer) for Next.js 16 SaaS, Web3, and apps that rank #1. Remote work for North America &amp; Europe clients. GDPR-compliant infrastructure available when needed. See <a href="/services" className="text-neon underline">services</a> and <a href="/portfolio" className="text-neon underline">portfolio</a>.
+            retainer) for Next.js 16 SaaS, Web3, and mobile apps. Remote work for North America &amp; Europe clients. GDPR-compliant infrastructure available when needed. See <Link href="/services" className="text-neon underline">services</Link> and <Link href="/portfolio" className="text-neon underline">portfolio</Link>.
           </p>
         </EditorialHeadline>
 

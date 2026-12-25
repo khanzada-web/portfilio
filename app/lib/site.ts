@@ -1,11 +1,11 @@
 /** Facts about the site owner, shared by structured data, the share card and the blog author box. */
-export const SITE_URL = 'https://mussawarhayat.site';
+export const SITE_URL = 'https://mussawarhayat.fun';
 
 export const PERSON = {
   id: `${SITE_URL}/#person`,
   name: 'Mussawar Hayat',
   role: 'Next.js & Web3 Full-Stack Developer',
-  email: 'reply@mussawarhayat.site',
+  email: 'info@mussawarhayat.fun',
   image: `${SITE_URL}/my-pic.jpeg`,
   locality: 'Attock',
   country: 'PK',

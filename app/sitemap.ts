@@ -1,11 +1,10 @@
 import type { MetadataRoute } from "next";
-import { getAllProjectSlugs } from "./lib/projects";
+import { hasCaseStudy, PROJECTS } from "./lib/projects";
 import { getAllPosts } from "./blog/lib/posts";
-
-const BASE_URL = "https://mussawarhayat.site";
+import { SITE_URL } from "./lib/site";
 
 function url(path: string) {
-  return `${BASE_URL}${path}`;
+  return `${SITE_URL}${path}`;
 }
 
 /**
@@ -37,7 +36,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
-  const portfolioPages: MetadataRoute.Sitemap = getAllProjectSlugs().map((slug) => ({
+  const portfolioPages: MetadataRoute.Sitemap = PROJECTS.filter(hasCaseStudy).map(({ slug }) => ({
     url: url(`/portfolio/${slug}`),
     changeFrequency: "yearly" as const,
     priority: 0.65,

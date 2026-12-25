@@ -1,3 +1,15 @@
+## 2026-12-25: Domain move to mussawarhayat.fun
+
+### Technical SEO
+- **Domain:** canonicals, Open Graph URLs, sitemap, RSS, robots.txt, JSON-LD and `llms.txt` now use `https://mussawarhayat.fun`. Code reads it from `SITE_URL` in `app/lib/site.ts`; `public/robots.txt` and `public/llms.txt` are static and hold their own copy.
+- **Email:** now `info@mussawarhayat.fun` everywhere.
+- **Structured data:** removed a second `BlogPosting` block from three posts (two pointed at a missing `og-image.jpg`).
+- **Analytics:** replaced Tag Manager container `GTM-P3GKJN4G` with `GTM-NDPD5PTZ`.
+
+### Content
+- Removed "#1", "best" and "top rankings" wording from titles, descriptions, FAQs, page copy and two blog posts.
+- Portfolio: replaced Ordwin Market with The Wise Guyz; `/portfolio/ordwin-market` redirects to `/portfolio`.
+
 ## 2026-12-20: New AI search architecture guide
 
 ### Content

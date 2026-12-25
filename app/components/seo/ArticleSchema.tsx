@@ -1,3 +1,5 @@
+import { PERSON } from '../../lib/site'
+
 interface ArticleSchemaProps {
   title: string
   description: string
@@ -33,11 +35,11 @@ export function ArticleSchema({
     "dateModified": dateModified || datePublished,
     "author": {
       "@type": "Person",
-      "@id": "https://mussawarhayat.site/#person",
+      "@id": PERSON.id,
       "name": author,
       "url": authorUrl
     },
-    "publisher": { "@id": "https://mussawarhayat.site/#person" },
+    "publisher": { "@id": PERSON.id },
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": url

@@ -1,6 +1,5 @@
 import { getAllPosts } from "../blog/lib/posts";
-
-const SITE = "https://mussawarhayat.site";
+import { SITE_URL } from "../lib/site";
 
 function escapeXml(value: string): string {
   return value
@@ -15,7 +14,7 @@ export async function GET() {
   const posts = await getAllPosts();
   const items = posts
     .map((post) => {
-      const link = `${SITE}/blog/${post.slug}`;
+      const link = `${SITE_URL}/blog/${post.slug}`;
       const pubDate = new Date(`${post.date}T00:00:00.000Z`).toUTCString();
       return [
         "    <item>",
@@ -35,11 +34,11 @@ export async function GET() {
     '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
     "  <channel>",
     "    <title>Mussawar Hayat — Next.js, Web3 &amp; Full-Stack Blog</title>",
-    `<link>${SITE}/blog</link>`.replace("<link>", "    <link>"),
+    `<link>${SITE_URL}/blog</link>`.replace("<link>", "    <link>"),
     "    <description>Production guides on Next.js 16, React, TypeScript, Web3, security, and DevOps by Mussawar Hayat.</description>",
     "    <language>en</language>",
     `<lastBuildDate>${new Date().toUTCString()}</lastBuildDate>`.replace("<last", "    <last"),
-    `<atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/>`.replace("<atom", "    <atom"),
+    `<atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>`.replace("<atom", "    <atom"),
     items,
     "  </channel>",
     "</rss>",

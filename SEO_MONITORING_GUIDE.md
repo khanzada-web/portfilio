@@ -1,6 +1,6 @@
 # SEO / GEO / AEO Monitoring Guide
 
-**Site:** https://mussawarhayat.site  
+**Site:** https://mussawarhayat.fun  
 **Last updated:** 2026-11-04
 
 ## 1. Google Search Console (Primary)
@@ -12,7 +12,7 @@ Track:
 - Core Web Vitals (mobile and desktop) — field data only
 - Performance report: impressions, clicks, average position, CTR
 - Queries containing “Next.js developer”, “Web3 developer”, “Mussawar Hayat”, and service-related terms
-- Sitemap status (https://mussawarhayat.site/sitemap.xml)
+- Sitemap status (https://mussawarhayat.fun/sitemap.xml)
 - Manual actions and security issues (should remain empty)
 
 **Baseline to establish now:**
@@ -37,7 +37,7 @@ Track:
 ## 4. Indexing Checks
 
 Monthly:
-- site:mussawarhayat.site (approximate indexed count)
+- site:mussawarhayat.fun (approximate indexed count)
 - Spot-check important URLs: /, /services, /portfolio, /about, 3–5 key blog posts, 2–3 case studies
 - Confirm canonicals in rendered HTML match intended URLs
 

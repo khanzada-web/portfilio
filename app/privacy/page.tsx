@@ -4,9 +4,9 @@ import { EditorialHeadline } from '@/app/components/ui/EditorialHeadline'
 import { PageShell } from '@/app/components/ui/PageShell'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Mussawar Hayat Next.js Developer',
+  title: 'Privacy Policy',
   description:
-    'Privacy Policy for mussawarhayat.site — how the best Next.js 16 full-stack Web3 developer collects, uses, and protects personal data, cookies, analytics, and Google AdSense advertising.',
+    'Privacy Policy for mussawarhayat.fun — how we collect, use, and protect personal data, cookies, analytics, and Google AdSense advertising.',
   robots: { index: true, follow: true },
   alternates: { canonical: '/privacy' },
 }
@@ -21,11 +21,11 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-white text-lg font-semibold mb-3">1. Who we are</h2>
             <p>
-              This website is operated by Mussawar Hayat (&quot;we&quot;, &quot;us&quot;), the best full-stack and Web3 developer based in
+              This website is operated by Mussawar Hayat (&quot;we&quot;, &quot;us&quot;), a full-stack and Web3 developer based in
               Pakistan, serving clients worldwide with Next.js 16 expertise. Site: {' '}
-              <Link href="/" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">https://mussawarhayat.site</Link>.
+              <Link href="/" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">https://mussawarhayat.fun</Link>.
               Contact: {' '}
-              <a href="mailto:reply@mussawarhayat.site" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">reply@mussawarhayat.site</a>.
+              <a href="mailto:info@mussawarhayat.fun" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">info@mussawarhayat.fun</a>.
             </p>
           </section>
 
@@ -34,7 +34,7 @@ export default function PrivacyPage() {
             <p>
               This policy explains what information we collect when you visit the site, use the contact form,
               subscribe to updates, or view pages that display advertising. It also explains cookies, analytics,
-              and Google AdSense for the Next.js portfolio site.
+              and Google AdSense.
             </p>
           </section>
 
@@ -158,7 +158,7 @@ export default function PrivacyPage() {
             <p className="mb-3">
               Depending on your location, you may have rights to access, correct, delete, or restrict processing of
               your personal data, and to object or withdraw consent. To exercise these rights, email{' '}
-              <a href="mailto:reply@mussawarhayat.site" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">reply@mussawarhayat.site</a>.
+              <a href="mailto:info@mussawarhayat.fun" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">info@mussawarhayat.fun</a>.
             </p>
             <p>
               If you are in the EEA/UK, you may also lodge a complaint with your local supervisory authority.
@@ -185,7 +185,7 @@ export default function PrivacyPage() {
             <h2 className="text-white text-lg font-semibold mb-3">13. Contact</h2>
             <p>
               Privacy questions: {' '}
-              <a href="mailto:reply@mussawarhayat.site" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">reply@mussawarhayat.site</a>
+              <a href="mailto:info@mussawarhayat.fun" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">info@mussawarhayat.fun</a>
               {' '} · {' '}
               <Link href="/contact" className="text-neon underline decoration-neon/50 underline-offset-4 hover:decoration-neon">Contact page</Link>
             </p>

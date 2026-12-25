@@ -15,7 +15,7 @@ import {
 import { clampDescription, pageTitle } from '@/app/lib/seo'
 import { AuthorBox } from '../components/AuthorBox'
 import './article.css'
-import { SHARE_IMAGE } from '@/app/lib/site'
+import { SHARE_IMAGE, SITE_URL } from '@/app/lib/site'
 
 const postFaqs: Record<string, { question: string; answer: string }[]> = {
   'claude-code-mods-typescript-production-guardrails-2026': [
@@ -269,7 +269,7 @@ export async function generateMetadata({
       images: SHARE_IMAGE,
       title: post.title,
       description,
-      url: `https://mussawarhayat.site/blog/${slug}`,
+      url: `${SITE_URL}/blog/${slug}`,
       type: 'article',
       publishedTime: post.date,
       authors: [post.author],
@@ -312,13 +312,13 @@ export default async function BlogPostPage({
       <ArticleSchema
         title={post.title}
         description={post.excerpt}
-        url={`https://mussawarhayat.site/blog/${slug}`}
+        url={`${SITE_URL}/blog/${slug}`}
         datePublished={post.date}
         author={post.author}
-        authorUrl="https://mussawarhayat.site"
+        authorUrl={SITE_URL}
         category={post.category}
         keywords={post.keywords}
-        featuredImage="https://mussawarhayat.site/my-pic.jpeg"
+        featuredImage={`${SITE_URL}${SHARE_IMAGE[0].url}`}
       />
 
       <PageShell>

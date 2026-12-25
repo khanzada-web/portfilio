@@ -27,7 +27,7 @@ const SOCIAL_LINKS = [
 ] as const;
 
 const CONTACT_INFO = [
-  { icon: FiMail, value: 'reply@mussawarhayat.site', href: 'mailto:reply@mussawarhayat.site' },
+  { icon: FiMail, value: 'info@mussawarhayat.fun', href: 'mailto:info@mussawarhayat.fun' },
   { icon: FiMapPin, value: 'Mehria Town, Attock, PK', href: null },
 ] as const;
 

@@ -65,21 +65,21 @@ export const PROJECTS: Project[] = [
       'Delivered a unified multi-region metaverse platform with immersive 3D hubs, on-chain identity, and modular education and marketplace services.\n\nThe client gained a single product surface and a maintainable stack instead of disconnected regional builds.',
   },
   {
-    slug: 'ordwin-market',
-    title: 'Ordwin Market',
+    slug: 'wiseguyz',
+    title: 'The Wise Guyz',
     category: 'nft',
     description:
-      'High-performance Bitcoin NFT marketplace specialised in Ordinal inscriptions with a focus on speed and secure trading.',
-    tech: ['Next.js', 'TypeScript', 'Bitcoin'],
-    link: 'https://ordwin.fun',
-    github: 'https://github.com/khanzada-web/ordwin',
+      'NFT ecosystem on Robinhood Chain: a sold-out 5,555-piece ERC-721A collection with wallet-based staking, verifiable prize draws, and batch tools for holders.',
+    tech: ['Next.js', 'ERC-721A', 'Robinhood Chain', 'Web3'],
+    link: 'https://wiseguyz.xyz',
+    github: null,
     flagship: true,
     problem:
-      'Bitcoin Ordinals trading required low-latency indexing of inscriptions and a trustworthy listing UX on a chain that does not share Ethereum-style indexers.\n\nExisting tools either lagged behind the chain or forced EVM mental models onto UTXO ownership. Sellers and buyers needed listings bound to real outpoints, not approximate address balances.',
+      'A sold-out NFT collection needs reasons for its 5,555 members to stay after mint. Holders wanted rewards for keeping their NFTs without locking them in a contract, and prize draws they could check for themselves.\n\nEveryday jobs such as sending many NFTs or splitting tokens across wallets also had to be safe for people who are not developers.',
     architecture:
-      'Next.js and TypeScript power the marketplace UI. A dedicated sync API tracks inscriptions, ownership transfers, and listings using Bitcoin-native data paths.\n\nPSBT-oriented listing flows and reorg-aware indexing keep ownership accurate. The system avoids treating inscriptions like ERC-721 transfer events.',
+      'A Next.js frontend serves the collection gallery, staking, giveaways and tools, and reads from Robinhood Chain, an EVM layer 2. The collection uses ERC-721A.\n\nStaking needs no gas and no lock-up: NFTs never leave the holder\'s wallet, and each one earns VIG points daily by rank, from 1 for a Soldier to 30 for a Boss. For Flywheel draws, the participant list is locked and hashed first, then winners are calculated from a later block hash and a secret fixed in advance, so anyone can repeat the calculation.\n\nHolder tools cover batch sends of up to 100 NFTs per transaction, CSV airdrops of up to 10,000 rows with on-chain token checks, and splitting ETH or any ERC-20 across up to 1,000 wallets.',
     results:
-      'Shipped a production Ordinals marketplace with dedicated inscription indexing, ownership tracking, and listing flows built for Bitcoin-native performance.\n\nListings stay tied to current outpoints so the UI reflects chain reality rather than stale EVM-style assumptions.',
+      'All 5,555 NFTs are minted and staking is live, with five family ranks that set daily earnings.\n\nCompleted Flywheel draws stay public with their participants, winners and proof, and three holder tools are live: Batch Sender, CSV Airdrop and Fund Divider.',
   },
   {
     slug: 'fast-timetable',
@@ -464,6 +464,11 @@ export function getFlagshipProjects() {
 
 export function getProjectBySlug(slug: string) {
   return PROJECTS.find((p) => p.slug === slug);
+}
+
+/** Projects without a write-up are near-identical stubs, so they stay out of search and the sitemap. */
+export function hasCaseStudy(project: Project): boolean {
+  return Boolean(project.problem);
 }
 
 export function getAllProjectSlugs() {
