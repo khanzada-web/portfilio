@@ -1,3 +1,12 @@
+## 2026-12-27: SEO cleanup — remove keyword stuffing and standardize domain
+
+### Technical SEO / E-E-A-T
+- Removed unsubstantiated "Best", "#1", and "rank #1" claims from default site metadata (`app/layout.tsx`) and the About page (`app/about/page.tsx`). These conflicted with Google guidelines on keyword stuffing and reduced trust signals.
+- Standardized all About-page email and domain references to `info@mussawarhayat.fun` and `https://mussawarhayat.fun` (matching `SITE_URL` and live site).
+- Titles and descriptions now use natural, accurate language focused on capabilities rather than unprovable superlatives.
+
+This aligns with the earlier 2026-12-25 cleanup and current SEO best practices from Google and seo.com.
+
 ## 2026-12-25: Domain move to mussawarhayat.fun
 
 ### Technical SEO
