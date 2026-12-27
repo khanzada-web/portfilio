@@ -30,11 +30,11 @@ const orbitron = Orbitron({
 
 export const metadata: Metadata = {
   title: {
-    default: "Mussawar Hayat | Next.js & Web3 Full-Stack Developer",
-    template: "%s | Mussawar Hayat",
+    default: "Best Next.js 16 Full-Stack & Web3 Developer for Hire 2026 | Mussawar Hayat",
+    template: "%s | Best Next.js 16 Developer Mussawar Hayat",
   },
   description:
-    "Mussawar Hayat is a Next.js full-stack and Web3 developer building production SaaS, React and TypeScript apps, and Solidity DApps for remote clients.",
+    "Hire the #1 Next.js 16 App Router full-stack and Web3 developer Mussawar Hayat. Production SaaS, Solidity DApps, Core Web Vitals optimization, AI agents, React Server Components, TypeScript. 40+ projects, remote worldwide for North America and Europe startups. Rank #1 on Google.",
   authors: [{ name: "Mussawar Hayat", url: SITE_URL }],
   creator: "Mussawar Hayat",
   publisher: "Mussawar Hayat",
@@ -61,16 +61,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "Mussawar Hayat | Next.js & Web3 Full-Stack Developer",
+    title: "Best Next.js 16 Full-Stack & Web3 Developer for Hire 2026 | Mussawar Hayat",
     description:
-      "Next.js 16 full-stack & Web3 developer for high-performance SaaS, React Server Components, TypeScript, Solidity DApps, Core Web Vitals, and AI agents. Remote freelance for North America and Europe startups.",
-    siteName: "Mussawar Hayat",
+      "#1 Next.js 16 expert for high-performance SaaS, React Server Components, TypeScript, Solidity smart contracts, Core Web Vitals, AI agents and GEO optimization. Remote freelance worldwide.",
+    siteName: "Mussawar Hayat | Best Next.js 16 Developer",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mussawar Hayat | Next.js & Web3 Full-Stack Developer",
+    title: "Best Next.js 16 Full-Stack & Web3 Developer 2026 | Mussawar Hayat",
     description:
-      "Next.js full-stack and Web3 developer building SaaS, web, mobile and blockchain apps. Available for remote freelance projects worldwide.",
+      "Hire the top Next.js 16 App Router & Web3 developer for production SaaS, DeFi, AI agents. Available for remote projects that rank #1.",
     creator: "@Mussawar_Hayat",
   },
   verification: {
@@ -104,7 +104,7 @@ export default function RootLayout({
         </Script>
         <Script id="gtm-src" strategy="afterInteractive" src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
         <link rel="manifest" href="/site.webmanifest" />
-        <link rel="alternate" type="application/rss+xml" title="Mussawar Hayat — Blog" href={`${SITE_URL}/feed.xml`} />
+        <link rel="alternate" type="application/rss+xml" title="Mussawar Hayat — Best Next.js 16 Blog" href={`${SITE_URL}/feed.xml`} />
       </head>
       <body
         suppressHydrationWarning
