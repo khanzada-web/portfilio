@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { FiX } from 'react-icons/fi';
+import { trackEvent } from '@/app/lib/analytics';
 
 export function SubscriptionModal() {
   const [isOpen, setIsOpen] = useState(false);
@@ -30,6 +31,7 @@ export function SubscriptionModal() {
         return;
       }
 
+      trackEvent({ event: 'newsletter_success', method: 'newsletter' });
       setMessage('Thank you for subscribing! Check your email for confirmation.');
       setEmail('');
       setTimeout(() => {
@@ -48,6 +50,7 @@ export function SubscriptionModal() {
     <>
       {/* Trigger Button */}
       <button
+        type="button"
         onClick={() => setIsOpen(true)}
         className="inline-flex items-center px-6 py-3 bg-neon text-black font-orbitron font-bold rounded-lg hover:bg-neon/80 transition-all duration-300 hover:shadow-[0_0_15px_rgba(57,255,20,0.4)]"
       >

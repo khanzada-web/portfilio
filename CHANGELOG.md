@@ -20,9 +20,11 @@
 - **Footer:** the back-to-top button no longer covers "Cookie settings".
 
 ### Consent and analytics
+- **Privacy fix:** a contact form sent before the page's JavaScript was ready put the name and message in the page address, which Google Analytics recorded. The send button now waits until the page is ready.
+- The site now queues `contact_form_success`, `contact_form_invalid` (field name only) and `newsletter_success` for Tag Manager. They reach GA4 once the matching tags are published there.
 - Added a cookie banner and a "Cookie settings" footer button. Google Consent Mode v2 defaults run before Tag Manager. Analytics is denied by default in the EEA, UK and Switzerland, and advertising is denied everywhere.
 - Removed the Tag Manager `noscript` frame, because a visitor without JavaScript cannot make a choice.
-- `generate_lead` is sent by Tag Manager when the contact form shows "Message Received", so the code does not send a second one.
+- `generate_lead` is sent by Tag Manager when the contact form shows "Message Received", so the code does not send a second one. This moves to `contact_form_success` when the container is updated.
 
 ### Content
 - Posts can export `sources`, shown as a References section. Added to posts that had no external links.

@@ -1,9 +1,10 @@
 'use client';
 
 import { AnimatePresence, m } from 'framer-motion';
-import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore, type ChangeEvent, type FormEvent } from 'react';
 import { flushSync } from 'react-dom';
 import { FiAlertCircle, FiCheckCircle, FiSend } from 'react-icons/fi';
+import { trackEvent } from '@/app/lib/analytics';
 import { fadeUp, scaleIn } from '@/app/lib/motion';
 import { validateContact, type ContactErrors } from '@/app/lib/validation';
 import { Magnetic } from '../motion/Magnetic';
@@ -32,6 +33,7 @@ const PROJECT_TYPES = [
 const BUDGETS = ['Under $2k', '$2k – $5k', '$5k – $15k', '$15k+', 'Not sure yet'] as const;
 const TIMELINES = ['As soon as possible', 'Within a month', '1–3 months', 'Flexible'] as const;
 const SUCCESS_RESET_MS = 6000;
+const NOT_SPECIFIED = 'not_specified';
 
 const FIELD =
   'w-full rounded-lg border border-white/10 bg-white/[0.03] p-3.5 font-sans text-sm text-white outline-none transition-colors placeholder:text-white/40 focus:border-neon/60 focus:bg-white/[0.05] focus-visible:ring-2 focus-visible:ring-neon/40 aria-invalid:border-red-400/70';
@@ -53,6 +55,13 @@ function focusInView(element: HTMLElement, block: ScrollLogicalPosition) {
 
 function reveal(element: HTMLElement | null) {
   if (element) focusInView(element, 'start');
+}
+
+const subscribeToNothing = () => () => {};
+
+/** False in the server HTML and until React has taken over the page. */
+function useIsHydrated() {
+  return useSyncExternalStore(subscribeToNothing, () => true, () => false);
 }
 
 function FieldError({ id, message }: { id: string; message?: string }) {
@@ -98,14 +107,15 @@ function SelectField({
 
 /**
  * Contact form posting to /api/contact, with animated success and error states.
- * Tag Manager sends `generate_lead` when it sees the text "Message Received" and `form_error` on
- * "Something went wrong", and it reads the field names. Change those there too.
+ * Tag Manager still reads the texts "Message Received" and "Something went wrong" and the field
+ * names. Change those there too.
  */
 export function ContactForm() {
   const [formData, setFormData] = useState<FormData>(INITIAL_FORM);
   const [status, setStatus] = useState<SubmitStatus>('idle');
   const [errors, setErrors] = useState<ContactErrors>({});
   const errorRef = useRef<HTMLDivElement>(null);
+  const isHydrated = useIsHydrated();
 
   useEffect(() => {
     if (status === 'error') reveal(errorRef.current);
@@ -122,6 +132,7 @@ export function ContactForm() {
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const linkLocation = e.currentTarget.closest('section[id]')?.id ?? 'content';
     const fieldErrors = validateContact(formData);
     const firstInvalid = REQUIRED_FIELDS.find((field) => fieldErrors[field]);
     // Render the messages first, so the focused field is already linked to its error for screen readers.
@@ -130,6 +141,9 @@ export function ContactForm() {
       if (firstInvalid) setStatus('idle');
     });
     if (firstInvalid) {
+      REQUIRED_FIELDS.filter((name) => fieldErrors[name]).forEach((name) =>
+        trackEvent({ event: 'contact_form_invalid', form_name: 'contact', field_name: name }),
+      );
       const field = e.currentTarget.elements.namedItem(firstInvalid);
       if (field instanceof HTMLElement) focusInView(field, 'center');
       return;
@@ -144,6 +158,14 @@ export function ContactForm() {
       });
       const result: { success?: boolean } = await res.json();
       if (res.ok && result.success) {
+        trackEvent({
+          event: 'contact_form_success',
+          form_name: 'contact',
+          link_location: linkLocation,
+          project_type: formData.projectType || NOT_SPECIFIED,
+          budget_range: formData.budget || NOT_SPECIFIED,
+          project_timeline: formData.timeline || NOT_SPECIFIED,
+        });
         setFormData(INITIAL_FORM);
         setStatus('success');
       } else {
@@ -205,7 +227,9 @@ export function ContactForm() {
             )}
           </AnimatePresence>
 
-          <form onSubmit={handleSubmit} className="space-y-5" noValidate>
+          {/* Until React is ready a submit would be the browser's own, which by default puts the answers in the
+              address, where analytics records them. So the button waits, and "post" is the safety net. */}
+          <form method="post" onSubmit={handleSubmit} className="space-y-5" noValidate>
             <div>
               <label htmlFor="contact-name" className={LABEL}>
                 Your Name
@@ -298,7 +322,7 @@ export function ContactForm() {
             <Magnetic className="mt-2 w-full">
               <button
                 type="submit"
-                disabled={isSubmitting}
+                disabled={isSubmitting || !isHydrated}
                 aria-busy={isSubmitting}
                 className="btn-neon w-full py-4 text-xs tracking-[0.25em] disabled:cursor-not-allowed disabled:opacity-50"
               >
