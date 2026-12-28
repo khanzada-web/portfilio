@@ -52,7 +52,7 @@ export function Footer() {
               <span className="font-orbitron text-xl font-bold tracking-tighter text-white sm:text-2xl">Mussawar Hayat</span>
             </Link>
 
-            <p className="mb-8 max-w-md font-sans text-sm leading-relaxed text-white/65">
+            <p className="mb-8 max-w-md font-orbitron text-xs leading-relaxed tracking-wide sm:text-sm sm:leading-relaxed">
               Mussawar Hayat is a full-stack developer specializing in Next.js, React, and Web3, based in Pakistan, available for
               remote freelance work with clients in North America and Europe.
             </p>
@@ -117,7 +117,7 @@ export function Footer() {
               ))}
             </div>
 
-            <p className="border-l-2 border-neon/30 pl-4 font-sans text-xs leading-relaxed text-white/60">
+            <p className="border-l-2 border-neon/30 pl-4 font-orbitron text-xs leading-relaxed tracking-wide">
               Building production web, mobile, and Web3 applications for startups and teams worldwide.
             </p>
           </StaggerItem>
