@@ -47,3 +47,4 @@ export const keywords = [
   'hire Next.js developer',
   'AI agents QA automation',
 ]
+export const seoTitle = "Octomind AI Agent Runtime: TypeScript Guide (2026)"

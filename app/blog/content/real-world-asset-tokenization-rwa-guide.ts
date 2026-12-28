@@ -6,3 +6,4 @@ export const readTime = '17 min read'
 export const category = 'Blockchain & DeFi'
 export const author = 'Mussawar Hayat'
 export const keywords = ['RWA tokenization guide 2026', 'real world asset tokenization', 'permissioned ERC-20', 'NAV oracle RWA', 'hire Web3 RWA developer', 'tokenized treasuries', 'compliance rails Web3', 'best RWA tokenization guide']
+export const seoTitle = "RWA Tokenization Guide 2026: Tokens, Oracles, Compliance"

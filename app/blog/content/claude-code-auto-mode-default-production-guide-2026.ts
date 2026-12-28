@@ -10,3 +10,4 @@ export const readTime = '12 min read'
 export const category = 'AI & Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Claude Code auto mode', 'Claude Code default August 2026', 'auto mode production guide', 'AI coding agent safety', 'Claude Code TypeScript', 'Next.js Claude Code', 'permission classifier AI agent', 'hard denies Claude Code', 'production AI coding workflows', 'Claude Code Next.js security', 'agentic coding best practices 2026', 'Claude Code configuration', 'full-stack AI agents']
+export const seoTitle = "Claude Code Auto Mode: Production Safety Guide (2026)"

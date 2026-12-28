@@ -178,3 +178,4 @@ export const keywords = [
   'MCP Prisma Next.js',
   'how to build MCP server TypeScript',
 ]
+export const seoTitle = "Build an MCP Server in TypeScript for Next.js (2026)"

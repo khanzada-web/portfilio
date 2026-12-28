@@ -76,3 +76,4 @@ export const readTime = '12 min read'
 export const category = 'AI & Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['code mode', 'AI agents', 'TypeScript', 'AI SDK', 'tool calling', 'token optimization', 'Claude Code', 'Next.js', 'production agents', 'QuickJS']
+export const seoTitle = "Code Mode for TypeScript AI Agents: Batch Tool Calls"

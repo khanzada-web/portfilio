@@ -14,3 +14,4 @@ export const readTime = '11 min read'
 export const category = 'Security'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js security patch', 'CVE-2026-64641', 'Server Actions security', 'middleware Next.js', 'July 2026 Next.js', 'App Router hardening']
+export const seoTitle = "Next.js July 2026 Security Patch: Server Actions Guide"

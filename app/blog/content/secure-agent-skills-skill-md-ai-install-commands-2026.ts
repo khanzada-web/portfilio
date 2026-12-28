@@ -16,3 +16,4 @@ export const keywords = [
   'Next.js coding agent guardrails',
   'agentskills.io security',
 ]
+export const seoTitle = "Secure Agent Skills: Treat SKILL.md as Executable Code"

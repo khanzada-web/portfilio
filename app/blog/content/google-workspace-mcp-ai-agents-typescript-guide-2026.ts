@@ -35,3 +35,4 @@ export const keywords = [
   'production AI agents MCP',
   'how to connect agents to Workspace MCP',
 ]
+export const seoTitle = "Google Workspace MCP: TypeScript Guide for AI Agents"

@@ -6,3 +6,4 @@ export const readTime = '11 min read'
 export const category = 'DevOps'
 export const author = 'Mussawar Hayat'
 export const keywords = ['SPF', 'DKIM', 'DMARC', 'email deliverability', 'VPS email setup', 'DNS', 'transactional email', 'multi-domain mail', 'OpenDKIM']
+export const seoTitle = "SPF, DKIM and DMARC Setup for Multi-Domain VPS (2026)"

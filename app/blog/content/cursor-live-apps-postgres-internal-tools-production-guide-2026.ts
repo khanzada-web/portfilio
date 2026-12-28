@@ -6,3 +6,4 @@ export const readTime = '8 min read'
 export const category = 'Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Cursor AI internal tools', 'Next.js 16 Postgres production', 'Prisma Server Actions security', 'AI coding agent internal tools', 'build admin dashboard Next.js', 'least privilege database roles']
+export const seoTitle = "Internal Tools with Cursor, Next.js 16 and Postgres"

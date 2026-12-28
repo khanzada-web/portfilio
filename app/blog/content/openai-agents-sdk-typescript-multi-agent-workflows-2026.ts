@@ -150,3 +150,4 @@ export const keywords = [
   'Node.js multi-agent',
   'building AI agents TypeScript',
 ]
+export const seoTitle = "OpenAI Agents SDK in TypeScript: Multi-Agent Workflows"

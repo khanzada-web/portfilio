@@ -6,3 +6,4 @@ export const readTime = '14 min read'
 export const category = 'Web3'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Bitcoin Ordinals marketplace 2026', 'Ordinals PSBT architecture', 'inscription indexer guide', 'hire Bitcoin Ordinals developer', 'UTXO NFT marketplace', 'best Ordinals marketplace guide', 'Ordwin architecture']
+export const seoTitle = "Bitcoin Ordinals Marketplace Architecture: PSBTs, Indexing"

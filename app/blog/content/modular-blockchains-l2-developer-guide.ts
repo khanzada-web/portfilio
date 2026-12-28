@@ -6,3 +6,4 @@ export const readTime = '16 min read'
 export const category = 'Blockchain'
 export const author = 'Mussawar Hayat'
 export const keywords = ['modular blockchains 2026', 'L2 developer guide', 'optimistic vs ZK rollups', 'data availability layer', 'app-chain architecture', 'hire Web3 developer', 'multi-chain product UX', 'best L2 architecture guide 2026']
+export const seoTitle = "Modular Blockchains and L2s: Developer Guide 2026"

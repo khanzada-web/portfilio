@@ -96,3 +96,4 @@ export const readTime = '15 min read'
 export const category = 'Security'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Secure Server Actions Next.js 16', 'Next.js Server Actions authentication', 'Server Actions authorization', 'Data Access Layer Next.js', 'Zod validation Server Actions', 'Next.js 16 security', 'App Router Server Actions', 'server-only DAL', 'ownership checks Server Actions', 'Next.js CSRF Server Actions']
+export const seoTitle = "Secure Server Actions in Next.js 16: Auth and Validation"

@@ -6,3 +6,4 @@ export const readTime = '8 min read'
 export const category = 'Web3 & Security'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Binance hack 2026', 'Binance security incident October 2026', 'Binance $6.34 billion', 'EIP-7702 Binance', 'Binance hot wallet compromise', 'SAFU fund', 'North Korea Binance hack', 'TraderTraitor', 'Binance Proof of Reserves']
+export const seoTitle = "Binance Hack October 2026: What Officially Happened"

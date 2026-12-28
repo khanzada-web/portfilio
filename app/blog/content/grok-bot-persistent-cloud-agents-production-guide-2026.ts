@@ -20,3 +20,4 @@ export const keywords = [
   'Cursor Ultra Grok Bot',
   'AI agents for developers 2026',
 ]
+export const seoTitle = "Grok Bot Explained: Cloud Agents and Guardrails (2026)"

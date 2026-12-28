@@ -81,3 +81,4 @@ export const readTime = '14 min read'
 export const category = 'AI & Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Claude Code mods', 'Claude Code TypeScript mod', 'Claude Code plugin guardrails', 'tool.call hook Claude Code', 'redact secrets coding agent', 'Next.js Claude Code production', 'Claude Code v2.1.287', 'AI coding agent security 2026', 'deny force push Claude Code', 'mods vs hooks Claude Code']
+export const seoTitle = "Claude Code Mods in TypeScript: Production Guardrails"

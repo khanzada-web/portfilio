@@ -39,3 +39,4 @@ export const keywords = [
   'mainstream AI adoption 2026',
   'Gemini search volume',
 ]
+export const seoTitle = "Google Gemini Hits 1 Billion Users: What It Means"

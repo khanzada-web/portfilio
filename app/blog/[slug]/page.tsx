@@ -261,7 +261,7 @@ export async function generateMetadata({
   const description = clampDescription(post.excerpt)
 
   return {
-    title: pageTitle(post.title),
+    title: pageTitle(post.seoTitle),
     description,
     keywords: post.keywords,
     authors: [{ name: post.author }],

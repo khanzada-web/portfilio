@@ -6,3 +6,4 @@ export const readTime = '9 min read'
 export const category = 'SEO'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js 16 sitemap', 'Next.js RSS feed', 'App Router feed.xml', 'lastmod sitemap best practice', 'llms.txt vs robots.txt', 'canonical URL Next.js', 'AI search crawl signals', 'hire Next.js developer']
+export const seoTitle = "Next.js 16 Sitemap, RSS and Crawl Signals: Setup Guide"

@@ -6,3 +6,4 @@ export const readTime = '13 min read'
 export const category = 'Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js 16.3 Instant Navigations', 'cacheComponents Next.js', 'partialPrefetching', 'SPA-like Server Components', 'use cache Next.js 16', 'Next.js 16.3 upgrade guide', 'Instant Insights Next.js', 'Partial Prefetching', 'Server Components navigation performance', 'Next.js 16.3 production']
+export const seoTitle = "Next.js 16.3 Instant Navigations: Production Guide"

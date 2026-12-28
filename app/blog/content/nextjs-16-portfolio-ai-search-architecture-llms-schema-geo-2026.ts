@@ -38,3 +38,4 @@ export const readTime = '7 min read'
 export const category = 'SEO'
 export const author = 'Mussawar Hayat'
 export const keywords = ['llms.txt Next.js', 'Schema.org Person ProfessionalService', 'GEO AI search optimisation', 'Next.js 16 portfolio SEO', 'AI Overviews portfolio', 'entity SEO 2026']
+export const seoTitle = "Next.js 16 for AI Search: llms.txt, Schema and GEO"

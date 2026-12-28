@@ -26,3 +26,4 @@ export const keywords = [
   'autoConnect Chrome DevTools',
   'secure coding agent browser access',
 ]
+export const seoTitle = "Chrome DevTools MCP: Debug Next.js with Coding Agents"

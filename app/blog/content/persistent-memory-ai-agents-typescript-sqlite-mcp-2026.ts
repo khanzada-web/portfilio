@@ -86,3 +86,4 @@ export const keywords = [
   'how to add memory to AI coding agents',
   'claude-mem alternative'
 ]
+export const seoTitle = "Persistent Memory for AI Agents: TypeScript and SQLite"

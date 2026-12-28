@@ -6,3 +6,4 @@ export const readTime = '11 min read'
 export const category = 'AI & Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Meta Muse Code', 'Muse Code setup', 'Muse Spark 1.2', 'AI coding agent TypeScript', 'Next.js coding agent', 'terminal coding agent 2026', 'async background agents', 'git worktrees AI agent', 'production AI coding workflows', 'Muse Code vs Claude Code', 'full-stack AI agents', 'Next.js App Router AI', 'TypeScript monorepo agent']
+export const seoTitle = "Meta Muse Code for TypeScript and Next.js: Setup Guide"

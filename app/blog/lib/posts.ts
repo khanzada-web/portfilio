@@ -3,6 +3,8 @@ import path from 'path'
 
 export interface BlogPost {
   title: string
+  /** Short title for search results; the page heading keeps the full one. */
+  seoTitle: string
   excerpt: string
   content: string
   date: string
@@ -53,6 +55,7 @@ export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
     if (!mod.title || !mod.content) return null
     return {
       title: mod.title,
+      seoTitle: mod.seoTitle ?? mod.title,
       excerpt: mod.excerpt ?? '',
       content: mod.content,
       date: mod.date ?? '1970-01-01',

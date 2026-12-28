@@ -35,3 +35,4 @@ export const readTime = '14 min read'
 export const category = 'Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Prisma connection exhaustion', 'Prisma too many connections Next.js', 'Prisma Accelerate Next.js 16', 'Prisma connection pool serverless', 'Next.js 16 Prisma', 'PgBouncer Prisma', 'Prisma singleton Next.js', 'connection_limit Prisma', 'serverless Postgres Next.js']
+export const seoTitle = "Prisma Too Many Connections in Next.js 16: How to Fix It"

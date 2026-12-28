@@ -6,3 +6,4 @@ export const readTime = '12 min read'
 export const category = 'Performance'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js 16.4 migration guide', 'upgrade Next.js 16.3 to 16.4', 'Next.js 16.4 performance', 'Next.js Core Web Vitals', 'LCP INP optimization Next.js']
+export const seoTitle = "Next.js 16.4 Migration Guide: Steps and Core Web Vitals"

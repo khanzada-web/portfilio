@@ -20,3 +20,4 @@ export const keywords = [
   'AI citation SEO',
   'Next.js SEO AI Overviews',
 ]
+export const seoTitle = "SEO for Google AI Overviews: What Changed in 2026"

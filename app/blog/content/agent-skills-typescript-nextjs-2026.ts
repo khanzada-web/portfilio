@@ -20,3 +20,4 @@ export const keywords = [
   'TypeScript AI agent workflows',
   'production Agent Skills 2026',
 ]
+export const seoTitle = "Agent Skills for TypeScript and Next.js: 2026 Guide"

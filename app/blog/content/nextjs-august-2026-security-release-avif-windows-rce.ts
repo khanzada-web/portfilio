@@ -19,3 +19,4 @@ export const keywords = [
   'Cache Components security',
   'Next.js production upgrade',
 ]
+export const seoTitle = "Next.js August 2026 Security Release: AVIF and Windows RCE"

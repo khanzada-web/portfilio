@@ -17,3 +17,4 @@ export const keywords = [
   'production Claude Next.js 2026',
   '@anthropic-ai/sdk Next.js',
 ]
+export const seoTitle = "Claude Fable 5.1 in Next.js 16: Messages API and Tools"

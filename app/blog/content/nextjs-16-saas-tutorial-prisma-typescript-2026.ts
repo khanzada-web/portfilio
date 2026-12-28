@@ -45,3 +45,4 @@ export const readTime = '13 min read'
 export const category = 'Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js 16 SaaS', 'Prisma SaaS tutorial', 'Auth.js', 'App Router multi-tenant', 'Server Actions', 'TypeScript PostgreSQL']
+export const seoTitle = "Next.js 16 SaaS Tutorial with Prisma and TypeScript"

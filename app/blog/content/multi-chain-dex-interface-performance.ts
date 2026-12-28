@@ -6,3 +6,4 @@ export const readTime = '13 min read'
 export const category = 'Web3'
 export const author = 'Mussawar Hayat'
 export const keywords = ['multi-chain DEX performance 2026', 'websocket React DEX', 'DeFi frontend performance', 'order book React', 'hire DeFi frontend developer', 'multi-chain trading UI guide', 'best DEX interface performance guide']
+export const seoTitle = "Multi-Chain DEX Interface Performance: React Guide 2026"

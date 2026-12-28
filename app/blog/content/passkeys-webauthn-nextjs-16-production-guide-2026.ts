@@ -6,3 +6,4 @@ export const readTime = '11 min read'
 export const category = 'Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['passkeys Next.js 16', 'WebAuthn Next.js production', 'SimpleWebAuthn App Router', 'passwordless authentication Next.js', 'discoverable credentials', 'WebAuthn RP ID', 'passkey recovery SaaS', 'Auth.js passkeys 2026', 'navigator.credentials.create', 'passwordless login TypeScript']
+export const seoTitle = "Passkeys in Next.js 16: WebAuthn Production Guide"

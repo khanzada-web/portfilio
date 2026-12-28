@@ -6,3 +6,4 @@ export const readTime = '14 min read'
 export const category = 'Web3 Development'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Account Abstraction 2026', 'ERC-4337 smart wallets guide', 'UserOperations paymaster', 'session keys Web3', 'hire Web3 developer ERC-4337', 'smart wallet production guide', 'best Account Abstraction guide 2026']
+export const seoTitle = "ERC-4337 Account Abstraction: Smart Wallet Guide (2026)"

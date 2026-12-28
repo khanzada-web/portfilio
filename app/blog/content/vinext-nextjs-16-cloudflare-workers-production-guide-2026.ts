@@ -22,3 +22,4 @@ export const keywords = [
   'vinext ISR',
   'Next.js 16 App Router Cloudflare',
 ]
+export const seoTitle = "Next.js 16 on Cloudflare Workers with vinext: 2026 Guide"
