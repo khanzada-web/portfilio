@@ -2,6 +2,7 @@
 
 ### Build
 - Upgraded Next.js from 16.5.1 to 16.5.3, which includes the December 2026 security fixes.
+- Upgraded nodemailer from 7 to 11 to clear its high-severity advisories, and removed `@types/nodemailer` because version 11 includes its own types.
 - Fixed unescaped backticks and `${` in the durable execution post. They had failed every deploy since `00fc25c`.
 
 ### Technical SEO
