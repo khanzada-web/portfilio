@@ -15,7 +15,7 @@ import {
 import { clampDescription, pageTitle } from '@/app/lib/seo'
 import { AuthorBox } from '../components/AuthorBox'
 import './article.css'
-import { SHARE_IMAGE, SITE_URL } from '@/app/lib/site'
+import { SITE_URL } from '@/app/lib/site'
 
 const postFaqs: Record<string, { question: string; answer: string }[]> = {
   'claude-code-mods-typescript-production-guardrails-2026': [
@@ -266,7 +266,6 @@ export async function generateMetadata({
     keywords: post.keywords,
     authors: [{ name: post.author }],
     openGraph: {
-      images: SHARE_IMAGE,
       title: post.title,
       description,
       url: `${SITE_URL}/blog/${slug}`,
@@ -275,7 +274,6 @@ export async function generateMetadata({
       authors: [post.author],
     },
     twitter: {
-      images: SHARE_IMAGE,
       card: 'summary_large_image',
       title: post.title,
       description,
@@ -318,7 +316,7 @@ export default async function BlogPostPage({
         authorUrl={SITE_URL}
         category={post.category}
         keywords={post.keywords}
-        featuredImage={`${SITE_URL}${SHARE_IMAGE[0].url}`}
+        featuredImage={`${SITE_URL}/blog/${slug}/opengraph-image`}
       />
 
       <PageShell>

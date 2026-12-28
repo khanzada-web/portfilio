@@ -7,45 +7,51 @@ export const SHARE_CARD_ALT = `${PERSON.name} — ${PERSON.role}`;
 const NEON = '#39ff14';
 const INK = '#030712';
 
+const FRAME = {
+  width: '100%',
+  height: '100%',
+  display: 'flex',
+  flexDirection: 'column',
+  justifyContent: 'space-between',
+  padding: '72px 80px',
+  background: INK,
+  backgroundImage: `radial-gradient(circle at 85% 15%, rgba(57,255,20,0.18), transparent 45%)`,
+  color: '#fff',
+  fontFamily: 'sans-serif',
+} as const;
+
+function Brand() {
+  return (
+    <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
+      <div
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          width: 72,
+          height: 72,
+          borderRadius: 16,
+          background: NEON,
+          color: INK,
+          fontSize: 34,
+          fontWeight: 800,
+        }}
+      >
+        MH
+      </div>
+      <div style={{ display: 'flex', fontSize: 26, color: 'rgba(255,255,255,0.7)', letterSpacing: 2 }}>
+        MUSSAWARHAYAT.FUN
+      </div>
+    </div>
+  );
+}
+
 /** 1200×630 link-preview card: name, role and proof points, readable at thumbnail size. */
 export function renderShareCard() {
   return new ImageResponse(
     (
-      <div
-        style={{
-          width: '100%',
-          height: '100%',
-          display: 'flex',
-          flexDirection: 'column',
-          justifyContent: 'space-between',
-          padding: '72px 80px',
-          background: INK,
-          backgroundImage: `radial-gradient(circle at 85% 15%, rgba(57,255,20,0.18), transparent 45%)`,
-          color: '#fff',
-          fontFamily: 'sans-serif',
-        }}
-      >
-        <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              width: 72,
-              height: 72,
-              borderRadius: 16,
-              background: NEON,
-              color: INK,
-              fontSize: 34,
-              fontWeight: 800,
-            }}
-          >
-            MH
-          </div>
-          <div style={{ display: 'flex', fontSize: 26, color: 'rgba(255,255,255,0.7)', letterSpacing: 2 }}>
-            MUSSAWARHAYAT.FUN
-          </div>
-        </div>
+      <div style={FRAME}>
+        <Brand />
 
         <div style={{ display: 'flex', flexDirection: 'column' }}>
           <div style={{ display: 'flex', fontSize: 92, fontWeight: 800, lineHeight: 1, letterSpacing: -2 }}>
@@ -74,6 +80,27 @@ export function renderShareCard() {
               {label}
             </div>
           ))}
+        </div>
+      </div>
+    ),
+    SHARE_CARD_SIZE,
+  );
+}
+
+/** 1200×630 card for one article: its title and category under the site brand. */
+export function renderPostCard({ title, category }: { title: string; category: string }) {
+  return new ImageResponse(
+    (
+      <div style={FRAME}>
+        <Brand />
+        <div style={{ display: 'flex', flexDirection: 'column' }}>
+          <div style={{ display: 'flex', fontSize: 30, fontWeight: 700, color: NEON }}>{category}</div>
+          <div style={{ display: 'flex', marginTop: 20, fontSize: 72, fontWeight: 800, lineHeight: 1.1, letterSpacing: -1 }}>
+            {title}
+          </div>
+        </div>
+        <div style={{ display: 'flex', fontSize: 28, color: 'rgba(255,255,255,0.75)' }}>
+          {`${PERSON.name} · ${PERSON.role}`}
         </div>
       </div>
     ),
