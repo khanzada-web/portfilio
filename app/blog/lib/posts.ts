@@ -1,10 +1,16 @@
 import fs from 'fs'
 import path from 'path'
 
+export interface PostSource {
+  title: string
+  url: string
+}
+
 export interface BlogPost {
   title: string
   /** Short title for search results; the page heading keeps the full one. */
   seoTitle: string
+  sources: PostSource[]
   excerpt: string
   content: string
   date: string
@@ -56,6 +62,7 @@ export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
     return {
       title: mod.title,
       seoTitle: mod.seoTitle ?? mod.title,
+      sources: Array.isArray(mod.sources) ? mod.sources : [],
       excerpt: mod.excerpt ?? '',
       content: mod.content,
       date: mod.date ?? '1970-01-01',

@@ -54,3 +54,7 @@ export const category = 'Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Stop overusing use client Next.js 16', 'Server Components Next.js 16', 'use client best practices', 'App Router Server Components', 'React Server Components', 'Next.js client islands', 'reduce Next.js bundle size', 'Next.js 16 performance', 'children slots Server Components', 'Server Components by default']
 export const seoTitle = "Next.js 16: When to Use 'use client' (and When Not To)"
+export const sources = [
+  { title: "Next.js docs: Server and Client Components", url: 'https://nextjs.org/docs/app/getting-started/server-and-client-components' },
+  { title: "React docs: 'use client'", url: 'https://react.dev/reference/rsc/use-client' },
+]

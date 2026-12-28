@@ -7,3 +7,9 @@ export const category = 'DevOps'
 export const author = 'Mussawar Hayat'
 export const keywords = ['SPF', 'DKIM', 'DMARC', 'email deliverability', 'VPS email setup', 'DNS', 'transactional email', 'multi-domain mail', 'OpenDKIM']
 export const seoTitle = "SPF, DKIM and DMARC Setup for Multi-Domain VPS (2026)"
+export const sources = [
+  { title: "RFC 7208: SPF", url: 'https://datatracker.ietf.org/doc/html/rfc7208' },
+  { title: "RFC 6376: DKIM", url: 'https://datatracker.ietf.org/doc/html/rfc6376' },
+  { title: "RFC 7489: DMARC", url: 'https://datatracker.ietf.org/doc/html/rfc7489' },
+  { title: "Google: Email sender guidelines", url: 'https://support.google.com/mail/answer/81126' },
+]

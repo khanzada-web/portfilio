@@ -7,3 +7,7 @@ export const category = 'Performance'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js 16.5', 'Next.js 16.5.1', 'Turbopack faster builds', 'use cache remote cross-deployment', 'Link prefetch navigation', 'Next.js production upgrade 2026', 'Next.js Core Web Vitals']
 export const seoTitle = "Next.js 16.5 Guide: Turbopack, Caching and Prefetch"
+export const sources = [
+  { title: "Next.js blog: Next.js 16.5", url: 'https://nextjs.org/blog/next-16-5' },
+  { title: "Next.js docs: Upgrade guides", url: 'https://nextjs.org/docs/app/guides/upgrading' },
+]

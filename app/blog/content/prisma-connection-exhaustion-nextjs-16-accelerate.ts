@@ -36,3 +36,7 @@ export const category = 'Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Prisma connection exhaustion', 'Prisma too many connections Next.js', 'Prisma Accelerate Next.js 16', 'Prisma connection pool serverless', 'Next.js 16 Prisma', 'PgBouncer Prisma', 'Prisma singleton Next.js', 'connection_limit Prisma', 'serverless Postgres Next.js']
 export const seoTitle = "Prisma Too Many Connections in Next.js 16: How to Fix It"
+export const sources = [
+  { title: "Prisma docs: Database connections", url: 'https://www.prisma.io/docs/orm/v7/prisma-client/setup-and-configuration/databases-connections' },
+  { title: "Prisma Accelerate", url: 'https://www.prisma.io/docs/accelerate' },
+]

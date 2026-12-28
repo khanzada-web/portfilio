@@ -7,3 +7,8 @@ export const category = 'AI & Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Meta Muse Code', 'Muse Code setup', 'Muse Spark 1.2', 'AI coding agent TypeScript', 'Next.js coding agent', 'terminal coding agent 2026', 'async background agents', 'git worktrees AI agent', 'production AI coding workflows', 'Muse Code vs Claude Code', 'full-stack AI agents', 'Next.js App Router AI', 'TypeScript monorepo agent']
 export const seoTitle = "Meta Muse Code for TypeScript and Next.js: Setup Guide"
+export const sources = [
+  { title: "Meta: Muse Code documentation", url: 'https://dev.meta.ai/docs/muse-code' },
+  { title: "InfoWorld: Meta launches Muse Code", url: 'https://www.infoworld.com/article/4206084/meta-launches-muse-code-for-complex-software-work-with-persistent-ai-agents.html' },
+  { title: "Engadget: Meta introduces Muse Code", url: 'https://www.engadget.com/2231285/meta-introduces-muse-code-its-take-on-a-coding-agent/' },
+]

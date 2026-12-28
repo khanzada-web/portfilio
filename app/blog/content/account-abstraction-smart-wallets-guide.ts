@@ -7,3 +7,8 @@ export const category = 'Web3 Development'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Account Abstraction 2026', 'ERC-4337 smart wallets guide', 'UserOperations paymaster', 'session keys Web3', 'hire Web3 developer ERC-4337', 'smart wallet production guide', 'best Account Abstraction guide 2026']
 export const seoTitle = "ERC-4337 Account Abstraction: Smart Wallet Guide (2026)"
+export const sources = [
+  { title: "ERC-4337 specification", url: 'https://eips.ethereum.org/EIPS/eip-4337' },
+  { title: "ERC-4337 documentation", url: 'https://docs.erc4337.io/' },
+  { title: "EIP-7702 specification", url: 'https://eips.ethereum.org/EIPS/eip-7702' },
+]

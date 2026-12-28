@@ -7,3 +7,7 @@ export const category = 'Web3'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Bitcoin Ordinals marketplace 2026', 'Ordinals PSBT architecture', 'inscription indexer guide', 'hire Bitcoin Ordinals developer', 'UTXO NFT marketplace', 'best Ordinals marketplace guide', 'Ordwin architecture']
 export const seoTitle = "Bitcoin Ordinals Marketplace Architecture: PSBTs, Indexing"
+export const sources = [
+  { title: "Ordinal Theory Handbook", url: 'https://docs.ordinals.com/' },
+  { title: "BIP-174: Partially Signed Bitcoin Transactions", url: 'https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki' },
+]

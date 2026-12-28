@@ -43,3 +43,7 @@ export const keywords = [
   'Twitter impressions 2026',
   'Premium X reach boost',
 ]
+export const sources = [
+  { title: "X: Current For You feed algorithm", url: 'https://github.com/xai-org/x-algorithm' },
+  { title: "X: Recommendation algorithm source code", url: 'https://github.com/twitter/the-algorithm' },
+]

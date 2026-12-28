@@ -6,3 +6,7 @@ export const readTime = '12 min read'
 export const category = 'Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['GDPR compliance checklist for web developers', 'GDPR for developers', 'cookie consent GDPR implementation', 'data subject rights GDPR', 'GDPR compliant web apps', 'privacy by design full-stack', 'GDPR Next.js', 'cookie consent Next.js', 'data erasure API GDPR', 'EU compliance full-stack']
+export const sources = [
+  { title: "GDPR: Regulation (EU) 2016/679", url: 'https://eur-lex.europa.eu/eli/reg/2016/679/oj' },
+  { title: "EDPB: Data protection guide for small business", url: 'https://www.edpb.europa.eu/sme_en' },
+]

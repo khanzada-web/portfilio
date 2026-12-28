@@ -354,6 +354,21 @@ export default async function BlogPostPage({
                 dangerouslySetInnerHTML={{ __html: post.content }}
               />
 
+              {post.sources.length > 0 && (
+                <section className="mt-16">
+                  <h2 className="font-mono text-xs uppercase tracking-[0.3em] text-neon">References</h2>
+                  <ul className="mt-4 space-y-2 font-sans text-sm leading-relaxed md:text-base">
+                    {post.sources.map((source) => (
+                      <li key={source.url}>
+                        <a href={source.url} target="_blank" rel="noopener" className="text-white/80 underline decoration-neon/50 underline-offset-4 hover:text-neon">
+                          {source.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
+
               <AuthorBox />
 
               {faqs.length > 0 && (

@@ -7,3 +7,8 @@ export const category = 'Web3'
 export const author = 'Mussawar Hayat'
 export const keywords = ['MetaMask vs WalletConnect 2026', 'DApp wallet integration guide', 'WalletConnect v2 production', 'wagmi chain switching', 'hire Web3 DApp developer', 'wallet_switchEthereumChain', 'best MetaMask WalletConnect guide']
 export const seoTitle = "MetaMask vs WalletConnect for DApps: 2026 Guide"
+export const sources = [
+  { title: "MetaMask developer documentation", url: 'https://docs.metamask.com/' },
+  { title: "WalletConnect documentation", url: 'https://docs.walletconnect.com/network' },
+  { title: "Wagmi", url: 'https://wagmi.sh/' },
+]

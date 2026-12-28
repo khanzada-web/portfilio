@@ -7,3 +7,9 @@ export const category = 'Blockchain'
 export const author = 'Mussawar Hayat'
 export const keywords = ['modular blockchains 2026', 'L2 developer guide', 'optimistic vs ZK rollups', 'data availability layer', 'app-chain architecture', 'hire Web3 developer', 'multi-chain product UX', 'best L2 architecture guide 2026']
 export const seoTitle = "Modular Blockchains and L2s: Developer Guide 2026"
+export const sources = [
+  { title: "ethereum.org: Layer 2", url: 'https://ethereum.org/layer-2/' },
+  { title: "ethereum.org: Danksharding", url: 'https://ethereum.org/roadmap/danksharding/' },
+  { title: "Celestia documentation", url: 'https://docs.celestia.org/' },
+  { title: "Optimism documentation", url: 'https://docs.optimism.io/' },
+]

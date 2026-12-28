@@ -7,3 +7,8 @@ export const category = 'Performance'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js 16.4 migration guide', 'upgrade Next.js 16.3 to 16.4', 'Next.js 16.4 performance', 'Next.js Core Web Vitals', 'LCP INP optimization Next.js']
 export const seoTitle = "Next.js 16.4 Migration Guide: Steps and Core Web Vitals"
+export const sources = [
+  { title: "Next.js blog: Next.js 16.4", url: 'https://nextjs.org/blog/next-16-4' },
+  { title: "Next.js docs: Upgrade guides", url: 'https://nextjs.org/docs/app/guides/upgrading' },
+  { title: "web.dev: Web Vitals", url: 'https://web.dev/articles/vitals' },
+]

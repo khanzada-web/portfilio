@@ -46,3 +46,7 @@ export const category = 'Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js 16 SaaS', 'Prisma SaaS tutorial', 'Auth.js', 'App Router multi-tenant', 'Server Actions', 'TypeScript PostgreSQL']
 export const seoTitle = "Next.js 16 SaaS Tutorial with Prisma and TypeScript"
+export const sources = [
+  { title: "Prisma documentation", url: 'https://www.prisma.io/docs' },
+  { title: "Next.js docs: Authentication", url: 'https://nextjs.org/docs/app/guides/authentication' },
+]

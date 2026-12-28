@@ -7,3 +7,7 @@ export const category = 'Security'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js 16 CSP', 'Content-Security-Policy Next.js', 'security headers App Router', 'HSTS Next.js production', 'CSP nonce Next.js 16', 'Permissions-Policy', 'hire Next.js developer', 'Next.js 16 production guide']
 export const seoTitle = "Next.js 16 CSP and Security Headers: Production Guide"
+export const sources = [
+  { title: "Next.js docs: Content Security Policy", url: 'https://nextjs.org/docs/app/guides/content-security-policy' },
+  { title: "MDN: Content Security Policy", url: 'https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP' },
+]

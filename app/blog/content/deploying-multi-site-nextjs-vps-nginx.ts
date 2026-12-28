@@ -75,3 +75,9 @@ export const readTime = '12 min read'
 export const category = 'DevOps'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Multi-site Next.js VPS', 'Next.js Nginx reverse proxy', 'PM2 Next.js production', 'Next.js SSL Certbot', 'deploy Next.js VPS', 'Nginx HTTP/2 Next.js', 'zero-downtime Next.js deploy', 'multiple Next.js apps one server', 'Next.js 16 VPS deployment']
+export const sources = [
+  { title: "Next.js docs: Self-hosting", url: 'https://nextjs.org/docs/app/guides/self-hosting' },
+  { title: "nginx: ngx_http_proxy_module", url: 'https://nginx.org/en/docs/http/ngx_http_proxy_module.html' },
+  { title: "PM2: Quick start", url: 'https://pm2.keymetrics.io/docs/usage/quick-start/' },
+  { title: "Certbot", url: 'https://certbot.eff.org/' },
+]

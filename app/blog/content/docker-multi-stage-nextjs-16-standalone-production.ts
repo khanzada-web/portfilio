@@ -6,3 +6,7 @@ export const readTime = '11 min read'
 export const category = 'DevOps'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Docker', 'Next.js 16', 'multi-stage build', 'standalone', 'production', 'App Router', 'container', 'DevOps']
+export const sources = [
+  { title: "Docker docs: Multi-stage builds", url: 'https://docs.docker.com/build/building/multi-stage/' },
+  { title: "Next.js docs: output (standalone)", url: 'https://nextjs.org/docs/app/api-reference/config/next-config-js/output' },
+]

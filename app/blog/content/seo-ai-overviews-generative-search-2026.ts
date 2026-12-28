@@ -21,3 +21,7 @@ export const keywords = [
   'Next.js SEO AI Overviews',
 ]
 export const seoTitle = "SEO for Google AI Overviews: What Changed in 2026"
+export const sources = [
+  { title: "Google: Optimizing for generative AI features", url: 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide' },
+  { title: "Google: Creating helpful content", url: 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content' },
+]

@@ -7,3 +7,8 @@ export const category = 'SEO'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js 16 sitemap', 'Next.js RSS feed', 'App Router feed.xml', 'lastmod sitemap best practice', 'llms.txt vs robots.txt', 'canonical URL Next.js', 'AI search crawl signals', 'hire Next.js developer']
 export const seoTitle = "Next.js 16 Sitemap, RSS and Crawl Signals: Setup Guide"
+export const sources = [
+  { title: "Next.js docs: sitemap.xml", url: 'https://nextjs.org/docs/app/api-reference/file-conventions/metadata/sitemap' },
+  { title: "Google: Build and submit a sitemap", url: 'https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap' },
+  { title: "RSS 2.0 specification", url: 'https://www.rssboard.org/rss-specification' },
+]

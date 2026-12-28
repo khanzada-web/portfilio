@@ -6,3 +6,8 @@ export const readTime = '15 min read'
 export const category = 'Performance'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Next.js 16 Core Web Vitals', 'LCP optimization Next.js', 'INP Next.js App Router', 'CLS Next.js', 'Next.js performance guide']
+export const sources = [
+  { title: "Google: Core Web Vitals and Search", url: 'https://developers.google.com/search/docs/appearance/core-web-vitals' },
+  { title: "web.dev: Optimize LCP", url: 'https://web.dev/articles/optimize-lcp' },
+  { title: "web.dev: Optimize INP", url: 'https://web.dev/articles/optimize-inp' },
+]

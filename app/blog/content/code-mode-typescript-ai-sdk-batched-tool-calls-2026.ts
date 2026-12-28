@@ -77,3 +77,8 @@ export const category = 'AI & Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['code mode', 'AI agents', 'TypeScript', 'AI SDK', 'tool calling', 'token optimization', 'Claude Code', 'Next.js', 'production agents', 'QuickJS']
 export const seoTitle = "Code Mode for TypeScript AI Agents: Batch Tool Calls"
+export const sources = [
+  { title: "Cloudflare: Code Mode", url: 'https://blog.cloudflare.com/code-mode/' },
+  { title: "Anthropic: Code execution with MCP", url: 'https://www.anthropic.com/research/code-execution-with-mcp' },
+  { title: "AI SDK docs: Tool calling", url: 'https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling' },
+]

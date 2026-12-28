@@ -48,3 +48,7 @@ export const keywords = [
   'AI agents QA automation',
 ]
 export const seoTitle = "Octomind AI Agent Runtime: TypeScript Guide (2026)"
+export const sources = [
+  { title: "Octomind official site", url: 'https://octomind.run/' },
+  { title: "Octomind source code", url: 'https://github.com/Muvon/octomind' },
+]

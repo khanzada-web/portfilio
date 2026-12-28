@@ -151,3 +151,7 @@ export const keywords = [
   'building AI agents TypeScript',
 ]
 export const seoTitle = "OpenAI Agents SDK in TypeScript: Multi-Agent Workflows"
+export const sources = [
+  { title: "OpenAI Agents SDK for TypeScript", url: 'https://openai.github.io/openai-agents-js/' },
+  { title: "Agents SDK source code", url: 'https://github.com/openai/openai-agents-js' },
+]

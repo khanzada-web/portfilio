@@ -7,3 +7,8 @@ export const category = 'Blockchain & DeFi'
 export const author = 'Mussawar Hayat'
 export const keywords = ['RWA tokenization guide 2026', 'real world asset tokenization', 'permissioned ERC-20', 'NAV oracle RWA', 'hire Web3 RWA developer', 'tokenized treasuries', 'compliance rails Web3', 'best RWA tokenization guide']
 export const seoTitle = "RWA Tokenization Guide 2026: Tokens, Oracles, Compliance"
+export const sources = [
+  { title: "ERC-3643 specification", url: 'https://eips.ethereum.org/EIPS/eip-3643' },
+  { title: "ERC-3643 documentation", url: 'https://docs.erc3643.org/erc-3643' },
+  { title: "Chainlink SmartData", url: 'https://docs.chain.link/data-feeds/smartdata' },
+]

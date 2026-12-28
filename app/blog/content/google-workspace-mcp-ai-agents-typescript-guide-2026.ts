@@ -36,3 +36,7 @@ export const keywords = [
   'how to connect agents to Workspace MCP',
 ]
 export const seoTitle = "Google Workspace MCP: TypeScript Guide for AI Agents"
+export const sources = [
+  { title: "Google: Configure the Workspace MCP servers", url: 'https://developers.google.com/workspace/guides/configure-mcp-servers' },
+  { title: "Model Context Protocol: Introduction", url: 'https://modelcontextprotocol.io/docs/getting-started/intro' },
+]

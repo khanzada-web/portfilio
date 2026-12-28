@@ -21,3 +21,7 @@ export const keywords = [
   'AI agents for developers 2026',
 ]
 export const seoTitle = "Grok Bot Explained: Cloud Agents and Guardrails (2026)"
+export const sources = [
+  { title: "Grok Bot documentation", url: 'https://docs.x.ai/grok-bot/overview' },
+  { title: "SpaceXAI: Introducing Grok Bot", url: 'https://x.ai/news/introducing-grok-bot' },
+]

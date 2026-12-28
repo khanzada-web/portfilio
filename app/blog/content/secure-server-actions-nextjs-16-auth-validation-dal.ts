@@ -97,3 +97,8 @@ export const category = 'Security'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Secure Server Actions Next.js 16', 'Next.js Server Actions authentication', 'Server Actions authorization', 'Data Access Layer Next.js', 'Zod validation Server Actions', 'Next.js 16 security', 'App Router Server Actions', 'server-only DAL', 'ownership checks Server Actions', 'Next.js CSRF Server Actions']
 export const seoTitle = "Secure Server Actions in Next.js 16: Auth and Validation"
+export const sources = [
+  { title: "Next.js docs: Data security", url: 'https://nextjs.org/docs/app/guides/data-security' },
+  { title: "Next.js docs: Authentication", url: 'https://nextjs.org/docs/app/guides/authentication' },
+  { title: "OWASP: Authorization", url: 'https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html' },
+]

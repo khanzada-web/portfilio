@@ -7,3 +7,7 @@ export const category = 'Full-Stack'
 export const author = 'Mussawar Hayat'
 export const keywords = ['Cursor AI internal tools', 'Next.js 16 Postgres production', 'Prisma Server Actions security', 'AI coding agent internal tools', 'build admin dashboard Next.js', 'least privilege database roles']
 export const seoTitle = "Internal Tools with Cursor, Next.js 16 and Postgres"
+export const sources = [
+  { title: "Next.js docs: Data security", url: 'https://nextjs.org/docs/app/guides/data-security' },
+  { title: "PostgreSQL: GRANT", url: 'https://www.postgresql.org/docs/current/sql-grant.html' },
+]

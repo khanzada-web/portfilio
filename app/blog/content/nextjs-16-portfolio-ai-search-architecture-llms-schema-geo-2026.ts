@@ -39,3 +39,8 @@ export const category = 'SEO'
 export const author = 'Mussawar Hayat'
 export const keywords = ['llms.txt Next.js', 'Schema.org Person ProfessionalService', 'GEO AI search optimisation', 'Next.js 16 portfolio SEO', 'AI Overviews portfolio', 'entity SEO 2026']
 export const seoTitle = "Next.js 16 for AI Search: llms.txt, Schema and GEO"
+export const sources = [
+  { title: "Google: Optimizing for generative AI features", url: 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide' },
+  { title: "llms.txt specification", url: 'https://llmstxt.org/' },
+  { title: "Schema.org: Person", url: 'https://schema.org/Person' },
+]
