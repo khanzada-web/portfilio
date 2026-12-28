@@ -11,9 +11,9 @@ import { SectionLabel } from '@/app/components/ui/SectionLabel'
 import { PERSON, SHARE_IMAGE, SITE_URL } from '@/app/lib/site'
 
 export const metadata: Metadata = {
-  title: 'About Mussawar Hayat — Next.js 16 Full-Stack & Web3 Developer',
+  title: 'About — Full-Stack & Web3 Developer',
   description:
-    'Mussawar Hayat is a Next.js 16 App Router full-stack and Web3 developer based in Attock, Pakistan. He owns products end-to-end from Next.js 16 UI, Server Components, TypeScript, and Prisma to Solidity, DevOps, and Core Web Vitals optimization.',
+    'Mussawar Hayat is a full-stack and Web3 developer in Pakistan who owns products end-to-end, from Next.js UI to APIs, data, and DevOps, for startups worldwide.',
   alternates: {
     canonical: '/about',
   },

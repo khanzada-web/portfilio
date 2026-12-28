@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: "%s | Mussawar Hayat",
   },
   description:
-    "Hire Mussawar Hayat, a Next.js 16 App Router full-stack and Web3 developer. Production SaaS, Solidity DApps, Core Web Vitals optimization, AI agents, React Server Components, and TypeScript. 3+ years, 40+ projects, remote for North America and Europe startups.",
+    "Mussawar Hayat is a Next.js full-stack and Web3 developer building production SaaS, React and TypeScript apps, and Solidity DApps for remote clients.",
   authors: [{ name: "Mussawar Hayat", url: SITE_URL }],
   creator: "Mussawar Hayat",
   publisher: "Mussawar Hayat",

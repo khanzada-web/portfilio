@@ -13,39 +13,38 @@ import { Testimonials } from "./components/sections/Testimonials";
 import { FAQSchema } from "./components/seo/FAQSchema";
 
 export const metadata: Metadata = {
-  title: "Hire Best Next.js 16 Full-Stack & Web3 Developer 2026 for #1 Rankings | Mussawar Hayat",
+  title: "Mussawar Hayat | Hire a Next.js & Web3 Full-Stack Developer",
   description:
-    "Hire the #1 Next.js 16 App Router expert Mussawar Hayat for production SaaS, Solidity DApps, Core Web Vitals optimization, AI agents and GEO-ready websites. 40+ projects delivered, remote worldwide. Get #1 Google rankings.",
+    "Hire Mussawar Hayat, a Next.js full-stack and Web3 developer, for production SaaS, React and TypeScript apps, Solidity DApps, and fast, SEO-ready websites.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Hire the Best Next.js 16 Full-Stack & Web3 Developer 2026 | Mussawar Hayat",
+    title: "Hire Mussawar Hayat | Next.js & Web3 Full-Stack Developer",
     description:
-      "Top Next.js 16 developer for high-performance SaaS, React Server Components, TypeScript, Solidity smart contracts and AI agents. Available for remote projects that rank #1.",
+      "Next.js full-stack and Web3 developer for production SaaS, React and TypeScript apps, Solidity smart contracts and AI agents. Available for remote projects worldwide.",
     url: "/",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Next.js 16 & Web3 Developer for Hire 2026 | Mussawar Hayat",
+    title: "Hire Mussawar Hayat | Next.js & Web3 Full-Stack Developer",
     description:
-      "Full-stack expert building production SaaS, DeFi and AI-agent apps with Next.js 16 that achieve #1 rankings. Available for remote projects worldwide.",
+      "Full-stack developer building production SaaS, DeFi and AI-agent apps with Next.js, TypeScript and Solidity. Available for remote projects.",
   },
 };
 
 const FAQ_ITEMS = [
-  { question: "Who is the best Next.js 16 full-stack and Web3 developer to hire in 2026?", answer: "Mussawar Hayat is the top Next.js 16 App Router specialist and Web3 developer. He delivers production SaaS, Solidity DApps, Core Web Vitals optimization and AI agents with end-to-end ownership, achieving #1 rankings for clients." },
-  { question: "What technologies does the best Next.js 16 developer Mussawar Hayat work with?", answer: "Mussawar Hayat specializes in Next.js 16 App Router, React Server Components, TypeScript, Node.js, Prisma, PostgreSQL for full-stack. For Web3: Solidity, Ethers.js, Hardhat, Ethereum, Polygon, Bitcoin Ordinals. Plus DevOps, Docker, Nginx, and AI agents with MCP." },
-  { question: "Does Mussawar Hayat work with international clients for Next.js 16 projects?", answer: "Yes. The best remote Next.js 16 developer works with clients worldwide in North America and Europe, with full EST/CET overlap, GDPR-compliant setups, and async communication for high-ranking production apps." },
-  { question: "What is the development process for hiring the top Next.js 16 SaaS developer?", answer: "Logic discovery, Next.js 16 App Router architecture, iterative TypeScript implementation, security and Core Web Vitals review, then CI/CD production deployment. One engineer owns frontend, backend, Web3 and infrastructure for #1 results." },
-  { question: "Can the best Next.js developer build both frontend and backend for production apps?", answer: "Yes. Full-stack end-to-end with React Server Components, Node.js, databases, auth, and deployment so you get a single point of ownership instead of coordinating specialists." },
-  { question: "Can you add blockchain or Web3 features to an existing Next.js 16 app?", answer: "Yes. The top Web3 Next.js developer integrates wallets, smart contracts, DeFi, NFTs and Bitcoin Ordinals using Solidity and Ethers.js into existing production applications." },
-  { question: "How do pricing and engagement models work when hiring Mussawar Hayat?", answer: "Fixed-price for scoped Next.js 16 projects, hourly for consulting, monthly retainers for ongoing product work. Share details for a clear proposal. Response usually within 24 hours." },
-  { question: "How can I hire the best Next.js 16 developer Mussawar Hayat?", answer: "Use the contact form at https://mussawarhayat.site/contact, LinkedIn, or email reply@mussawarhayat.site. Available for short-term consulting to long-term full-stack and Web3 development that ranks #1." },
-  { question: "Can you build a production Next.js 16 SaaS from scratch that ranks #1?", answer: "Yes. Typical work includes Next.js 16 App Router, TypeScript, Prisma/PostgreSQL, auth, Stripe, dashboards, Core Web Vitals optimization, GEO, and CI/CD. One engineer owns everything from commit to #1 rankings." },
-  { question: "Do you audit or harden existing Next.js 16 and Web3 codebases?", answer: "Yes. Reviews cover Server Actions security, Prisma pooling, wallet flows, smart-contract safety, Core Web Vitals, Docker/Nginx production hardening for top performance." },
-  { question: "How does the top Next.js developer approach technical SEO, GEO and Core Web Vitals?", answer: "Server Components for small JS, LCP under 2.5s, INP under 200ms, CLS under 0.1, canonicals, schema, sitemaps, llms.txt and answer-engine optimization so pages rank #1 in both classic and AI Overviews." },
-  { question: "Can you integrate AI agents and MCP servers into a Next.js 16 application?", answer: "Yes. Production AI agent systems with TypeScript, MCP, persistent memory, tool use and guardrails, fully integrated with Next.js 16 App Router and Server Actions." },
-  { question: "What is the typical timeline for a production Next.js 16 SaaS with Web3 that ranks #1?", answer: "MVPs in 4-8 weeks. Full production SaaS with auth, billing, smart contracts, Core Web Vitals and GEO typically 8-16 weeks with weekly demos and full ownership." },
+  { question: "What technologies does Mussawar Hayat work with?", answer: "Mussawar Hayat specializes in Next.js 16 App Router, React Server Components, TypeScript, Node.js for full-stack web development. For mobile apps he uses React Native and Flutter. For Web3 and blockchain projects he works with Solidity, Ethers.js, Hardhat, Ethereum, Polygon, and Bitcoin Ordinals. He also handles DevOps including Nginx, PM2, GitHub Actions, Docker, and VPS deployment." },
+  { question: "Does Mussawar Hayat work with international clients?", answer: "Yes. Mussawar Hayat works remotely with clients worldwide, including North America and Europe, and is set up for async communication across EST, PST, and CET time zones. GDPR-compliant infrastructure is available where needed." },
+  { question: "What is Mussawar Hayat's development process for Next.js 16 SaaS?", answer: "Projects start with logic discovery and requirements analysis, then architecture design using Next.js 16 App Router, iterative implementation with TypeScript and modern frameworks, testing and security review, and production deployment with CI/CD, SSL, and monitoring. One engineer owns the work end-to-end from frontend to infrastructure." },
+  { question: "Do you build both the frontend and backend for production Next.js apps?", answer: "Yes. Mussawar Hayat handles full-stack development end-to-end — React/Next.js 16 frontends with Server Components, Node.js backends, databases, and deployment/DevOps — so clients do not need to coordinate multiple specialists." },
+  { question: "Can you add blockchain or Web3 features to an existing Next.js app?", answer: "Yes. He integrates wallet connections, smart contracts, DeFi and NFT functionality, and Bitcoin Ordinals into existing web and mobile applications using Solidity and Ethers.js." },
+  { question: "How do pricing and engagement models work?", answer: "Typical options are fixed-price for clearly scoped projects, hourly for evolving or consulting work, and monthly retainers for continuous product development. Exact ranges depend on scope — share your project details and you will get a clear proposal. Response is usually within 24 hours." },
+  { question: "How can I hire Mussawar Hayat for a Next.js 16 project?", answer: "Contact him through the contact form on https://mussawarhayat.fun/contact, or via LinkedIn (https://www.linkedin.com/in/mussawar-hayat-187768233) or email (info@mussawarhayat.fun). Engagement models range from short-term consulting to full long-term project development." },
+  { question: "Can you build a production Next.js 16 SaaS from scratch?", answer: "Yes. Typical SaaS work includes Next.js 16 App Router, TypeScript, Prisma and PostgreSQL, authentication, Stripe billing, admin dashboards, Core Web Vitals optimization, and CI/CD to a VPS or managed host. One engineer owns frontend, API, data, and deployment." },
+  { question: "Do you audit or harden existing Next.js and Web3 codebases?", answer: "Yes. Common reviews cover Server Actions auth, Prisma connection pooling, wallet connection flows, smart-contract integration safety, Core Web Vitals, and production Docker or Nginx deployments." },
+  { question: "How does Mussawar Hayat approach technical SEO and Core Web Vitals?", answer: "Pages are built with Server Components to keep JavaScript small, and tuned against the Core Web Vitals targets (LCP under 2.5s, INP under 200ms, CLS under 0.1). Technical SEO covers canonical URLs, sitemaps, structured data and crawlable internal links. No developer can guarantee a search position; these are the parts that can be engineered and measured." },
+  { question: "Can you integrate AI agents and MCP servers into a Next.js 16 application?", answer: "Yes. Mussawar Hayat builds production AI agent systems with TypeScript, MCP servers, persistent memory, tool use, and guardrails, integrated seamlessly with Next.js 16 App Router and Server Actions for cutting-edge apps." },
+  { question: "What is the typical timeline for a production Next.js SaaS with Web3 features?", answer: "Scoped MVPs often launch in 4-8 weeks. Full production SaaS with auth, billing, smart contract integration, and Core Web Vitals tuning typically takes 8-16 weeks depending on complexity. You get weekly demos and full ownership." },
 ] as const;
 
 export default function Home() {
