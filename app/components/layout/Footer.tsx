@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { FiMail, FiMapPin, FiGithub, FiTwitter, FiLinkedin } from 'react-icons/fi';
+import { CookieSettingsButton } from '../consent/CookieSettingsButton';
 import { BackToTop } from '../motion/BackToTop';
 import { Stagger, StaggerItem } from '../motion/Stagger';
 
@@ -31,7 +32,7 @@ const CONTACT_INFO = [
   { icon: FiMapPin, value: 'Mehria Town, Attock, PK', href: null },
 ] as const;
 
-const LEGAL_LINK = 'link-underline font-orbitron text-xs uppercase tracking-widest text-white/60 transition-colors hover:text-neon';
+const LEGAL_LINK = 'link-underline footer-link text-white/60';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -88,7 +89,7 @@ export function Footer() {
                     <li key={label}>
                       <Link
                         href={href}
-                        className="link-underline font-orbitron text-xs uppercase tracking-widest text-white/65 transition-colors hover:text-neon"
+                        className="link-underline footer-link text-white/65"
                       >
                         {label}
                       </Link>
@@ -110,7 +111,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${label} profile of Mussawar Hayat`}
-                  className="flex h-12 w-12 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white shadow-xl transition-[translate,border-color,color,background-color] duration-300 hover:-translate-y-1 hover:border-neon hover:bg-neon/5 hover:text-neon"
+                  className="footer-social"
                 >
                   <span aria-hidden="true">{icon}</span>
                 </a>
@@ -129,13 +130,14 @@ export function Footer() {
               © {currentYear} <span className="text-white/80">Mussawar Hayat</span>. All rights reserved.
             </p>
 
-            <nav aria-label="Legal links" className="flex space-x-8">
+            <nav aria-label="Legal links" className="flex flex-wrap justify-center gap-x-8 gap-y-3">
               <Link href="/terms" className={LEGAL_LINK}>
                 Terms of Service
               </Link>
               <Link href="/privacy" className={LEGAL_LINK}>
                 Privacy Policy
               </Link>
+              <CookieSettingsButton className={LEGAL_LINK} />
             </nav>
           </div>
         </div>

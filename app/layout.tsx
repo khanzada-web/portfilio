@@ -2,8 +2,10 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Orbitron } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
+import { ConsentBanner } from "./components/consent/ConsentBanner";
 import { MotionProvider } from "./components/motion/MotionProvider";
 import { SiteSchema } from "./components/seo/SiteSchema";
+import { CONSENT_DEFAULTS_SCRIPT } from "./lib/consent";
 import { SITE_URL } from "./lib/site";
 
 const GTM_ID = "GTM-NDPD5PTZ";
@@ -94,15 +96,19 @@ export default function RootLayout({
   return (
     <html lang="en" dir="ltr" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
+        {/* One script on purpose: consent defaults must be set before Tag Manager starts loading. */}
         <Script id="gtm" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
+          {`${CONSENT_DEFAULTS_SCRIPT}
             gtag('js', new Date());
             dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+            (function(){
+              var s = document.createElement('script');
+              s.async = true;
+              s.src = 'https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';
+              document.head.appendChild(s);
+            })();
           `}
         </Script>
-        <Script id="gtm-src" strategy="afterInteractive" src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
         <link rel="manifest" href="/site.webmanifest" />
         <link rel="alternate" type="application/rss+xml" title="Mussawar Hayat Blog" href={`${SITE_URL}/feed.xml`} />
       </head>
@@ -110,21 +116,13 @@ export default function RootLayout({
         suppressHydrationWarning
         className={`${geistSans.variable} ${geistMono.variable} ${orbitron.variable} antialiased`}
       >
-        <noscript>
-          <iframe
-            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-            title="Google Tag Manager"
-          />
-        </noscript>
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 z-50 bg-blue-600 text-white px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-white"
         >
           Skip to main content
         </a>
+        <ConsentBanner />
         <SiteSchema />
         <MotionProvider>{children}</MotionProvider>
       </body>
