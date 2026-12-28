@@ -1,3 +1,27 @@
+## 2026-12-28: SEO audit fixes
+
+### Build
+- Upgraded Next.js from 16.5.1 to 16.5.3, which includes the December 2026 security fixes.
+- Fixed unescaped backticks and `${` in the durable execution post. They had failed every deploy since `00fc25c`.
+
+### Technical SEO
+- **Search titles:** posts can export `seoTitle` (60 characters or fewer) for `<title>` and the share image. The page heading keeps the full title.
+- **Share images:** each post has its own image at `/blog/<slug>/opengraph-image`.
+- **Internal links:** related posts now form a ring, so every post is linked from three others. The article sidebar links to `/services`.
+- **Metadata:** shortened the default and About descriptions, and the About title. Restored the homepage metadata and FAQs from 2026-12-25, which also removes contact details on the old domain.
+- Service headings no longer appear twice in the HTML.
+- **Service page:** added `/services/nextjs-saas-development` for startup founders, with Service, FAQ and breadcrumb structured data.
+- **Homepage size:** moved repeated class lists into CSS utilities. HTML went from 321.6 KB to about 296 KB uncompressed.
+
+### Consent and analytics
+- Added a cookie banner and a "Cookie settings" footer button. Google Consent Mode v2 defaults run before Tag Manager. Analytics is denied by default in the EEA, UK and Switzerland, and advertising is denied everywhere.
+- Removed the Tag Manager `noscript` frame, because a visitor without JavaScript cannot make a choice.
+- `generate_lead` is sent by Tag Manager when the contact form shows "Message Received", so the code does not send a second one.
+
+### Content
+- Posts can export `sources`, shown as a References section. Added to posts that had no external links.
+- Footer text uses the same font as the rest of the footer.
+
 ## 2026-12-27: SEO cleanup — remove keyword stuffing and standardize domain
 
 ### Technical SEO / E-E-A-T
