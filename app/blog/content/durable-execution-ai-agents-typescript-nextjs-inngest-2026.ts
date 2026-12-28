@@ -34,7 +34,7 @@ export const codingAgent = inngest.createFunction(
     ];
 
     for (let i = 0; i < 12; i++) {
-      const response = await step.run(`think-${i}`, async () => {
+      const response = await step.run(\`think-\${i}\`, async () => {
         return anthropic.messages.create({
           model: 'claude-sonnet-4-5-20250929',
           max_tokens: 4096,
@@ -55,7 +55,7 @@ export const codingAgent = inngest.createFunction(
 
       const results = [];
       for (const call of toolUses) {
-        const output = await step.run(`tool-${call.name}-${i}`, async () => {
+        const output = await step.run(\`tool-\${call.name}-\${i}\`, async () => {
           return executeTool(call.name, call.input, event.data.context);
         });
         results.push({
@@ -80,7 +80,7 @@ async function executeTool(name: string, input: unknown, context: unknown) {
       // safe read
       return 'file contents';
     default:
-      throw new Error(`Unknown tool: ${name}`);
+      throw new Error(\`Unknown tool: \${name}\`);
   }
 }</code></pre><p>When the function resumes, Inngest re-enters your code and returns the previously saved result for every completed <code>step.run()</code>. The model sees the same tool results it saw before the crash, so the trajectory continues correctly. Keep random values, current time, and external calls inside steps so replay is deterministic.</p></div><div class="content-strategy-section"><h2>3. Human approval gates that cost nothing while waiting</h2><p>Some tools must not run autonomously. Use <code>step.waitForEvent()</code> to pause until a matching event arrives:</p><pre><code>const approval = await step.waitForEvent('wait-for-approval', {
   event: 'agent/approval.response',
