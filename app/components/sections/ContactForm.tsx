@@ -68,7 +68,11 @@ function SelectField({
   );
 }
 
-/** Contact form posting to /api/contact, with animated success and error states. */
+/**
+ * Contact form posting to /api/contact, with animated success and error states.
+ * Tag Manager sends `generate_lead` when it sees the text "Message Received" and `form_error` on
+ * "Something went wrong", and it reads the field names. Change those there too.
+ */
 export function ContactForm() {
   const [formData, setFormData] = useState<FormData>(INITIAL_FORM);
   const [status, setStatus] = useState<SubmitStatus>('idle');
