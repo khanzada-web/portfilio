@@ -7,7 +7,7 @@
 
 ## CRM integration
 - Contact leads: `POST /api/contact` forwards to `$CRM_API_URL` with `Bearer $CRM_API_KEY` (server key, never `NEXT_PUBLIC_`).
-- Newsletter: `app/api/subscribe/route.ts` forwards `{ email }` to `$CRM_NEWSLETTER_API_URL` with `Bearer $CRM_NEWSLETTER_API_KEY` (`sub_…` key). Exact upstream path is unconfirmed — verify against the CRM's "Newsletter Subscribe API" docs if subscribes fail.
+- Newsletter: `app/api/subscribe/route.ts` sends `{ email, siteKey, source, page }` to `$CRM_NEWSLETTER_API_URL`. `siteKey` is `$CRM_NEWSLETTER_API_KEY` (`sub_…` key) and must be in the JSON body: the CRM ignores an `Authorization` header there and answers 400 without `siteKey`.
 - Webhooks: `app/api/crm/route.ts` verifies `X-CRM-Signature` (HMAC-SHA256 of `<timestamp>.<rawBody>`) using `$CRM_WEBHOOK_SECRET`, rejects >5 min old deliveries, dedupes on `X-CRM-Event-Id`. Set the secret after adding the endpoint in the CRM.
 - Visitor tracking: gated on `NEXT_PUBLIC_CRM_TRACKING_SRC`/`NEXT_PUBLIC_CRM_TRACKING_KEY` in `app/layout.tsx`; renders nothing until both are set (key must be generated in the CRM first).
 
