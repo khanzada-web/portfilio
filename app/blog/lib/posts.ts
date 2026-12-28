@@ -82,21 +82,16 @@ export async function getAllPosts(): Promise<BlogPost[]> {
 }
 
 /**
- * Related posts: same category first, then newest others.
+ * Related posts: the next `limit` posts in a ring ordered by category, then date. Neighbours
+ * mostly share a category, and every post is linked from exactly `limit` others, so none
+ * depends on the blog index alone to be found.
  */
 export async function getRelatedPosts(
   currentSlug: string,
   limit = 3
 ): Promise<BlogPost[]> {
-  const all = await getAllPosts()
-  const current = all.find((p) => p.slug === currentSlug)
-  if (!current) return all.filter((p) => p.slug !== currentSlug).slice(0, limit)
-
-  const sameCategory = all.filter(
-    (p) => p.slug !== currentSlug && p.category === current.category
-  )
-  const others = all.filter(
-    (p) => p.slug !== currentSlug && p.category !== current.category
-  )
-  return [...sameCategory, ...others].slice(0, limit)
+  const ring = (await getAllPosts()).sort((a, b) => a.category.localeCompare(b.category))
+  const start = ring.findIndex((p) => p.slug === currentSlug)
+  const others = [...ring.slice(start + 1), ...ring.slice(0, Math.max(start, 0))]
+  return others.slice(0, limit)
 }

@@ -416,7 +416,11 @@ export default async function BlogPostPage({
                 <div className="border-l-2 border-neon pl-6">
                   <p className="text-base font-black uppercase tracking-tight text-white">Need this built?</p>
                   <p className="mt-3 font-sans text-sm leading-relaxed text-white/70">
-                    I take on Next.js, SaaS and Web3 builds for remote teams. Tell me what you need and I&apos;ll reply within 24 hours.
+                    I take on Next.js, SaaS and Web3 builds for remote teams. See{' '}
+                    <Link href="/services" className="link-underline text-neon">
+                      development services
+                    </Link>
+                    . Tell me what you need and I&apos;ll reply within 24 hours.
                   </p>
                   <Link href="/contact" className="link-underline mt-4 inline-block font-mono text-xs uppercase tracking-[0.2em] text-neon">
                     Start a project
