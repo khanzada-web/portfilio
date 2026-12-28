@@ -25,7 +25,7 @@ export function ConsentBanner() {
       ref={ref}
       tabIndex={-1}
       aria-labelledby="consent-title"
-      className="fixed inset-x-4 bottom-4 z-[55] rounded-xl border border-white/20 bg-panel p-5 text-white shadow-2xl outline-none sm:right-auto sm:max-w-md"
+      className="font-orbitron fixed inset-x-4 bottom-4 z-[55] rounded-xl border border-white/20 bg-panel p-5 text-white shadow-2xl outline-none sm:right-auto sm:max-w-md"
     >
       <h2 id="consent-title" className="text-base font-bold">
         Cookies on this site
