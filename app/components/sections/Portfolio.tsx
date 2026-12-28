@@ -6,7 +6,7 @@ import { EditorialHeadline } from '../ui/EditorialHeadline';
 import { SectionGlow } from '../ui/SectionGlow';
 
 const EXTERNAL = { target: '_blank', rel: 'noopener noreferrer' } as const;
-const LABEL = 'font-mono text-xs uppercase tracking-[0.3em] text-white/55';
+const LABEL = 'project-label';
 
 /** Single-line preview (case studies may use \n\n paragraphs). */
 const preview = (text: string) => text.replace(/\s+/g, ' ').trim();
@@ -23,7 +23,7 @@ function StackCard({ project, index, total }: { project: Project; index: number;
       <article className="group relative overflow-hidden rounded-2xl border border-white/10 bg-panel p-7 shadow-[0_-24px_60px_-24px_rgba(0,0,0,0.9)] md:p-12">
         {/* Giant outlined index, bottom right */}
         <span
-          className="pointer-events-none absolute -bottom-10 -right-4 select-none text-[clamp(8rem,18vw,15rem)] font-black leading-none text-transparent [-webkit-text-stroke:1px_rgb(57_255_20/0.16)]"
+          className="project-number"
           aria-hidden="true"
         >
           {number}
@@ -73,13 +73,13 @@ function StackCard({ project, index, total }: { project: Project; index: number;
             <FiArrowUpRight className="transition-transform duration-300 group-hover/cs:rotate-45" aria-hidden="true" />
           </Link>
           {project.link && (
-            <a href={project.link} {...EXTERNAL} className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-white/70 transition-colors hover:text-neon">
+            <a href={project.link} {...EXTERNAL} className="project-link">
               <FiGlobe aria-hidden="true" />
               <span className="link-underline">Live demo</span>
             </a>
           )}
           {project.github && (
-            <a href={project.github} {...EXTERNAL} className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-white/70 transition-colors hover:text-neon">
+            <a href={project.github} {...EXTERNAL} className="project-link">
               <FiGithub aria-hidden="true" />
               <span className="link-underline">Source</span>
             </a>
