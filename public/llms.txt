@@ -29,6 +29,7 @@ Mussawar Hayat owns projects end-to-end: frontend, backend, database, DevOps, an
 
 - [Home](https://mussawarhayat.fun/): Portfolio home with services, process, case studies, FAQ and contact
 - [Services](https://mussawarhayat.fun/services): Detailed full-stack, mobile, Web3 and DevOps offerings
+- [Next.js SaaS Development](https://mussawarhayat.fun/services/nextjs-saas-development): SaaS builds for startup founders, with deliverables, process and engagement options
 - [Portfolio](https://mussawarhayat.fun/portfolio): Flagship case studies with problem / architecture / results
 - [Blog](https://mussawarhayat.fun/blog): Engineering posts on Next.js 16, Prisma, Docker, Web3, AI coding agents and production ops
 - [RSS](https://mussawarhayat.fun/feed.xml): Machine-readable list of posts with excerpts and dates

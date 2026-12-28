@@ -22,6 +22,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: url("/"), changeFrequency: "weekly", priority: 1.0 },
     { url: url("/about"), changeFrequency: "monthly", priority: 0.9 },
     { url: url("/services"), changeFrequency: "monthly", priority: 0.9 },
+    { url: url("/services/nextjs-saas-development"), changeFrequency: "monthly", priority: 0.8 },
     { url: url("/portfolio"), changeFrequency: "monthly", priority: 0.9 },
     { url: url("/blog"), lastModified: newestPost, changeFrequency: "weekly", priority: 0.8 },
     { url: url("/contact"), changeFrequency: "yearly", priority: 0.7 },

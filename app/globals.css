@@ -194,6 +194,45 @@ section[id] {
   &[aria-current]::after { transform: scaleX(1); }
 }
 
+/* ─── Repeated elements ─────────────────────────────────────────────
+   Long class lists used many times on one page. React sends each list twice (HTML and the
+   page data), so they live here to keep the homepage small. */
+@utility faq-summary {
+  @apply grid cursor-pointer list-none grid-cols-[2.5rem_1fr_auto] items-center gap-4 py-6 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neon md:grid-cols-[3.5rem_1fr_auto] md:py-7;
+}
+
+@utility faq-number {
+  @apply font-mono text-xs text-white/55 transition-colors group-open:text-neon group-hover:text-neon;
+}
+
+@utility faq-marker {
+  @apply flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/15 font-mono text-lg text-neon transition-[rotate,background-color,color,border-color] duration-300 group-open:rotate-45 group-open:border-neon group-open:bg-neon group-open:text-black;
+}
+
+@utility faq-answer {
+  @apply animate-fade-up max-w-2xl font-sans text-sm leading-relaxed text-white/75 md:text-base;
+}
+
+@utility project-label {
+  @apply font-mono text-xs uppercase tracking-[0.3em] text-white/55;
+}
+
+@utility project-number {
+  @apply pointer-events-none absolute -bottom-10 -right-4 select-none text-[clamp(8rem,18vw,15rem)] font-black leading-none text-transparent [-webkit-text-stroke:1px_rgb(57_255_20/0.16)];
+}
+
+@utility project-link {
+  @apply inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-white/70 transition-colors hover:text-neon;
+}
+
+@utility footer-link {
+  @apply font-orbitron text-xs uppercase tracking-widest transition-colors hover:text-neon;
+}
+
+@utility footer-social {
+  @apply flex h-12 w-12 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white shadow-xl transition-[translate,border-color,color,background-color] duration-300 hover:-translate-y-1 hover:border-neon hover:bg-neon/5 hover:text-neon;
+}
+
 /* Looping decoration pauses while off-screen (LoopWhenVisible sets data-paused). */
 [data-paused] :is(.animate-marquee, .animate-ping-soft, .animate-swing, .animate-beam) {
   animation-play-state: paused;

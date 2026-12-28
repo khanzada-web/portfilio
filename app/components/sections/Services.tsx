@@ -118,7 +118,11 @@ export function Services() {
 
         <Reveal className="mt-20 flex flex-col items-start justify-between gap-8 border-t border-white/10 pt-10 md:flex-row md:items-center">
           <p className="max-w-md font-sans text-base leading-relaxed text-white/70">
-            Need something outside this list? Most projects mix several of these.
+            Need something outside this list? Most projects mix several of these. Founders can start with{' '}
+            <Link href="/services/nextjs-saas-development" className="text-neon underline underline-offset-4">
+              Next.js SaaS development
+            </Link>
+            .
           </p>
           <Magnetic>
             <Link href="/services" className="btn-neon group/cta h-14 gap-3 rounded-full pl-7 pr-2 text-sm normal-case tracking-wide">
