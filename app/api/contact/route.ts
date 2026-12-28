@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
+import { validateContact } from '@/app/lib/validation';
 
 /** Escapes user input before it is placed in the notification email's HTML. */
 function escapeHtml(value: string): string {
@@ -25,8 +26,9 @@ export async function POST(request: NextRequest) {
     const safeEmail = typeof email === 'string' ? email.trim().toLowerCase() : '';
     const safeMessage = typeof message === 'string' ? message.trim() : '';
 
-    if (!safeName || !safeEmail || !safeMessage) {
-      return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
+    const fieldErrors = validateContact({ name: safeName, email: safeEmail, message: safeMessage });
+    if (Object.keys(fieldErrors).length > 0) {
+      return NextResponse.json({ error: 'Missing or invalid fields', fieldErrors }, { status: 400 });
     }
 
     const details = [

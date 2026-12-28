@@ -1,9 +1,11 @@
 'use client';
 
 import { AnimatePresence, m } from 'framer-motion';
-import { useState, type ChangeEvent, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from 'react';
+import { flushSync } from 'react-dom';
 import { FiAlertCircle, FiCheckCircle, FiSend } from 'react-icons/fi';
 import { fadeUp, scaleIn } from '@/app/lib/motion';
+import { validateContact, type ContactErrors } from '@/app/lib/validation';
 import { Magnetic } from '../motion/Magnetic';
 
 type FormData = {
@@ -32,9 +34,35 @@ const TIMELINES = ['As soon as possible', 'Within a month', '1–3 months', 'Fle
 const SUCCESS_RESET_MS = 6000;
 
 const FIELD =
-  'w-full rounded-lg border border-white/10 bg-white/[0.03] p-3.5 font-sans text-sm text-white outline-none transition-colors placeholder:text-white/40 focus:border-neon/60 focus:bg-white/[0.05] focus-visible:ring-2 focus-visible:ring-neon/40';
+  'w-full rounded-lg border border-white/10 bg-white/[0.03] p-3.5 font-sans text-sm text-white outline-none transition-colors placeholder:text-white/40 focus:border-neon/60 focus:bg-white/[0.05] focus-visible:ring-2 focus-visible:ring-neon/40 aria-invalid:border-red-400/70';
 const LABEL = 'mb-2 block font-mono text-xs font-bold uppercase tracking-widest text-white/70';
 const SELECT = `${FIELD} appearance-none bg-[length:12px] bg-[right_1rem_center] bg-no-repeat pr-10 [background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23ffffff' stroke-opacity='.6' stroke-width='1.5'/%3E%3C/svg%3E")] [&>option]:bg-night`;
+
+/** Scroll offset that clears the fixed header, plus the distance the message travels while it animates in. */
+const MESSAGE = 'scroll-mt-36 outline-none';
+const REQUIRED_FIELDS = ['name', 'email', 'message'] as const;
+
+/**
+ * Moves focus to an element and brings it into view, so nobody misses the result.
+ * The jump is instant because a layout change (messages appearing) can cancel a smooth scroll.
+ */
+function focusInView(element: HTMLElement, block: ScrollLogicalPosition) {
+  element.focus({ preventScroll: true });
+  element.scrollIntoView({ block, behavior: 'instant' });
+}
+
+function reveal(element: HTMLElement | null) {
+  if (element) focusInView(element, 'start');
+}
+
+function FieldError({ id, message }: { id: string; message?: string }) {
+  if (!message) return null;
+  return (
+    <p id={id} className="mt-2 font-sans text-sm text-red-300">
+      {message}
+    </p>
+  );
+}
 
 function SelectField({
   id,
@@ -76,14 +104,37 @@ function SelectField({
 export function ContactForm() {
   const [formData, setFormData] = useState<FormData>(INITIAL_FORM);
   const [status, setStatus] = useState<SubmitStatus>('idle');
+  const [errors, setErrors] = useState<ContactErrors>({});
+  const errorRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (status === 'error') reveal(errorRef.current);
+    if (status !== 'success') return;
+    const timer = setTimeout(() => setStatus('idle'), SUCCESS_RESET_MS);
+    return () => clearTimeout(timer);
+  }, [status]);
 
   const handleChange = (e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
+    setErrors((prev) => ({ ...prev, [name]: undefined }));
   };
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const fieldErrors = validateContact(formData);
+    const firstInvalid = REQUIRED_FIELDS.find((field) => fieldErrors[field]);
+    // Render the messages first, so the focused field is already linked to its error for screen readers.
+    flushSync(() => {
+      setErrors(fieldErrors);
+      if (firstInvalid) setStatus('idle');
+    });
+    if (firstInvalid) {
+      const field = e.currentTarget.elements.namedItem(firstInvalid);
+      if (field instanceof HTMLElement) focusInView(field, 'center');
+      return;
+    }
+
     setStatus('submitting');
     try {
       const res = await fetch('/api/contact', {
@@ -95,7 +146,6 @@ export function ContactForm() {
       if (res.ok && result.success) {
         setFormData(INITIAL_FORM);
         setStatus('success');
-        setTimeout(() => setStatus('idle'), SUCCESS_RESET_MS);
       } else {
         setStatus('error');
       }
@@ -115,7 +165,9 @@ export function ContactForm() {
           initial="hidden"
           animate="visible"
           exit="hidden"
-          className="flex h-full flex-col items-center justify-center py-16 text-center"
+          ref={reveal}
+          tabIndex={-1}
+          className={`${MESSAGE} flex h-full flex-col items-center justify-center py-16 text-center`}
           role="status"
           aria-live="polite"
         >
@@ -130,11 +182,13 @@ export function ContactForm() {
           <AnimatePresence initial={false}>
             {status === 'error' && (
               <m.div
+                ref={errorRef}
+                tabIndex={-1}
                 variants={fadeUp}
                 initial="hidden"
                 animate="visible"
                 exit="hidden"
-                className="mb-6 flex items-center gap-3 rounded-lg border border-red-500/40 bg-red-500/10 px-4 py-3 font-mono text-xs uppercase tracking-wider text-red-300"
+                className={`${MESSAGE} mb-6 flex items-center gap-3 rounded-lg border border-red-500/40 bg-red-500/10 px-4 py-3 font-mono text-xs uppercase tracking-wider text-red-300`}
                 role="alert"
               >
                 <FiAlertCircle aria-hidden="true" />
@@ -166,8 +220,11 @@ export function ContactForm() {
                 placeholder="Jane Doe"
                 value={formData.name}
                 onChange={handleChange}
+                aria-invalid={Boolean(errors.name)}
+                aria-describedby={errors.name ? 'contact-name-error' : undefined}
                 className={FIELD}
               />
+              <FieldError id="contact-name-error" message={errors.name} />
             </div>
 
             <div>
@@ -183,8 +240,11 @@ export function ContactForm() {
                 placeholder="you@company.com"
                 value={formData.email}
                 onChange={handleChange}
+                aria-invalid={Boolean(errors.email)}
+                aria-describedby={errors.email ? 'contact-email-error' : undefined}
                 className={FIELD}
               />
+              <FieldError id="contact-email-error" message={errors.email} />
             </div>
 
             <SelectField
@@ -228,8 +288,11 @@ export function ContactForm() {
                 placeholder="What are you building, who is it for, and what does done look like?"
                 value={formData.message}
                 onChange={handleChange}
+                aria-invalid={Boolean(errors.message)}
+                aria-describedby={errors.message ? 'contact-message-error' : undefined}
                 className={`${FIELD} resize-none`}
               />
+              <FieldError id="contact-message-error" message={errors.message} />
             </div>
 
             <Magnetic className="mt-2 w-full">
