@@ -14,6 +14,11 @@
 - **Service page:** added `/services/nextjs-saas-development` for startup founders, with Service, FAQ and breadcrumb structured data.
 - **Homepage size:** moved repeated class lists into CSS utilities. HTML went from 321.6 KB to about 296 KB uncompressed.
 
+### Forms and footer
+- **Newsletter:** `/api/subscribe` returned 502 for every valid email because the CRM needs the key as `siteKey` in the JSON body. Settings are now validated, the call has a 10-second timeout, and provider errors are logged without the email or key.
+- **Contact form:** shows an error under each empty or invalid field, and moves the view and focus to the result. The server applies the same rules.
+- **Footer:** the back-to-top button no longer covers "Cookie settings".
+
 ### Consent and analytics
 - Added a cookie banner and a "Cookie settings" footer button. Google Consent Mode v2 defaults run before Tag Manager. Analytics is denied by default in the EEA, UK and Switzerland, and advertising is denied everywhere.
 - Removed the Tag Manager `noscript` frame, because a visitor without JavaScript cannot make a choice.
