@@ -130,7 +130,8 @@ export function Footer() {
               © {currentYear} <span className="text-white/80">Mussawar Hayat</span>. All rights reserved.
             </p>
 
-            <nav aria-label="Legal links" className="flex flex-wrap justify-center gap-x-8 gap-y-3">
+            {/* Side padding keeps these links clear of the fixed BackToTop button at every scroll position. */}
+            <nav aria-label="Legal links" className="flex flex-wrap justify-center gap-x-8 gap-y-3 px-[4.5rem] lg:pl-0 lg:pr-20">
               <Link href="/terms" className={LEGAL_LINK}>
                 Terms of Service
               </Link>
