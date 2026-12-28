@@ -28,7 +28,8 @@ function Tile({ item }: { item: ServiceItem }) {
 
   /**
    * The real title stays in the layout (invisible) so the tile never changes size; the
-   * scramble plays on an overlay of the same box, clipped to it. Re-hovering restarts cleanly.
+   * scramble plays on an overlay of the same box, clipped to it. The overlay starts empty so
+   * crawlers do not read the title twice. Re-hovering restarts cleanly.
    */
   const decode = () => {
     const real = realRef.current;
@@ -64,9 +65,7 @@ function Tile({ item }: { item: ServiceItem }) {
 
       <h3 className="relative mt-5 text-lg font-black uppercase leading-tight tracking-tight text-white md:text-xl">
         <span ref={realRef}>{item.title}</span>
-        <span ref={overlayRef} className="invisible absolute inset-0 overflow-hidden text-neon" aria-hidden="true">
-          {item.title}
-        </span>
+        <span ref={overlayRef} className="invisible absolute inset-0 overflow-hidden text-neon" aria-hidden="true" />
       </h3>
       <p className="mt-3 font-sans text-sm leading-relaxed text-white/60">{item.description}</p>
 
